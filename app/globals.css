@@ -1,0 +1,411 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), var(--font-bengali), "Noto Sans Bengali", "Segoe UI", system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+  --header-h: 3.5rem;
+}
+
+@media (min-width: 640px) {
+  :root {
+    --header-h: 4rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --header-h: 4.25rem;
+  }
+}
+
+@media (min-width: 1920px) {
+  :root {
+    --header-h: 5rem;
+  }
+}
+
+@media (min-width: 2560px) {
+  :root {
+    --header-h: 5.75rem;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-h) + 1.25rem);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background: #11110f;
+  color: #e8e8e3;
+  font-family: var(--font-sans);
+  font-size: clamp(15.5px, 0.92rem + 0.25vw, 19px);
+  line-height: 1.78;
+  font-feature-settings: "cv02", "cv03", "cv04";
+  font-variant-numeric: lining-nums;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100dvh;
+  overflow-x: clip;
+}
+
+@media (min-width: 768px) {
+  body {
+    line-height: 1.85;
+  }
+}
+
+/* Large Full-HD / Smart TV / Ultrawide */
+@media (min-width: 1920px) {
+  body {
+    font-size: 21px;
+  }
+}
+
+/* 2K / 4K Smart TV */
+@media (min-width: 2560px) {
+  body {
+    font-size: 25px;
+    line-height: 1.8;
+  }
+}
+
+/* Shared container with iPhone notch / Dynamic Island safe-area support */
+.site-header {
+  padding-top: env(safe-area-inset-top);
+}
+
+.site-container {
+  width: 100%;
+  max-width: 1680px;
+  margin-inline: auto;
+  padding-left: max(1rem, env(safe-area-inset-left));
+  padding-right: max(1rem, env(safe-area-inset-right));
+}
+
+@media (min-width: 640px) {
+  .site-container {
+    padding-left: max(1.5rem, env(safe-area-inset-left));
+    padding-right: max(1.5rem, env(safe-area-inset-right));
+  }
+}
+
+@media (min-width: 1024px) {
+  .site-container {
+    padding-left: max(2rem, env(safe-area-inset-left));
+    padding-right: max(2rem, env(safe-area-inset-right));
+  }
+}
+
+@media (min-width: 1920px) {
+  .site-container {
+    max-width: 1920px;
+    padding-left: max(3rem, env(safe-area-inset-left));
+    padding-right: max(3rem, env(safe-area-inset-right));
+  }
+}
+
+@media (min-width: 2560px) {
+  .site-container {
+    max-width: 2360px;
+    padding-left: max(4rem, env(safe-area-inset-left));
+    padding-right: max(4rem, env(safe-area-inset-right));
+  }
+}
+
+/* Accessible focus outlines for keyboard and TV remote (D-pad) navigation */
+a:focus-visible,
+summary:focus-visible,
+button:focus-visible {
+  outline: 2px solid #6ea8fe;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+a,
+summary,
+button {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: rgba(110, 168, 254, 0.16);
+}
+
+.doc {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+.doc h1 {
+  font-size: clamp(1.55rem, 1.15rem + 1.4vw, 2.35rem);
+  line-height: 1.28;
+  font-weight: 700;
+  margin-bottom: clamp(1rem, 2.5vw, 1.5rem);
+}
+
+.doc h2 {
+  font-size: clamp(1.28rem, 1.05rem + 0.8vw, 1.7rem);
+  line-height: 1.38;
+  font-weight: 600;
+  border-top: 1px solid #2a2a27;
+  margin: clamp(2rem, 4vw, 3rem) 0 clamp(0.7rem, 1.5vw, 1rem);
+  padding-top: clamp(1.35rem, 2.8vw, 2rem);
+}
+
+.doc h3 {
+  font-size: clamp(1.1rem, 0.96rem + 0.45vw, 1.32rem);
+  line-height: 1.42;
+  font-weight: 600;
+  margin: clamp(1.4rem, 2.6vw, 2rem) 0 0.5rem;
+}
+
+.doc h4 {
+  font-size: clamp(1rem, 0.92rem + 0.3vw, 1.14rem);
+  line-height: 1.48;
+  font-weight: 600;
+  color: #e8e8e3;
+  margin: clamp(1.1rem, 2vw, 1.5rem) 0 0.4rem;
+}
+
+@media (min-width: 1920px) {
+  .doc h1 {
+    font-size: 2.65rem;
+  }
+
+  .doc h2 {
+    font-size: 1.9rem;
+  }
+
+  .doc h3 {
+    font-size: 1.48rem;
+  }
+
+  .doc h4 {
+    font-size: 1.26rem;
+  }
+}
+
+@media (min-width: 2560px) {
+  .doc h1 {
+    font-size: 3.1rem;
+  }
+
+  .doc h2 {
+    font-size: 2.2rem;
+  }
+
+  .doc h3 {
+    font-size: 1.72rem;
+  }
+
+  .doc h4 {
+    font-size: 1.44rem;
+  }
+}
+
+.doc p,
+.doc li {
+  color: #c8c8c1;
+}
+
+.doc strong {
+  color: #f0f0eb;
+  font-weight: 600;
+}
+
+.doc a {
+  color: #6ea8fe;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.doc a:hover {
+  color: #9ec5fe;
+}
+
+.doc p,
+.doc ul,
+.doc ol {
+  margin: 0.9rem 0;
+}
+
+@media (min-width: 768px) {
+  .doc p,
+  .doc ul,
+  .doc ol {
+    margin: 1rem 0;
+  }
+}
+
+.doc ul {
+  list-style: disc;
+  padding-left: clamp(1.2rem, 2.5vw, 1.5rem);
+}
+
+.doc ol {
+  list-style: decimal;
+  padding-left: clamp(1.3rem, 2.5vw, 1.6rem);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.doc li + li {
+  margin-top: 0.25rem;
+}
+
+.doc .table {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 1.25rem 0;
+  border-radius: 6px;
+}
+
+@media (min-width: 768px) {
+  .doc .table {
+    margin: 1.5rem 0;
+  }
+}
+
+.doc table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0;
+  font-size: 0.92em;
+  line-height: 1.55;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+@media (min-width: 768px) {
+  .doc table {
+    font-size: 0.96em;
+    line-height: 1.65;
+  }
+}
+
+.doc th {
+  background: #181816;
+  color: #f0f0eb;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.doc th,
+.doc td {
+  border: 1px solid #2a2a27;
+  padding: 0.5rem 0.65rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+@media (min-width: 640px) {
+  .doc th,
+  .doc td {
+    padding: 0.6rem 0.9rem;
+  }
+}
+
+.doc blockquote {
+  border-left: 4px solid #0552ff;
+  background: #181816;
+  padding: 0.35rem 1rem;
+  border-radius: 6px;
+  margin: 1.25rem 0;
+}
+
+@media (min-width: 640px) {
+  .doc blockquote {
+    padding: 0.35rem 1.25rem;
+    margin: 1.5rem 0;
+  }
+}
+
+.doc code {
+  font-size: 0.9em;
+  background: #1b1b18;
+  border: 1px solid #2a2a27;
+  border-radius: 4px;
+  padding: 0.1em 0.35em;
+  overflow-wrap: anywhere;
+}
+
+.doc pre {
+  background: #181816;
+  border: 1px solid #2a2a27;
+  border-radius: 8px;
+  padding: 0.9rem 1rem;
+  margin: 1.25rem 0;
+  overflow-x: auto;
+  max-width: 100%;
+  -webkit-overflow-scrolling: touch;
+}
+
+.doc pre code {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  overflow-wrap: normal;
+  white-space: pre;
+}
+
+/* Subtle thin scrollbars for sidebars and tables */
+.doc .table::-webkit-scrollbar,
+.sidebar-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.doc .table::-webkit-scrollbar-track,
+.sidebar-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.doc .table::-webkit-scrollbar-thumb,
+.sidebar-scroll::-webkit-scrollbar-thumb {
+  background: #33332f;
+  border-radius: 9999px;
+}
+
+.doc .table::-webkit-scrollbar-thumb:hover,
+.sidebar-scroll::-webkit-scrollbar-thumb:hover {
+  background: #4a4a44;
+}
+
+/* Clean custom details marker spacing */
+details > summary {
+  cursor: pointer;
+}
+
+.mobile-panel > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  list-style: none;
+}
+
+.mobile-panel > summary::-webkit-details-marker {
+  display: none;
+}
+
+.mobile-panel > summary::after {
+  content: "+";
+  color: #a1a19a;
+  font-size: 1.15rem;
+  line-height: 1;
+  transition: transform 0.15s ease;
+}
+
+.mobile-panel[open] > summary::after {
+  content: "−";
+  color: #6ea8fe;
+}

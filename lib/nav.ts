@@ -6,7 +6,8 @@ export const volumes = [
     parts: [
       "Part 01: Hardware Repairing পরিচিতি",
       "Part 02: Complete Repairing Tools & Equipment",
-      ...blank(8).slice(2),
+      "Part 03: Tools Operation, Selection & Maintenance",
+      ...blank(8).slice(3),
     ],
   },
   ...[2, 3, 4, 5, 6].map((n) => ({ title: `Volume 0${n}`, parts: blank(1) })),

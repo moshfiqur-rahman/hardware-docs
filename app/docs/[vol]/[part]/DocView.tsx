@@ -63,7 +63,7 @@ export default async function DocView({ v, n }: { v: number; n: number }) {
           <h1>{title}</h1>
           <Markdown remarkPlugins={[gfm]} components={{
             h2: ({ children }) => <h2 id={slug(String(children))}>{children}</h2>,
-            table: ({ children }) => <div className="table"><table>{children}</table></div>,
+            table: ({ children }) => <div className="table-wrap"><table>{children}</table></div>,
             a: ({ href, children }) => {
               const url = href ?? "";
               if (url.startsWith("/docs/")) {

@@ -1,2 +1,5 @@
-import { redirect } from "next/navigation";
-export default function Home() { redirect("/docs/1/1"); }
+import DocView from "./docs/[vol]/[part]/DocView";
+
+export default function Home() {
+  return <DocView v={1} n={1} />;
+}

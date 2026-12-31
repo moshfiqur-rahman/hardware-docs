@@ -47,26 +47,18 @@ export default async function DocView({ v, n }: { v: number; n: number }) {
   ));
 
   return (
-    <div className="site-container pt-5 sm:pt-7 lg:pt-9 pb-[max(2.5rem,env(safe-area-inset-bottom))] grid grid-cols-1 gap-6 lg:grid-cols-[240px_minmax(0,1fr)] lg:gap-8 xl:grid-cols-[260px_minmax(0,1fr)_220px] xl:gap-10 2xl:grid-cols-[290px_minmax(0,1fr)_250px] 2xl:gap-12 min-[1920px]:grid-cols-[320px_minmax(0,1fr)_270px] min-[1920px]:gap-14 min-[2560px]:grid-cols-[380px_minmax(0,1fr)_320px] min-[2560px]:gap-16">
-      <aside
-        aria-label="ডকুমেন্টেশন সূচিপত্র"
-        className="hidden lg:block sticky top-[calc(var(--header-h)+1.5rem)] self-start max-h-[calc(100dvh-var(--header-h)-3rem)] overflow-y-auto overscroll-contain sidebar-scroll pr-2 text-[0.95rem] min-[1920px]:text-[0.98rem] leading-snug"
-      >
-        {nav}
-      </aside>
+    <>
+      <TocMobile items={tocItems} />
+      <div className="site-container pt-5 sm:pt-7 lg:pt-9 pb-[max(2.5rem,env(safe-area-inset-bottom))] grid grid-cols-1 gap-6 lg:grid-cols-[240px_minmax(0,1fr)] lg:gap-8 xl:grid-cols-[260px_minmax(0,1fr)_220px] xl:gap-10 2xl:grid-cols-[290px_minmax(0,1fr)_250px] 2xl:gap-12 min-[1920px]:grid-cols-[320px_minmax(0,1fr)_270px] min-[1920px]:gap-14 min-[2560px]:grid-cols-[380px_minmax(0,1fr)_320px] min-[2560px]:gap-16">
+        <aside
+          aria-label="ডকুমেন্টেশন সূচিপত্র"
+          className="hidden lg:block sticky top-[calc(var(--header-h)+var(--toc-bar-h)+1.5rem)] self-start max-h-[calc(100dvh-var(--header-h)-var(--toc-bar-h)-3rem)] overflow-y-auto overscroll-contain sidebar-scroll pr-2 text-[0.95rem] min-[1920px]:text-[0.98rem] leading-snug"
+        >
+          {nav}
+        </aside>
 
-      <main className="min-w-0 w-full">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 items-start gap-3 mb-6 xl:hidden">
-          <details className="mobile-panel lg:hidden border border-[#2a2a27] bg-[#161614] rounded-lg px-4 py-3 text-[0.95rem]">
-            <summary className="font-semibold text-[#e8e8e3] select-none">সূচিপত্র</summary>
-            <div className="mt-3 pt-2 border-t border-[#2a2a27] max-h-[55dvh] overflow-y-auto overscroll-contain sidebar-scroll">
-              {nav}
-            </div>
-          </details>
-          <TocMobile items={tocItems} />
-        </div>
-
-        <article className="doc">
+        <main className="min-w-0 w-full">
+          <article className="doc">
           <div className="text-[#6ea8fe] font-semibold text-[0.95em] mb-1">{volumes[v - 1].title}</div>
           <h1>{title}</h1>
           <Markdown remarkPlugins={[gfm]} components={{
@@ -102,6 +94,7 @@ export default async function DocView({ v, n }: { v: number; n: number }) {
       </main>
 
       <Toc items={tocItems} />
-    </div>
+      </div>
+    </>
   );
 }

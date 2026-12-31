@@ -12,18 +12,18 @@
   </defs>
 
   <rect width="1280" height="540" rx="18" fill="#141412" stroke="#2a2a27" stroke-width="2"/>
-  <text x="640" y="48" text-anchor="middle" fill="#f0f0eb" font-size="27" font-weight="700">Laptop AC–DC Switching Power Adapter: Internal Stages</text>
+  <text x="640" y="48" text-anchor="middle" fill="#f0f0eb" font-size="27" font-weight="700">Laptop AC-DC Switching Power Adapter: Internal Stages</text>
   <text x="640" y="76" text-anchor="middle" fill="#a1a19a" font-size="15">How 220V/110V AC Wall Power is Safely Converted to Regulated 19V DC</text>
 
   <!-- Primary Zone Background (High Voltage) -->
   <rect x="34" y="102" width="690" height="334" rx="14" fill="#211414" stroke="#7f1d1d" stroke-width="2" stroke-dasharray="8 5"/>
   <rect x="52" y="114" width="290" height="28" rx="14" fill="#3a1717" stroke="#f87171" stroke-width="1.2"/>
-  <text x="197" y="133" text-anchor="middle" fill="#fca5a5" font-size="12.5" font-weight="700">⚠ PRIMARY SIDE — HIGH VOLTAGE (~310V DC)</text>
+  <text x="197" y="133" text-anchor="middle" fill="#fca5a5" font-size="12.5" font-weight="700">PRIMARY SIDE - HIGH VOLTAGE (~310V DC)</text>
 
   <!-- Secondary Zone Background (Low Voltage Isolated) -->
   <rect x="756" y="102" width="490" height="334" rx="14" fill="#122018" stroke="#166534" stroke-width="2" stroke-dasharray="8 5"/>
   <rect x="774" y="114" width="286" height="28" rx="14" fill="#153222" stroke="#4ade80" stroke-width="1.2"/>
-  <text x="917" y="133" text-anchor="middle" fill="#86efac" font-size="12.5" font-weight="700">✓ SECONDARY SIDE — ISOLATED LOW VOLTAGE</text>
+  <text x="917" y="133" text-anchor="middle" fill="#86efac" font-size="12.5" font-weight="700">SECONDARY SIDE - ISOLATED LOW VOLTAGE</text>
 
   <!-- Isolation Barrier Label -->
   <line x1="740" y1="96" x2="740" y2="444" stroke="#f5c451" stroke-width="2.5" stroke-dasharray="5 5"/>
@@ -36,7 +36,7 @@
     <rect width="144" height="94" rx="10" fill="#1b1b18" stroke="#f87171" stroke-width="1.8"/>
     <text x="72" y="24" text-anchor="middle" fill="#fca5a5" font-size="11" font-weight="700">STAGE 1</text>
     <text x="72" y="48" text-anchor="middle" fill="#f0f0eb" font-size="14" font-weight="700">AC Input</text>
-    <text x="72" y="68" text-anchor="middle" fill="#a1a19a" font-size="12">100–240V AC</text>
+    <text x="72" y="68" text-anchor="middle" fill="#a1a19a" font-size="12">100-240V AC</text>
     <text x="72" y="83" text-anchor="middle" fill="#a1a19a" font-size="11">50/60 Hz</text>
   </g>
   <line x1="200" y1="219" x2="226" y2="219" stroke="#f87171" stroke-width="2.5" marker-end="url(#arrR)"/>
@@ -79,7 +79,7 @@
     <text x="102" y="24" text-anchor="middle" fill="#9ec5fe" font-size="11" font-weight="700">STAGE 5</text>
     <text x="102" y="47" text-anchor="middle" fill="#f0f0eb" font-size="14" font-weight="700">Switching Circuit</text>
     <text x="102" y="66" text-anchor="middle" fill="#a1a19a" font-size="11.5">PWM IC + HV MOSFET</text>
-    <text x="102" y="82" text-anchor="middle" fill="#6ea8fe" font-size="11">High-Freq Pulses (50–200 kHz)</text>
+    <text x="102" y="82" text-anchor="middle" fill="#6ea8fe" font-size="11">High-Freq Pulses (50-200 kHz)</text>
   </g>
   <line x1="482" y1="354" x2="544" y2="354" stroke="#6ea8fe" stroke-width="2.5" marker-end="url(#arr)"/>
 
@@ -120,7 +120,7 @@
   <g transform="translate(996, 178)">
     <rect width="224" height="82" rx="12" fill="#153222" stroke="#4ade80" stroke-width="2"/>
     <text x="112" y="29" text-anchor="middle" fill="#86efac" font-size="12" font-weight="700">LAPTOP DC OUTPUT</text>
-    <text x="112" y="57" text-anchor="middle" fill="#f0f0eb" font-size="24" font-weight="700" font-family="Consolas, monospace">19V DC · 3.42A</text>
+    <text x="112" y="57" text-anchor="middle" fill="#f0f0eb" font-size="24" font-weight="700" font-family="Consolas, monospace">19V DC | 3.42A</text>
     <text x="112" y="73" text-anchor="middle" fill="#4ade80" font-size="11.5">≈ 65W Regulated Supply</text>
   </g>
   <line x1="1108" y1="298" x2="1108" y2="262" stroke="#4ade80" stroke-width="2.5" marker-end="url(#arrG)"/>
@@ -132,6 +132,6 @@
 
   <!-- Safety Warning Footer -->
   <rect x="34" y="454" width="590" height="58" rx="10" fill="#2a1616" stroke="#7f1d1d" stroke-width="1.5"/>
-  <text x="56" y="479" fill="#fca5a5" font-size="13.5" font-weight="700">⚠ Safety Warning:</text>
+  <text x="56" y="479" fill="#fca5a5" font-size="13.5" font-weight="700">Safety Warning:</text>
   <text x="56" y="499" fill="#e8e8e3" font-size="12.5">Bulk capacitors on the Primary Side can hold dangerous ~310V DC even after unplugging.</text>
 </svg>

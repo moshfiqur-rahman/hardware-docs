@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" font-family="Inter, Segoe UI, system-ui, sans-serif">
+  <rect width="1280" height="420" rx="18" fill="#141412" stroke="#2a2a27" stroke-width="2"/>
+  <text x="640" y="46" text-anchor="middle" fill="#f0f0eb" font-size="26" font-weight="700">Common Semiconductor Diode Symbols &amp; Roles</text>
+  <text x="640" y="74" text-anchor="middle" fill="#a1a19a" font-size="14.5">Left Terminal = Anode (+) | Bar Side = Cathode (−) | Compare PN, Zener, Schottky, TVS &amp; LED</text>
+
+  <!-- 5 cards -->
+  <!-- PN Diode -->
+  <g transform="translate(42, 112)">
+    <rect width="224" height="264" rx="14" fill="#0f0f0d" stroke="#2a2a27" stroke-width="2"/>
+    <text x="112" y="36" text-anchor="middle" fill="#6ea8fe" font-size="16" font-weight="700">PN Diode</text>
+    <line x1="36" y1="120" x2="88" y2="120" stroke="#c8c8c1" stroke-width="4"/>
+    <polygon points="88,92 88,148 136,120" fill="#6ea8fe" stroke="#6ea8fe" stroke-width="2"/>
+    <line x1="136" y1="92" x2="136" y2="148" stroke="#6ea8fe" stroke-width="5"/>
+    <line x1="136" y1="120" x2="188" y2="120" stroke="#c8c8c1" stroke-width="4"/>
+    <text x="54" y="106" text-anchor="middle" fill="#4ade80" font-size="12" font-weight="700">A</text>
+    <text x="168" y="106" text-anchor="middle" fill="#f87171" font-size="12" font-weight="700">K</text>
+    <text x="112" y="196" text-anchor="middle" fill="#f0f0eb" font-size="13" font-weight="700">V_F ≈ 0.5V-0.7V</text>
+    <text x="112" y="220" text-anchor="middle" fill="#a1a19a" font-size="12">One-way conduction</text>
+    <text x="112" y="240" text-anchor="middle" fill="#a1a19a" font-size="12">Rectification / Protection</text>
+  </g>
+
+  <!-- Zener Diode -->
+  <g transform="translate(284, 112)">
+    <rect width="224" height="264" rx="14" fill="#0f0f0d" stroke="#2a2a27" stroke-width="2"/>
+    <text x="112" y="36" text-anchor="middle" fill="#f5c451" font-size="16" font-weight="700">Zener Diode</text>
+    <line x1="36" y1="120" x2="88" y2="120" stroke="#c8c8c1" stroke-width="4"/>
+    <polygon points="88,92 88,148 136,120" fill="#f5c451" stroke="#f5c451" stroke-width="2"/>
+    <polyline points="122,88 136,94 136,146 150,152" fill="none" stroke="#f5c451" stroke-width="5" stroke-linejoin="round"/>
+    <line x1="136" y1="120" x2="188" y2="120" stroke="#c8c8c1" stroke-width="4"/>
+    <text x="54" y="106" text-anchor="middle" fill="#4ade80" font-size="12" font-weight="700">A</text>
+    <text x="168" y="106" text-anchor="middle" fill="#f87171" font-size="12" font-weight="700">K</text>
+    <text x="112" y="196" text-anchor="middle" fill="#f0f0eb" font-size="13" font-weight="700">Reverse Breakdown</text>
+    <text x="112" y="220" text-anchor="middle" fill="#a1a19a" font-size="12">Voltage reference</text>
+    <text x="112" y="240" text-anchor="middle" fill="#a1a19a" font-size="12">Clamping (3.3V / 5.1V)</text>
+  </g>
+
+  <!-- Schottky Diode -->
+  <g transform="translate(526, 112)">
+    <rect width="224" height="264" rx="14" fill="#0f0f0d" stroke="#2a2a27" stroke-width="2"/>
+    <text x="112" y="36" text-anchor="middle" fill="#a78bfa" font-size="16" font-weight="700">Schottky Diode</text>
+    <line x1="36" y1="120" x2="88" y2="120" stroke="#c8c8c1" stroke-width="4"/>
+    <polygon points="88,92 88,148 136,120" fill="#a78bfa" stroke="#a78bfa" stroke-width="2"/>
+    <polyline points="148,98 148,90 136,90 136,150 124,150 124,142" fill="none" stroke="#a78bfa" stroke-width="4.5" stroke-linejoin="round"/>
+    <line x1="136" y1="120" x2="188" y2="120" stroke="#c8c8c1" stroke-width="4"/>
+    <text x="54" y="106" text-anchor="middle" fill="#4ade80" font-size="12" font-weight="700">A</text>
+    <text x="168" y="106" text-anchor="middle" fill="#f87171" font-size="12" font-weight="700">K</text>
+    <text x="112" y="196" text-anchor="middle" fill="#f0f0eb" font-size="13" font-weight="700">Low V_F (≈0.2V-0.4V)</text>
+    <text x="112" y="220" text-anchor="middle" fill="#a1a19a" font-size="12">Metal-Semiconductor</text>
+    <text x="112" y="240" text-anchor="middle" fill="#a1a19a" font-size="12">Fast DC-DC switching</text>
+  </g>
+
+  <!-- TVS Diode -->
+  <g transform="translate(768, 112)">
+    <rect width="224" height="264" rx="14" fill="#0f0f0d" stroke="#2a2a27" stroke-width="2"/>
+    <text x="112" y="36" text-anchor="middle" fill="#f87171" font-size="16" font-weight="700">TVS (Bidirectional)</text>
+    <line x1="28" y1="120" x2="72" y2="120" stroke="#c8c8c1" stroke-width="4"/>
+    <polygon points="72,96 72,144 108,120" fill="#f87171" stroke="#f87171" stroke-width="2"/>
+    <polyline points="98,90 112,96 112,144 126,150" fill="none" stroke="#f87171" stroke-width="4.5" stroke-linejoin="round"/>
+    <polygon points="152,96 152,144 116,120" fill="#f87171" stroke="#f87171" stroke-width="2"/>
+    <line x1="152" y1="120" x2="196" y2="120" stroke="#c8c8c1" stroke-width="4"/>
+    <text x="112" y="196" text-anchor="middle" fill="#f0f0eb" font-size="13" font-weight="700">ESD / Surge Guard</text>
+    <text x="112" y="220" text-anchor="middle" fill="#a1a19a" font-size="12">USB / HDMI / LAN ports</text>
+    <text x="112" y="240" text-anchor="middle" fill="#a1a19a" font-size="12">Clamps voltage spikes</text>
+  </g>
+
+  <!-- LED -->
+  <g transform="translate(1010, 112)">
+    <rect width="228" height="264" rx="14" fill="#0f0f0d" stroke="#2a2a27" stroke-width="2"/>
+    <text x="114" y="36" text-anchor="middle" fill="#4ade80" font-size="16" font-weight="700">LED</text>
+    <line x1="38" y1="126" x2="90" y2="126" stroke="#c8c8c1" stroke-width="4"/>
+    <polygon points="90,98 90,154 138,126" fill="#4ade80" stroke="#4ade80" stroke-width="2"/>
+    <line x1="138" y1="98" x2="138" y2="154" stroke="#4ade80" stroke-width="5"/>
+    <line x1="138" y1="126" x2="190" y2="126" stroke="#c8c8c1" stroke-width="4"/>
+    <!-- Light arrows -->
+    <line x1="118" y1="88" x2="138" y2="66" stroke="#fde047" stroke-width="3"/>
+    <polygon points="142,62 130,66 138,74" fill="#fde047"/>
+    <line x1="136" y1="94" x2="156" y2="72" stroke="#fde047" stroke-width="3"/>
+    <polygon points="160,68 148,72 156,80" fill="#fde047"/>
+    <text x="56" y="112" text-anchor="middle" fill="#4ade80" font-size="12" font-weight="700">A</text>
+    <text x="170" y="112" text-anchor="middle" fill="#f87171" font-size="12" font-weight="700">K</text>
+    <text x="114" y="196" text-anchor="middle" fill="#f0f0eb" font-size="13" font-weight="700">Emits Light</text>
+    <text x="114" y="220" text-anchor="middle" fill="#a1a19a" font-size="12">Indicators &amp; Backlight</text>
+    <text x="114" y="240" text-anchor="middle" fill="#a1a19a" font-size="12">Needs current limiting</text>
+  </g>
+</svg>

@@ -6,13 +6,13 @@
   </defs>
   <rect width="1280" height="560" rx="18" fill="#141412" stroke="#2a2a27" stroke-width="2"/>
   <text x="640" y="48" text-anchor="middle" fill="#f0f0eb" font-size="27" font-weight="700">Measuring Current (Amps) in Series</text>
-  <text x="640" y="76" text-anchor="middle" fill="#a1a19a" font-size="15">ALWAYS Break the Circuit &amp; Connect the Multimeter in Series — NEVER in Parallel</text>
+  <text x="640" y="76" text-anchor="middle" fill="#a1a19a" font-size="15">ALWAYS Break the Circuit &amp; Connect the Multimeter in Series - NEVER in Parallel</text>
 
   <!-- LEFT: CORRECT (SERIES) -->
   <g transform="translate(44, 108)">
     <rect width="690" height="408" rx="14" fill="#151b16" stroke="#2f5e42" stroke-width="2.5"/>
     <rect x="22" y="18" width="234" height="32" rx="16" fill="#142b1e" stroke="#4ade80" stroke-width="1.5"/>
-    <text x="139" y="39" text-anchor="middle" fill="#86efac" font-size="14" font-weight="700">✓ CORRECT — SERIES CONNECTION</text>
+    <text x="139" y="39" text-anchor="middle" fill="#86efac" font-size="14" font-weight="700">CORRECT - SERIES CONNECTION</text>
 
     <!-- Battery -->
     <g transform="translate(88, 174)">
@@ -67,7 +67,7 @@
   <g transform="translate(766, 108)">
     <rect width="470" height="408" rx="14" fill="#211414" stroke="#7f1d1d" stroke-width="2.5"/>
     <rect x="22" y="18" width="248" height="32" rx="16" fill="#3a1717" stroke="#f87171" stroke-width="1.5"/>
-    <text x="146" y="39" text-anchor="middle" fill="#fca5a5" font-size="14" font-weight="700">✕ WRONG — PARALLEL SHORT</text>
+    <text x="146" y="39" text-anchor="middle" fill="#fca5a5" font-size="14" font-weight="700">WRONG - PARALLEL SHORT</text>
 
     <!-- Battery -->
     <g transform="translate(54, 166)">
@@ -87,7 +87,7 @@
     <g transform="translate(260, 162)">
       <rect width="140" height="96" rx="12" fill="#2a1616" stroke="#f87171" stroke-width="3"/>
       <text x="70" y="38" text-anchor="middle" fill="#f87171" font-size="24" font-weight="800">DMM (A)</text>
-      <text x="70" y="64" text-anchor="middle" fill="#fca5a5" font-size="13" font-weight="700">⚡ SHORT!</text>
+      <text x="70" y="64" text-anchor="middle" fill="#fca5a5" font-size="13" font-weight="700">SHORT!</text>
       <text x="70" y="83" text-anchor="middle" fill="#e8e8e3" font-size="11">Internal R ≈ 0Ω</text>
     </g>
 

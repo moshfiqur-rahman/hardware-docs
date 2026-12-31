@@ -1,4 +1,4 @@
-> **Volume 01:** Basic Electronics, Tools & Repairing Fundamentals · **Level:** Beginner Level · **Topic:** Introduction to Computer Hardware Repairing
+> **Volume 01:** Basic Electronics, Tools & Repairing Fundamentals | **Level:** Beginner Level | **Topic:** Introduction to Computer Hardware Repairing
 
 ## ১. Computer Hardware Repairing কী?
 
@@ -19,7 +19,7 @@
 
 এসব সমস্যার প্রকৃত কারণ খুঁজে বের করে প্রয়োজন অনুযায়ী Component Repair, Replacement অথবা Circuit-Level Repair করার প্রক্রিয়াকে **Computer Hardware Repairing** বলা হয়।
 
-![Laptop-এর ভেতরের অংশ — Battery, Cooling Fan, Heat Pipe, NVMe SSD ও Motherboard](/images/volume-01/part-01/laptop-internal.jpg)
+![Laptop-এর ভেতরের অংশ - Battery, Cooling Fan, Heat Pipe, NVMe SSD ও Motherboard](/images/volume-01/part-01/laptop-internal.jpg)
 
 ### Hardware Repairing-এর মূল উদ্দেশ্য
 
@@ -134,7 +134,7 @@ Hardware Technician প্রথমে Charger, Battery, RAM এবং অন্
 
 শুরুতে Basic Hardware Servicing এবং Electronics-এর ভিত্তি শক্ত করতে হবে। এরপর ধাপে ধাপে Circuit Diagnosis, SMD Component Testing, Soldering এবং Chip-Level Repairing শিখতে হবে।
 
-কারণ, Motherboard-এর কোনো Component পরিবর্তন করতে গেলেও সেটি কীভাবে কাজ করে, কেন নষ্ট হয়েছে এবং নতুন Component সঠিকভাবে কাজ করছে কি না—এসব বোঝা প্রয়োজন।
+কারণ, Motherboard-এর কোনো Component পরিবর্তন করতে গেলেও সেটি কীভাবে কাজ করে, কেন নষ্ট হয়েছে এবং নতুন Component সঠিকভাবে কাজ করছে কি না - এসব বোঝা প্রয়োজন।
 
 ## ৩. Laptop ও Desktop-এর ইতিহাস ও বিবর্তন
 
@@ -222,7 +222,7 @@ Desktop-এর তুলনায় Laptop-এর Component অনেক বেশ
 
 ## ৪. Computer Hardware-এর Basic Architecture
 
-Computer Architecture বলতে একটি Computer-এর বিভিন্ন Hardware Component কীভাবে সাজানো থাকে, কীভাবে একে অপরের সঙ্গে যোগাযোগ করে এবং কীভাবে একসঙ্গে কাজ করে—সেই কাঠামোকে বোঝায়।
+Computer Architecture বলতে একটি Computer-এর বিভিন্ন Hardware Component কীভাবে সাজানো থাকে, কীভাবে একে অপরের সঙ্গে যোগাযোগ করে এবং কীভাবে একসঙ্গে কাজ করে - সেই কাঠামোকে বোঝায়।
 
 একজন Hardware Technician-এর জন্য এটি অত্যন্ত গুরুত্বপূর্ণ। কারণ কোনো Component নষ্ট হলে সেটি পুরো Computer-এর কোন অংশের কাজকে প্রভাবিত করছে, তা বুঝতে Hardware Architecture জানতে হয়।
 
@@ -347,7 +347,7 @@ Hardware Repairing শেখার আগে Laptop, Desktop এবং Motherboa
 
 Laptop হলো একটি Portable Personal Computer। এটি এমনভাবে তৈরি করা হয়, যাতে Display, Keyboard, Touchpad, Battery এবং অন্যান্য প্রয়োজনীয় Component একই Device-এর মধ্যে থাকে।
 
-![Laptop-এর বাহ্যিক প্রধান অংশ — Display Panel, Keyboard ও Touchpad](/images/volume-01/part-01/laptop-overview.jpg)
+![Laptop-এর বাহ্যিক প্রধান অংশ - Display Panel, Keyboard ও Touchpad](/images/volume-01/part-01/laptop-overview.jpg)
 
 #### Laptop-এর প্রধান অংশ
 
@@ -364,7 +364,7 @@ Laptop হলো একটি Portable Personal Computer। এটি এমন�
 
 Desktop Computer সাধারণত একটি নির্দিষ্ট জায়গায় রেখে ব্যবহার করা হয়। এর Component বিভিন্ন অংশে আলাদা থাকে।
 
-![Desktop Computer Case-এর ভেতরের অংশ — Motherboard, CPU Cooler, RAM, GPU ও PSU](/images/volume-01/part-01/desktop-internal.jpg)
+![Desktop Computer Case-এর ভেতরের অংশ - Motherboard, CPU Cooler, RAM, GPU ও PSU](/images/volume-01/part-01/desktop-internal.jpg)
 
 Desktop-এর প্রধান অংশ:
 
@@ -388,7 +388,7 @@ Motherboard হলো একটি Printed Circuit Board (PCB), যার ওপ
 
 Motherboard-এর কাজ শুধু Component ধরে রাখা নয়। এটি Power Distribution, Data Communication, Signal Control এবং Hardware Coordination-এর কাজও করে।
 
-![Desktop Motherboard-এর পূর্ণ গঠন — CPU Socket, RAM Slot, NVMe SSD, PCIe Slot ও VRM](/images/volume-01/part-01/motherboard-overview.jpg)
+![Desktop Motherboard-এর পূর্ণ গঠন - CPU Socket, RAM Slot, NVMe SSD, PCIe Slot ও VRM](/images/volume-01/part-01/motherboard-overview.jpg)
 
 #### Motherboard-এর গুরুত্বপূর্ণ অংশগুলো
 
@@ -527,7 +527,7 @@ Data Recovery একটি আলাদা দক্ষতার ক্ষেত
 
 Computer Hardware-এর সমস্যা বিভিন্ন ধরনের হতে পারে। একজন Technician-এর প্রথম দায়িত্ব হলো সমস্যার ধরন বুঝতে পারা।
 
-একটি Laptop চালু হচ্ছে না—এটি একটি **Symptom** বা লক্ষণ। কিন্তু এর পেছনে Power Circuit, RAM, BIOS, CPU অথবা অন্য কোনো Hardware-এর সমস্যা থাকতে পারে।
+একটি Laptop চালু হচ্ছে না - এটি একটি **Symptom** বা লক্ষণ। কিন্তু এর পেছনে Power Circuit, RAM, BIOS, CPU অথবা অন্য কোনো Hardware-এর সমস্যা থাকতে পারে।
 
 তাই **Symptom** এবং **Actual Fault**-এর মধ্যে পার্থক্য বুঝতে হবে।
 
@@ -707,7 +707,7 @@ Hardware Repairing ভালোভাবে শিখতে হলে শুধ�
 - Fuse
 - IC
 
-![বিভিন্ন আকারের SMD Ceramic Capacitor — আঙুলের ডগায় তুলনামূলক আকার](/images/volume-01/part-01/electronic-components.jpg)
+![বিভিন্ন আকারের SMD Ceramic Capacitor - আঙুলের ডগায় তুলনামূলক আকার](/images/volume-01/part-01/electronic-components.jpg)
 
 ### ৩. Multimeter Operation
 
@@ -723,7 +723,7 @@ Multimeter Hardware Repairing-এর সবচেয়ে গুরুত্বপ
 
 বিশেষ করে Voltage ও Resistance Measurement করার সময় সঠিক Mode এবং Probe Connection নির্বাচন করতে হবে।
 
-![Digital Multimeter (Fluke 115) — Voltage, Resistance, Continuity, Diode ও Capacitance Mode](/images/volume-01/part-01/digital-multimeter.jpg)
+![Digital Multimeter (Fluke 115) - Voltage, Resistance, Continuity, Diode ও Capacitance Mode](/images/volume-01/part-01/digital-multimeter.jpg)
 
 ### ৪. Soldering Knowledge
 
@@ -914,7 +914,7 @@ ESD-এর কারণে:
 
 ### ESD Protection-এর উপায়
 
-![ESD Protection সরঞ্জাম — Anti-Static Mat ও Wrist Strap-সহ Laptop কাজের জায়গা](/images/volume-01/part-01/esd-protection.jpg)
+![ESD Protection সরঞ্জাম - Anti-Static Mat ও Wrist Strap-সহ Laptop কাজের জায়গা](/images/volume-01/part-01/esd-protection.jpg)
 
 1. **Anti-Static Wrist Strap:** এটি হাতে পরা হয় এবং সঠিক ESD Grounding Point-এর সঙ্গে সংযুক্ত থাকে। এটি শরীরে জমে থাকা Static Charge নিয়ন্ত্রিতভাবে Discharge হতে সাহায্য করে।
 2. **Anti-Static Mat:** Motherboard ও Electronic Component রাখার জন্য ESD-Safe Work Surface হিসেবে ব্যবহার করা হয়।
@@ -926,7 +926,7 @@ ESD-এর কারণে:
 
 ## ১২. Professional Technician-এর দক্ষতা ও দায়িত্ব
 
-একজন Professional Hardware Technician শুধু Computer খুলতে বা Component পরিবর্তন করতে জানলেই দক্ষ হয়ে যান না। তাঁকে Technical Knowledge, Practical Skill, Diagnosis, Safety এবং Customer Handling—সবকিছুতে দক্ষ হতে হয়।
+একজন Professional Hardware Technician শুধু Computer খুলতে বা Component পরিবর্তন করতে জানলেই দক্ষ হয়ে যান না। তাঁকে Technical Knowledge, Practical Skill, Diagnosis, Safety এবং Customer Handling - সবকিছুতে দক্ষ হতে হয়।
 
 ### ১. Technical Knowledge
 

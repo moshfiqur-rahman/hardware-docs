@@ -6,7 +6,7 @@
   </defs>
   <rect width="1280" height="560" rx="18" fill="#141412" stroke="#2a2a27" stroke-width="2"/>
   <text x="640" y="48" text-anchor="middle" fill="#f0f0eb" font-size="27" font-weight="700">Series Circuit Diagram</text>
-  <text x="640" y="76" text-anchor="middle" fill="#a1a19a" font-size="15">Single Current Path — Same Current (I) Flows Through Every Component</text>
+  <text x="640" y="76" text-anchor="middle" fill="#a1a19a" font-size="15">Single Current Path - Same Current (I) Flows Through Every Component</text>
 
   <!-- Circuit Box -->
   <rect x="48" y="106" width="760" height="404" rx="14" fill="#0f0f0d" stroke="#2a2a27" stroke-width="2"/>
@@ -64,7 +64,7 @@
 
   <!-- Total Voltage Check Badge -->
   <rect x="330" y="328" width="290" height="44" rx="10" fill="#142b1e" stroke="#4ade80" stroke-width="1.5"/>
-  <text x="475" y="355" text-anchor="middle" fill="#86efac" font-size="15" font-weight="700">V₁ + V₂ = 4V + 8V = 12V ✓</text>
+  <text x="475" y="355" text-anchor="middle" fill="#86efac" font-size="15" font-weight="700">V₁ + V₂ = 4V + 8V = 12V</text>
 
   <!-- RIGHT PANEL: KEY RULES & CALCULATION -->
   <g transform="translate(838, 106)">
@@ -85,7 +85,7 @@
     </g>
 
     <rect x="24" y="326" width="346" height="58" rx="10" fill="#2a1c14" stroke="#b45309" stroke-width="1.5"/>
-    <text x="40" y="350" fill="#fcd34d" font-size="13" font-weight="700">⚠ If one component opens:</text>
+    <text x="40" y="350" fill="#fcd34d" font-size="13" font-weight="700">If one component opens:</text>
     <text x="40" y="370" fill="#e8e8e3" font-size="12.5">The entire series path stops (I = 0A).</text>
   </g>
 </svg>

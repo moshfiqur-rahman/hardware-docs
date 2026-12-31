@@ -1,8 +1,8 @@
-> **Volume 01:** Basic Electronics, Tools & Repairing Fundamentals · **Level:** Beginner to Intermediate · **Topic:** Tools Operation, Selection & Maintenance
+> **Volume 01:** Basic Electronics, Tools & Repairing Fundamentals | **Level:** Beginner to Intermediate | **Topic:** Tools Operation, Selection & Maintenance
 
 **টুলস পরিচালনা, সঠিক টুল নির্বাচন ও রক্ষণাবেক্ষণ**
 
-কম্পিউটার হার্ডওয়্যার বা ল্যাপটপ রিপেয়ারিংয়ের ক্ষেত্রে শুধু বিভিন্ন টুলের নাম জানলেই একজন ভালো টেকনিশিয়ান হওয়া যায় না। কোন কাজের জন্য কোন টুল ব্যবহার করতে হবে, কীভাবে ব্যবহার করতে হবে, কতটুকু সেটিং রাখতে হবে এবং কাজ শেষে কীভাবে টুলটি সংরক্ষণ করতে হবে—এসব বিষয়ও সমান গুরুত্বপূর্ণ।
+কম্পিউটার হার্ডওয়্যার বা ল্যাপটপ রিপেয়ারিংয়ের ক্ষেত্রে শুধু বিভিন্ন টুলের নাম জানলেই একজন ভালো টেকনিশিয়ান হওয়া যায় না। কোন কাজের জন্য কোন টুল ব্যবহার করতে হবে, কীভাবে ব্যবহার করতে হবে, কতটুকু সেটিং রাখতে হবে এবং কাজ শেষে কীভাবে টুলটি সংরক্ষণ করতে হবে - এসব বিষয়ও সমান গুরুত্বপূর্ণ।
 
 একজন অভিজ্ঞ টেকনিশিয়ান সাধারণত কাজ শুরু করার আগে তিনটি বিষয় নিশ্চিত করেন:
 
@@ -22,7 +22,7 @@
 
 ### ১.১ Screwdriver Set
 
-![ল্যাপটপের স্ক্রু ও Precision Screwdriver Set — সঠিক বিট নির্বাচন](/images/volume-01/part-03/screwdriver-bit-selection.jpg)
+![ল্যাপটপের স্ক্রু ও Precision Screwdriver Set - সঠিক বিট নির্বাচন](/images/volume-01/part-03/screwdriver-bit-selection.jpg)
 
 **পরিচিতি:** Screwdriver হলো স্ক্রু খোলা ও লাগানোর জন্য ব্যবহৃত একটি ম্যানুয়াল টুল।
 
@@ -73,7 +73,7 @@
 - Continuity পরীক্ষা।
 - Diode পরীক্ষা।
 - Current পরিমাপ।
-- Capacitor পরীক্ষা—যদি মিটারে এই সুবিধা থাকে।
+- Capacitor পরীক্ষা - যদি মিটারে এই সুবিধা থাকে।
 
 > **বাস্তব উদাহরণ:** একটি ল্যাপটপ চালু হচ্ছে না। আপনি মাদারবোর্ডের DC Jack থেকে পাওয়ার ইনপুট আসছে কি না পরীক্ষা করতে চান। এ ক্ষেত্রে মাল্টিমিটারের **DC Voltage Mode** ব্যবহার করবেন।
 
@@ -375,7 +375,7 @@ Professional Tools হলো এমন টুল, যেগুলো নিয়�
 
 ### ৩.৪ কোন টুলে বেশি বিনিয়োগ করা উচিত?
 
-প্রতিটি টুলে সবচেয়ে বেশি টাকা খরচ করতে হবে—এমন কোনো নিয়ম নেই।
+প্রতিটি টুলে সবচেয়ে বেশি টাকা খরচ করতে হবে - এমন কোনো নিয়ম নেই।
 
 তবে যেসব টুল সরাসরি **Measurement**, **Heating** এবং **Electrical Safety**-এর সঙ্গে যুক্ত, সেগুলোর মানের দিকে বেশি গুরুত্ব দেওয়া উচিত।
 
@@ -488,7 +488,7 @@ Continuity Mode দিয়ে দুটি Point-এর মধ্যে বৈদ
 4. এবার পরীক্ষার দুটি Point-এ Probe ধরুন।
 5. Beep ও Display Reading পর্যবেক্ষণ করুন।
 
-> **সতর্কতা:** Continuity Beep মানেই দুটি Point সম্পূর্ণ ভালো অবস্থায় আছে—এমন নয়। কিছু মিটারে নির্দিষ্ট Resistance-এর নিচে Beep হয়। তাই প্রয়োজন অনুযায়ী Resistance Reading-ও দেখতে হবে।
+> **সতর্কতা:** Continuity Beep মানেই দুটি Point সম্পূর্ণ ভালো অবস্থায় আছে - এমন নয়। কিছু মিটারে নির্দিষ্ট Resistance-এর নিচে Beep হয়। তাই প্রয়োজন অনুযায়ী Resistance Reading-ও দেখতে হবে।
 
 ### ৪.৫ Diode Test Mode
 
@@ -509,7 +509,7 @@ Diode Mode দিয়ে Diode-এর Forward Voltage Drop পরীক্ষা 
 4. Forward Reading দেখুন।
 5. Probe উল্টে Reverse Reading দেখুন।
 
-Silicon Diode-এর Forward Voltage Drop অনেক ক্ষেত্রে প্রায় `0.5V–0.8V` হতে পারে। তবে Diode-এর ধরন ও Measurement Condition অনুযায়ী Reading ভিন্ন হয়।
+Silicon Diode-এর Forward Voltage Drop অনেক ক্ষেত্রে প্রায় `0.5V-0.8V` হতে পারে। তবে Diode-এর ধরন ও Measurement Condition অনুযায়ী Reading ভিন্ন হয়।
 
 > **গুরুত্বপূর্ণ:** Diode Mode-এর Reading দেখে সব ধরনের Diode-এর ভালো-মন্দ নিশ্চিত করা যায় না। প্রয়োজনে Component খুলে পরীক্ষা করতে হয়।
 
@@ -589,7 +589,7 @@ Frequency Mode দিয়ে কোনো Signal-এর Frequency পরিমা
 
 Calibration হলো কোনো Measuring Instrument-এর Measurement Result-কে একটি নির্ভরযোগ্য Reference Standard-এর সঙ্গে তুলনা করে তার Accuracy যাচাই এবং প্রয়োজন অনুযায়ী সমন্বয় করার প্রক্রিয়া।
 
-সহজভাবে বললে, Multimeter যে Voltage বা Resistance দেখাচ্ছে, সেটি প্রকৃত মানের কতটা কাছাকাছি—তা যাচাই করাই Calibration-এর মূল উদ্দেশ্য।
+সহজভাবে বললে, Multimeter যে Voltage বা Resistance দেখাচ্ছে, সেটি প্রকৃত মানের কতটা কাছাকাছি - তা যাচাই করাই Calibration-এর মূল উদ্দেশ্য।
 
 ### ৫.২ Calibration কেন প্রয়োজন?
 
@@ -789,16 +789,16 @@ Soldering Station-এর Temperature Control হলো Soldering Tip-এর ত�
 
 | কাজের ধরন | আনুমানিক Temperature Range |
 |---|---|
-| সাধারণ ছোট SMD কাজ | 300–340°C |
-| সাধারণ Through-hole কাজ | 320–360°C |
-| তুলনামূলক বড় Grounded Pad | 340–380°C |
+| সাধারণ ছোট SMD কাজ | 300-340°C |
+| সাধারণ Through-hole কাজ | 320-360°C |
+| তুলনামূলক বড় Grounded Pad | 340-380°C |
 | Lead-Free Soldering | Alloy অনুযায়ী বেশি হতে পারে |
 
 > **নোট:** এগুলো কেবল প্রাথমিক ধারণা। বাস্তব কাজে Solder Alloy, Tip এবং PCB অনুযায়ী Temperature ঠিক করতে হবে।
 
 ### ৭.৫ Tip Selection
 
-![Soldering Tip-এর ধরন — Conical/Round, Chisel, Bevel ও Spoon/Gull Wing Tip](/images/volume-01/part-03/soldering-tip-types.png)
+![Soldering Tip-এর ধরন - Conical/Round, Chisel, Bevel ও Spoon/Gull Wing Tip](/images/volume-01/part-03/soldering-tip-types.png)
 
 সঠিক Tip নির্বাচন Temperature Control-এর মতোই গুরুত্বপূর্ণ।
 
@@ -924,7 +924,7 @@ BGA Rework সাধারণ Hot Air দিয়ে আন্দাজে কর�
 - উপযুক্ত Solder Ball ও Stencil।
 - Microscope বা Inspection Equipment।
 
-> **সতর্কতা:** শুধু Hot Air Station-এর Display-তে একটি Temperature সেট করলেই IC-এর নিচে সেই তাপমাত্রা পৌঁছাবে—এমন নয়।
+> **সতর্কতা:** শুধু Hot Air Station-এর Display-তে একটি Temperature সেট করলেই IC-এর নিচে সেই তাপমাত্রা পৌঁছাবে - এমন নয়।
 
 ## 09. Microscope Magnification
 
@@ -957,9 +957,9 @@ Laptop Motherboard-এ অনেক Component অত্যন্ত ছোট �
 
 | Magnification | সম্ভাব্য ব্যবহার |
 |---|---|
-| 5x–10x | সাধারণ Board Inspection |
-| 10x–20x | SMD Component Inspection |
-| 20x–40x | ছোট Component ও Solder Joint |
+| 5x-10x | সাধারণ Board Inspection |
+| 10x-20x | SMD Component Inspection |
+| 20x-40x | ছোট Component ও Solder Joint |
 | 40x বা বেশি | সূক্ষ্ম Inspection |
 
 এখানে প্রকৃত Magnification Microscope-এর Optical System, Camera, Display এবং Lens Configuration-এর ওপর নির্ভর করে।
@@ -1376,11 +1376,11 @@ Motherboard-এ Chip লাগানো অবস্থায় BIOS Read/Write �
 
 **টুল ব্যবহারের নিরাপত্তা**
 
-Hardware Repairing-এ নিরাপত্তা কোনো ঐচ্ছিক বিষয় নয়। একজন টেকনিশিয়ানকে নিজের নিরাপত্তা, Equipment এবং Motherboard—তিনটির সুরক্ষা নিশ্চিত করতে হবে।
+Hardware Repairing-এ নিরাপত্তা কোনো ঐচ্ছিক বিষয় নয়। একজন টেকনিশিয়ানকে নিজের নিরাপত্তা, Equipment এবং Motherboard - তিনটির সুরক্ষা নিশ্চিত করতে হবে।
 
 ### ১৪.১ ESD Safety
 
-![ESD Safety সেটআপ — Anti-Static Mat, Wrist Strap ও Fume Extractor](/images/volume-01/part-03/esd-safety-setup.jpg)
+![ESD Safety সেটআপ - Anti-Static Mat, Wrist Strap ও Fume Extractor](/images/volume-01/part-03/esd-safety-setup.jpg)
 
 ESD-এর পূর্ণরূপ **Electrostatic Discharge**।
 
@@ -1642,7 +1642,7 @@ Laptop Battery একটি গুরুত্বপূর্ণ Power Source।
 19. PCB Holder-এর কাজ কী?
 20. Tool Maintenance কেন প্রয়োজন?
 
-### C. MCQ — Multiple Choice Questions
+### C. MCQ - Multiple Choice Questions
 
 **১. Voltage Measurement-এর জন্য Multimeter-এর কোন Mode ব্যবহার করা হয়?**
 
@@ -1755,4 +1755,4 @@ Laptop Battery একটি গুরুত্বপূর্ণ Power Source।
 
 > **বিশেষ নির্দেশনা:** এই Part-এর Practical কাজগুলো শুধু পড়ে শেষ করবেন না। Multimeter, Soldering Station, Hot Air Station এবং অন্যান্য Equipment হাতে নিয়ে অনুশীলন করবেন। বিশেষ করে Live Circuit, AC Mains এবং Battery নিয়ে কাজ করার ক্ষেত্রে যথাযথ প্রশিক্ষণ ও নিরাপত্তা ছাড়া পরীক্ষা করবেন না।
 
-> **Part 03 সম্পন্ন — Tools Operation, Selection & Maintenance**
+> **Part 03 সম্পন্ন - Tools Operation, Selection & Maintenance**

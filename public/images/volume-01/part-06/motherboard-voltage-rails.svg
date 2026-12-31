@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 480" width="1280" height="480" font-family="Inter, Segoe UI, system-ui, sans-serif">
+  <rect width="1280" height="480" rx="18" fill="#141412" stroke="#2a2a27" stroke-width="2"/>
+  <text x="640" y="46" text-anchor="middle" fill="#f0f0eb" font-size="27" font-weight="700">Common Motherboard Power Rails &amp; Relative Resistance</text>
+  <text x="640" y="74" text-anchor="middle" fill="#a1a19a" font-size="15">General reference examples - always compare with schematic or known-good board (low Ω ≠ always short!)</text>
+
+  <!-- Rail Rows -->
+  <g transform="translate(56, 108)" font-size="14">
+    <!-- Header -->
+    <rect width="1168" height="38" rx="8" fill="#1b1b18" stroke="#2a2a27"/>
+    <text x="24" y="25" fill="#f0f0eb" font-weight="700">Power Rail</text>
+    <text x="220" y="25" fill="#f0f0eb" font-weight="700">Typical Function / Load</text>
+    <text x="660" y="25" fill="#f0f0eb" font-weight="700">Expected Resistance to GND (Qualitative)</text>
+    <text x="1030" y="25" fill="#f0f0eb" font-weight="700">Voltage Bar</text>
+
+    <!-- 19V -->
+    <rect y="48" width="1168" height="40" rx="6" fill="#0f0f0d" stroke="#2a2a27"/>
+    <text x="24" y="73" fill="#f87171" font-weight="800" font-family="Consolas, monospace">19V (VIN / B+)</text>
+    <text x="220" y="73" fill="#c8c8c1">Laptop adapter main input rail</text>
+    <text x="660" y="73" fill="#86efac" font-weight="600">High (kΩ+ range on healthy board)</text>
+    <rect x="1028" y="59" width="118" height="18" rx="5" fill="#f87171"/>
+
+    <!-- 12V -->
+    <rect y="94" width="1168" height="40" rx="6" fill="#161614" stroke="#2a2a27"/>
+    <text x="24" y="119" fill="#f5c451" font-weight="800" font-family="Consolas, monospace">12V</text>
+    <text x="220" y="119" fill="#c8c8c1">Desktop &amp; peripheral power circuits</text>
+    <text x="660" y="119" fill="#86efac" font-weight="600">Medium-High (check known-good board)</text>
+    <rect x="1028" y="105" width="76" height="18" rx="5" fill="#f5c451"/>
+
+    <!-- 5V -->
+    <rect y="140" width="1168" height="40" rx="6" fill="#0f0f0d" stroke="#2a2a27"/>
+    <text x="24" y="165" fill="#6ea8fe" font-weight="800" font-family="Consolas, monospace">5V (+5VALW)</text>
+    <text x="220" y="165" fill="#c8c8c1">USB ports, audio, fan &amp; controllers</text>
+    <text x="660" y="165" fill="#9ec5fe" font-weight="600">Medium (hundreds Ω - kΩ)</text>
+    <rect x="1028" y="151" width="38" height="18" rx="5" fill="#6ea8fe"/>
+
+    <!-- 3.3V -->
+    <rect y="186" width="1168" height="40" rx="6" fill="#161614" stroke="#2a2a27"/>
+    <text x="24" y="211" fill="#4ade80" font-weight="800" font-family="Consolas, monospace">3.3V (+3VALW)</text>
+    <text x="220" y="211" fill="#c8c8c1">EC/KBC, BIOS, logic &amp; controller circuits</text>
+    <text x="660" y="211" fill="#9ec5fe" font-weight="600">Medium (hundreds Ω - kΩ)</text>
+    <rect x="1028" y="197" width="26" height="18" rx="5" fill="#4ade80"/>
+
+    <!-- 1.8V / 1.05V -->
+    <rect y="232" width="1168" height="40" rx="6" fill="#0f0f0d" stroke="#2a2a27"/>
+    <text x="24" y="257" fill="#c084fc" font-weight="800" font-family="Consolas, monospace">1.8V / 1.05V</text>
+    <text x="220" y="257" fill="#c8c8c1">Memory, PCH/Chipset &amp; digital logic</text>
+    <text x="660" y="257" fill="#f5d98a" font-weight="600">Lower (tens - hundreds Ω normal)</text>
+    <rect x="1028" y="243" width="16" height="18" rx="5" fill="#c084fc"/>
+
+    <!-- CPU/GPU Core -->
+    <rect y="278" width="1168" height="40" rx="6" fill="#161614" stroke="#f5c451" stroke-width="1.2"/>
+    <text x="24" y="303" fill="#f5d98a" font-weight="800" font-family="Consolas, monospace">CPU / GPU Core</text>
+    <text x="220" y="303" fill="#c8c8c1">Processor &amp; graphics core (high current)</text>
+    <text x="660" y="303" fill="#fca5a5" font-weight="600">Very Low (often 1-20 Ω is NORMAL!)</text>
+    <rect x="1028" y="289" width="10" height="18" rx="5" fill="#f5d98a"/>
+  </g>
+
+  <text x="640" y="456" text-anchor="middle" fill="#a1a19a" font-size="13">Note: CPU/GPU internal silicon junctions and parallel decoupling capacitors naturally give low ohm readings - do not confuse with a dead short.</text>
+</svg>

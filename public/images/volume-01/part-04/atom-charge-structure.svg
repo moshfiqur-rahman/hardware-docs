@@ -43,16 +43,16 @@
     <rect width="540" height="84" rx="12" fill="#2a1616" stroke="#f87171" stroke-width="2"/>
     <circle cx="48" cy="42" r="22" fill="#dc2626" stroke="#fca5a5" stroke-width="2"/>
     <text x="48" y="50" text-anchor="middle" fill="#fff" font-size="22" font-weight="800">+</text>
-    <text x="90" y="36" fill="#f0f0eb" font-size="19" font-weight="700">Proton — Positive Charge (+)</text>
-    <text x="90" y="62" fill="#fca5a5" font-size="14">Located inside the Nucleus · Fixed in position</text>
+    <text x="90" y="36" fill="#f0f0eb" font-size="19" font-weight="700">Proton - Positive Charge (+)</text>
+    <text x="90" y="62" fill="#fca5a5" font-size="14">Located inside the Nucleus | Fixed in position</text>
 
     <!-- Neutron -->
     <g transform="translate(0, 102)">
       <rect width="540" height="84" rx="12" fill="#1b1b18" stroke="#52525b" stroke-width="2"/>
       <circle cx="48" cy="42" r="22" fill="#52525b" stroke="#a1a1aa" stroke-width="2"/>
       <text x="48" y="49" text-anchor="middle" fill="#e8e8e3" font-size="18" font-weight="700">0</text>
-      <text x="90" y="36" fill="#f0f0eb" font-size="19" font-weight="700">Neutron — Neutral (No Charge)</text>
-      <text x="90" y="62" fill="#a1a19a" font-size="14">Located inside the Nucleus · Adds atomic mass</text>
+      <text x="90" y="36" fill="#f0f0eb" font-size="19" font-weight="700">Neutron - Neutral (No Charge)</text>
+      <text x="90" y="62" fill="#a1a19a" font-size="14">Located inside the Nucleus | Adds atomic mass</text>
     </g>
 
     <!-- Electron -->
@@ -60,8 +60,8 @@
       <rect width="540" height="96" rx="12" fill="#152238" stroke="#6ea8fe" stroke-width="2"/>
       <circle cx="48" cy="48" r="22" fill="#2563eb" stroke="#9ec5fe" stroke-width="2"/>
       <text x="48" y="56" text-anchor="middle" fill="#fff" font-size="24" font-weight="800">−</text>
-      <text x="90" y="38" fill="#f0f0eb" font-size="19" font-weight="700">Electron — Negative Charge (−)</text>
-      <text x="90" y="64" fill="#9ec5fe" font-size="14">Orbits outside the Nucleus · Free electrons move</text>
+      <text x="90" y="38" fill="#f0f0eb" font-size="19" font-weight="700">Electron - Negative Charge (−)</text>
+      <text x="90" y="64" fill="#9ec5fe" font-size="14">Orbits outside the Nucleus | Free electrons move</text>
       <text x="90" y="82" fill="#9ec5fe" font-size="13.5">through conductors to create Electric Current!</text>
     </g>
   </g>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 490" width="1280" height="490" font-family="Inter, Segoe UI, system-ui, sans-serif">
+  <rect width="1280" height="490" rx="18" fill="#141412" stroke="#2a2a27" stroke-width="2"/>
+  <text x="640" y="46" text-anchor="middle" fill="#f0f0eb" font-size="27" font-weight="700">In-Circuit vs Out-of-Circuit Resistance Measurement</text>
+  <text x="640" y="74" text-anchor="middle" fill="#a1a19a" font-size="15">Why a healthy 10 kΩ resistor can read 5 kΩ on the motherboard - always isolate before confirming a fault</text>
+
+  <!-- In-Circuit Panel -->
+  <g transform="translate(52, 108)">
+    <rect width="568" height="338" rx="14" fill="#0f0f0d" stroke="#f5c451" stroke-width="2"/>
+    <text x="284" y="36" text-anchor="middle" fill="#f5c451" font-size="20" font-weight="700">In-Circuit Testing (On PCB)</text>
+    <text x="284" y="60" text-anchor="middle" fill="#a1a19a" font-size="13">Fast initial check - parallel path affects reading</text>
+
+    <!-- Parallel Circuit Diagram -->
+    <g transform="translate(64, 92)">
+      <!-- Main rails -->
+      <line x1="20" y1="70" x2="110" y2="70" stroke="#c8c8c1" stroke-width="3.5"/>
+      <line x1="330" y1="70" x2="420" y2="70" stroke="#c8c8c1" stroke-width="3.5"/>
+      <circle cx="110" cy="70" r="5" fill="#f5c451"/>
+      <circle cx="330" cy="70" r="5" fill="#f5c451"/>
+      <!-- Top branch: R1 (target) -->
+      <line x1="110" y1="70" x2="110" y2="30" stroke="#c8c8c1" stroke-width="3.5"/>
+      <line x1="110" y1="30" x2="150" y2="30" stroke="#c8c8c1" stroke-width="3.5"/>
+      <rect x="150" y="12" width="140" height="36" rx="6" fill="#152238" stroke="#6ea8fe" stroke-width="2.2"/>
+      <text x="220" y="35" text-anchor="middle" fill="#9ec5fe" font-size="14" font-weight="700" font-family="Consolas, monospace">R1 = 10 kΩ</text>
+      <line x1="290" y1="30" x2="330" y2="30" stroke="#c8c8c1" stroke-width="3.5"/>
+      <line x1="330" y1="30" x2="330" y2="70" stroke="#c8c8c1" stroke-width="3.5"/>
+      <!-- Bottom branch: R_parallel (other circuit) -->
+      <line x1="110" y1="70" x2="110" y2="116" stroke="#f5c451" stroke-width="3" stroke-dasharray="6,4"/>
+      <line x1="110" y1="116" x2="150" y2="116" stroke="#f5c451" stroke-width="3" stroke-dasharray="6,4"/>
+      <rect x="150" y="98" width="140" height="36" rx="6" fill="#2b2310" stroke="#f5c451" stroke-width="2" stroke-dasharray="5,3"/>
+      <text x="220" y="121" text-anchor="middle" fill="#f5d98a" font-size="13.5" font-weight="700" font-family="Consolas, monospace">Parallel = 10 kΩ</text>
+      <line x1="290" y1="116" x2="330" y2="116" stroke="#f5c451" stroke-width="3" stroke-dasharray="6,4"/>
+      <line x1="330" y1="116" x2="330" y2="70" stroke="#f5c451" stroke-width="3" stroke-dasharray="6,4"/>
+      <!-- Probes -->
+      <text x="20" y="54" fill="#f87171" font-size="12" font-weight="700">RED</text>
+      <text x="415" y="54" text-anchor="end" fill="#9ec5fe" font-size="12" font-weight="700">BLACK</text>
+    </g>
+
+    <!-- DMM Result Box -->
+    <rect x="74" y="250" width="420" height="62" rx="10" fill="#2b2310" stroke="#f5c451" stroke-width="1.6"/>
+    <text x="284" y="278" text-anchor="middle" fill="#f5d98a" font-size="22" font-weight="800" font-family="Consolas, monospace">DMM Reads: 5.0 kΩ (!)</text>
+    <text x="284" y="300" text-anchor="middle" fill="#c8c8c1" font-size="12.5">Parallel path formula: 10k ∥ 10k = 5 kΩ - NOT necessarily faulty!</text>
+  </g>
+
+  <!-- Out-of-Circuit Panel -->
+  <g transform="translate(660, 108)">
+    <rect width="568" height="338" rx="14" fill="#0f0f0d" stroke="#4ade80" stroke-width="2"/>
+    <text x="284" y="36" text-anchor="middle" fill="#4ade80" font-size="20" font-weight="700">Out-of-Circuit Testing (Isolated)</text>
+    <text x="284" y="60" text-anchor="middle" fill="#a1a19a" font-size="13">One leg lifted or removed - accurate component value</text>
+
+    <!-- Isolated Circuit Diagram -->
+    <g transform="translate(64, 92)">
+      <!-- Main rails -->
+      <line x1="20" y1="30" x2="150" y2="30" stroke="#c8c8c1" stroke-width="3.5"/>
+      <rect x="150" y="12" width="140" height="36" rx="6" fill="#142b1e" stroke="#4ade80" stroke-width="2.4"/>
+      <text x="220" y="35" text-anchor="middle" fill="#86efac" font-size="14" font-weight="700" font-family="Consolas, monospace">R1 = 10 kΩ</text>
+      <line x1="290" y1="30" x2="420" y2="30" stroke="#c8c8c1" stroke-width="3.5"/>
+      <!-- Open/Disconnected Gap -->
+      <text x="220" y="96" text-anchor="middle" fill="#4ade80" font-size="13.5" font-weight="700">Disconnected from PCB Parallel Paths</text>
+      <rect x="150" y="108" width="140" height="28" rx="6" fill="#181816" stroke="#2a2a27"/>
+      <text x="220" y="126" text-anchor="middle" fill="#6b6b63" font-size="12" font-family="Consolas, monospace">No parallel current</text>
+      <!-- Probes -->
+      <text x="20" y="18" fill="#f87171" font-size="12" font-weight="700">RED</text>
+      <text x="415" y="18" text-anchor="end" fill="#9ec5fe" font-size="12" font-weight="700">BLACK</text>
+    </g>
+
+    <!-- DMM Result Box -->
+    <rect x="74" y="250" width="420" height="62" rx="10" fill="#142b1e" stroke="#4ade80" stroke-width="1.6"/>
+    <text x="284" y="278" text-anchor="middle" fill="#86efac" font-size="22" font-weight="800" font-family="Consolas, monospace">DMM Reads: 10.0 kΩ</text>
+    <text x="284" y="300" text-anchor="middle" fill="#c8c8c1" font-size="12.5">True value confirmed - rule: test in-circuit first, isolate if suspect</text>
+  </g>
+</svg>

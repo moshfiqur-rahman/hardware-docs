@@ -1,5 +1,4 @@
 // ভলিউম ও পার্টের নাম এখানে বদলান। parts অ্যারেতে নতুন নাম যোগ করলেই সাইডবারে আসবে।
-const blank = (n: number) => Array.from({ length: n }, (_, i) => `Part ${String(i + 1).padStart(2, "0")}`);
 export const volumes = [
   {
     title: "Volume 01: Basic Electronics ও Tools",
@@ -8,8 +7,10 @@ export const volumes = [
       "Part 02: Complete Repairing Tools & Equipment",
       "Part 03: Tools Operation, Selection & Maintenance",
       "Part 04: Basic Electricity & Electronics",
-      ...blank(8).slice(4),
+      "Part 05: Electronic Components - Identification & Working Principles",
+      "Part 06: Component Testing & Identification",
+      "Part 07: Basic Digital Electronics for Repairing",
+      "Part 08: Soldering & Basic PCB Repairing",
     ],
   },
-  ...[2, 3, 4, 5, 6].map((n) => ({ title: `Volume 0${n}`, parts: blank(1) })),
 ];

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 480" width="1280" height="480" font-family="Inter, Segoe UI, system-ui, sans-serif">
+  <rect width="1280" height="480" rx="18" fill="#141412" stroke="#2a2a27" stroke-width="2"/>
+  <text x="640" y="46" text-anchor="middle" fill="#f0f0eb" font-size="26" font-weight="700">Logic Gate Truth Table Matrix &amp; Motherboard Enable Example</text>
+  <text x="640" y="74" text-anchor="middle" fill="#a1a19a" font-size="14.5">Side-by-Side Output Comparison for All 2-Input Combinations (2² = 4 States)</text>
+
+  <!-- Left: Full Combined Truth Table -->
+  <g transform="translate(52, 108)">
+    <rect width="688" height="332" rx="14" fill="#0f0f0d" stroke="#2a2a27" stroke-width="2"/>
+    <text x="344" y="34" text-anchor="middle" fill="#f5c451" font-size="16" font-weight="700">Combined 2-Input Truth Table</text>
+
+    <!-- Header bar -->
+    <rect x="24" y="54" width="640" height="42" rx="8" fill="#1a1a17" stroke="#2a2a27"/>
+    <g font-size="14" font-weight="700" text-anchor="middle">
+      <text x="66" y="80" fill="#f0f0eb">A</text>
+      <text x="130" y="80" fill="#f0f0eb">B</text>
+      <text x="218" y="80" fill="#6ea8fe">AND</text>
+      <text x="304" y="80" fill="#4ade80">OR</text>
+      <text x="392" y="80" fill="#f87171">NAND</text>
+      <text x="478" y="80" fill="#a78bfa">NOR</text>
+      <text x="560" y="80" fill="#38bdf8">XOR</text>
+      <text x="632" y="80" fill="#fb923c">XNOR</text>
+    </g>
+
+    <!-- Divider between inputs and outputs -->
+    <line x1="168" y1="54" x2="168" y2="296" stroke="#3a3a36" stroke-width="2"/>
+
+    <!-- Row 1: 0 0 -->
+    <rect x="24" y="106" width="640" height="44" rx="6" fill="#141412"/>
+    <g font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" text-anchor="middle">
+      <text x="66" y="134" fill="#a1a19a">0</text><text x="130" y="134" fill="#a1a19a">0</text>
+      <text x="218" y="134" fill="#5c5c56">0</text><text x="304" y="134" fill="#5c5c56">0</text>
+      <text x="392" y="134" fill="#f87171">1</text><text x="478" y="134" fill="#a78bfa">1</text>
+      <text x="560" y="134" fill="#5c5c56">0</text><text x="632" y="134" fill="#fb923c">1</text>
+    </g>
+    <!-- Row 2: 0 1 -->
+    <rect x="24" y="156" width="640" height="44" rx="6" fill="#181816"/>
+    <g font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" text-anchor="middle">
+      <text x="66" y="184" fill="#a1a19a">0</text><text x="130" y="184" fill="#f0f0eb">1</text>
+      <text x="218" y="184" fill="#5c5c56">0</text><text x="304" y="184" fill="#4ade80">1</text>
+      <text x="392" y="184" fill="#f87171">1</text><text x="478" y="184" fill="#5c5c56">0</text>
+      <text x="560" y="184" fill="#38bdf8">1</text><text x="632" y="184" fill="#5c5c56">0</text>
+    </g>
+    <!-- Row 3: 1 0 -->
+    <rect x="24" y="206" width="640" height="44" rx="6" fill="#141412"/>
+    <g font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" text-anchor="middle">
+      <text x="66" y="234" fill="#f0f0eb">1</text><text x="130" y="234" fill="#a1a19a">0</text>
+      <text x="218" y="234" fill="#5c5c56">0</text><text x="304" y="234" fill="#4ade80">1</text>
+      <text x="392" y="234" fill="#f87171">1</text><text x="478" y="234" fill="#5c5c56">0</text>
+      <text x="560" y="234" fill="#38bdf8">1</text><text x="632" y="234" fill="#5c5c56">0</text>
+    </g>
+    <!-- Row 4: 1 1 -->
+    <rect x="24" y="256" width="640" height="44" rx="6" fill="#181816"/>
+    <g font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700" text-anchor="middle">
+      <text x="66" y="284" fill="#f0f0eb">1</text><text x="130" y="284" fill="#f0f0eb">1</text>
+      <text x="218" y="284" fill="#6ea8fe">1</text><text x="304" y="284" fill="#4ade80">1</text>
+      <text x="392" y="284" fill="#5c5c56">0</text><text x="478" y="284" fill="#5c5c56">0</text>
+      <text x="560" y="284" fill="#5c5c56">0</text><text x="632" y="284" fill="#fb923c">1</text>
+    </g>
+    <text x="344" y="319" text-anchor="middle" fill="#a1a19a" font-size="12.5">Note: Highlighted values indicate Logic HIGH (1) | Dimmed values indicate Logic LOW (0)</text>
+  </g>
+
+  <!-- Right: Practical Motherboard AND Gate Example -->
+  <g transform="translate(770, 108)">
+    <rect width="458" height="332" rx="14" fill="#0f0f0d" stroke="#6ea8fe" stroke-width="2"/>
+    <text x="229" y="34" text-anchor="middle" fill="#6ea8fe" font-size="16" font-weight="700">Practical Motherboard Example</text>
+    <text x="229" y="58" text-anchor="middle" fill="#a1a19a" font-size="13">Power Enable Condition Using AND Gate</text>
+
+    <!-- Inputs -->
+    <rect x="26" y="88" width="144" height="44" rx="8" fill="#14291d" stroke="#4ade80" stroke-width="2"/>
+    <text x="98" y="108" text-anchor="middle" fill="#4ade80" font-size="12.5" font-weight="700">PWR_GOOD (3.3V)</text>
+    <text x="98" y="124" text-anchor="middle" fill="#c8c8c1" font-size="11">Input A = 1</text>
+
+    <rect x="26" y="156" width="144" height="44" rx="8" fill="#14291d" stroke="#4ade80" stroke-width="2"/>
+    <text x="98" y="176" text-anchor="middle" fill="#4ade80" font-size="12.5" font-weight="700">EC_ENABLE (3.3V)</text>
+    <text x="98" y="192" text-anchor="middle" fill="#c8c8c1" font-size="11">Input B = 1</text>
+
+    <!-- Wires -->
+    <line x1="170" y1="110" x2="214" y2="110" stroke="#4ade80" stroke-width="3"/>
+    <line x1="170" y1="178" x2="214" y2="178" stroke="#4ade80" stroke-width="3"/>
+
+    <!-- AND Gate -->
+    <path d="M214 96 L254 96 A 48 48 0 0 1 254 192 L214 192 Z" fill="#162233" stroke="#6ea8fe" stroke-width="3.5"/>
+    <text x="252" y="149" text-anchor="middle" fill="#f0f0eb" font-size="16" font-weight="700">AND</text>
+
+    <!-- Output -->
+    <line x1="302" y1="144" x2="332" y2="144" stroke="#4ade80" stroke-width="3"/>
+    <polygon points="340,144 328,137 328,151" fill="#4ade80"/>
+    <rect x="342" y="116" width="94" height="56" rx="8" fill="#14291d" stroke="#4ade80" stroke-width="2"/>
+    <text x="389" y="140" text-anchor="middle" fill="#4ade80" font-size="13" font-weight="700">SYS_EN</text>
+    <text x="389" y="159" text-anchor="middle" fill="#f0f0eb" font-size="12">HIGH (1)</text>
+
+    <!-- Diagnostic Note -->
+    <rect x="26" y="228" width="406" height="82" rx="10" fill="#181816" stroke="#2a2a27"/>
+    <text x="44" y="253" fill="#f5c451" font-size="13" font-weight="700">Repair Tip (Troubleshooting):</text>
+    <text x="44" y="275" fill="#c8c8c1" font-size="12.5">- If either PWR_GOOD or EC_ENABLE drops to 0V,</text>
+    <text x="44" y="295" fill="#c8c8c1" font-size="12.5">  SYS_EN stays LOW (0) and the next rail won't turn on.</text>
+  </g>
+</svg>

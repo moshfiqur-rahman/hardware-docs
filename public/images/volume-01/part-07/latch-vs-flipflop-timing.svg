@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 540" width="1280" height="540" font-family="Inter, Segoe UI, system-ui, sans-serif">
+  <rect width="1280" height="540" rx="18" fill="#141412" stroke="#2a2a27" stroke-width="2"/>
+  <text x="640" y="46" text-anchor="middle" fill="#f0f0eb" font-size="26" font-weight="700">Latch vs Flip-Flop Timing &amp; Flip-Flop Types</text>
+  <text x="640" y="74" text-anchor="middle" fill="#a1a19a" font-size="14.5">Level-Sensitive (D Latch) Follows Input During HIGH Enable · Edge-Triggered (D Flip-Flop) Updates Only on Rising Clock Edge</text>
+
+  <!-- Timing Waveform Comparison -->
+  <g transform="translate(56, 104)">
+    <rect width="1168" height="270" rx="14" fill="#0f0f0d" stroke="#2a2a27" stroke-width="2"/>
+
+    <!-- Vertical Rising Edge Guides -->
+    <g stroke="#3a3a36" stroke-width="1.5" stroke-dasharray="4 4">
+      <line x1="280" y1="36" x2="280" y2="250"/>
+      <line x1="540" y1="36" x2="540" y2="250"/>
+      <line x1="800" y1="36" x2="800" y2="250"/>
+      <line x1="1060" y1="36" x2="1060" y2="250"/>
+    </g>
+
+    <!-- Highlighted transparent window for Latch -->
+    <rect x="280" y="44" width="130" height="196" fill="#4ade80" opacity="0.06"/>
+    <rect x="540" y="44" width="130" height="196" fill="#4ade80" opacity="0.06"/>
+    <rect x="800" y="44" width="130" height="196" fill="#4ade80" opacity="0.06"/>
+
+    <!-- Clock / Enable -->
+    <text x="30" y="68" fill="#38bdf8" font-size="13.5" font-weight="700">CLK / Enable</text>
+    <polyline points="200,82 280,82 280,46 410,46 410,82 540,82 540,46 670,46 670,82 800,82 800,46 930,46 930,82 1060,82 1060,46 1120,46"
+      fill="none" stroke="#38bdf8" stroke-width="3"/>
+    <!-- Edge arrows -->
+    <polygon points="280,54 274,66 286,66" fill="#f5c451"/>
+    <polygon points="540,54 534,66 546,66" fill="#f5c451"/>
+    <polygon points="800,54 794,66 806,66" fill="#f5c451"/>
+    <polygon points="1060,54 1054,66 1066,66" fill="#f5c451"/>
+
+    <!-- Data Input D -->
+    <text x="30" y="124" fill="#c8c8c1" font-size="13.5" font-weight="700">Data Input (D)</text>
+    <polyline points="200,138 240,138 240,102 350,102 350,138 480,138 480,102 610,102 610,138 860,138 860,102 990,102 990,138 1120,138"
+      fill="none" stroke="#c8c8c1" stroke-width="3"/>
+
+    <!-- Q (Latch - Level Sensitive) -->
+    <text x="30" y="180" fill="#4ade80" font-size="13.5" font-weight="700">Q (D Latch)</text>
+    <text x="30" y="196" fill="#a1a19a" font-size="11">Level-Sensitive</text>
+    <polyline points="200,194 280,194 280,158 350,158 350,194 540,194 540,158 610,158 610,194 860,194 860,158 1060,158 1060,194 1120,194"
+      fill="none" stroke="#4ade80" stroke-width="3.5"/>
+
+    <!-- Q (Flip-Flop - Edge Triggered) -->
+    <text x="30" y="234" fill="#f5c451" font-size="13.5" font-weight="700">Q (D Flip-Flop)</text>
+    <text x="30" y="250" fill="#a1a19a" font-size="11">Rising-Edge</text>
+    <polyline points="200,248 280,248 280,212 800,212 800,248 1120,248"
+      fill="none" stroke="#f5c451" stroke-width="3.5"/>
+    <text x="540" y="205" text-anchor="middle" fill="#a1a19a" font-size="11">Changes mid-pulse!</text>
+    <text x="540" y="234" text-anchor="middle" fill="#f5c451" font-size="11" font-weight="600">Holds D sampled at rising edge</text>
+  </g>
+
+  <!-- Bottom 4 Flip-Flop Summary Cards -->
+  <g transform="translate(56, 396)">
+    <g>
+      <rect width="276" height="112" rx="12" fill="#0f0f0d" stroke="#6ea8fe" stroke-width="2"/>
+      <text x="138" y="30" text-anchor="middle" fill="#6ea8fe" font-size="16" font-weight="700">SR Flip-Flop</text>
+      <text x="138" y="54" text-anchor="middle" fill="#c8c8c1" font-size="12.5">S=1, R=0 ⇒ Set (1)</text>
+      <text x="138" y="74" text-anchor="middle" fill="#c8c8c1" font-size="12.5">S=0, R=1 ⇒ Reset (0)</text>
+      <text x="138" y="94" text-anchor="middle" fill="#f87171" font-size="12">S=1, R=1 ⇒ Invalid</text>
+    </g>
+    <g transform="translate(297, 0)">
+      <rect width="276" height="112" rx="12" fill="#0f0f0d" stroke="#4ade80" stroke-width="2"/>
+      <text x="138" y="30" text-anchor="middle" fill="#4ade80" font-size="16" font-weight="700">D Flip-Flop</text>
+      <text x="138" y="58" text-anchor="middle" fill="#c8c8c1" font-size="12.5">Captures D on Clock Edge</text>
+      <text x="138" y="80" text-anchor="middle" fill="#a1a19a" font-size="12">Core of Registers &amp; Data Storage</text>
+    </g>
+    <g transform="translate(594, 0)">
+      <rect width="276" height="112" rx="12" fill="#0f0f0d" stroke="#f5c451" stroke-width="2"/>
+      <text x="138" y="30" text-anchor="middle" fill="#f5c451" font-size="16" font-weight="700">JK Flip-Flop</text>
+      <text x="138" y="54" text-anchor="middle" fill="#c8c8c1" font-size="12.5">00=Hold · 01=Reset · 10=Set</text>
+      <text x="138" y="78" text-anchor="middle" fill="#f5c451" font-size="12.5" font-weight="700">J=1, K=1 ⇒ Toggle Output</text>
+      <text x="138" y="96" text-anchor="middle" fill="#a1a19a" font-size="11.5">Eliminates invalid SR state</text>
+    </g>
+    <g transform="translate(892, 0)">
+      <rect width="276" height="112" rx="12" fill="#0f0f0d" stroke="#a78bfa" stroke-width="2"/>
+      <text x="138" y="30" text-anchor="middle" fill="#a78bfa" font-size="16" font-weight="700">T Flip-Flop</text>
+      <text x="138" y="58" text-anchor="middle" fill="#c8c8c1" font-size="12.5">T=0 ⇒ Hold · T=1 ⇒ Toggle</text>
+      <text x="138" y="80" text-anchor="middle" fill="#a1a19a" font-size="12">Used in Counters &amp; Dividers</text>
+    </g>
+  </g>
+</svg>

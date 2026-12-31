@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 460" width="1280" height="460" font-family="Inter, Segoe UI, system-ui, sans-serif">
+  <rect width="1280" height="460" rx="18" fill="#141412" stroke="#2a2a27" stroke-width="2"/>
+  <text x="640" y="46" text-anchor="middle" fill="#f0f0eb" font-size="26" font-weight="700">Operational Amplifier (Op-Amp) vs Voltage Comparator</text>
+  <text x="640" y="74" text-anchor="middle" fill="#a1a19a" font-size="14.5">Similar Triangle Symbol - Completely Different Purpose: Linear Amplification vs Digital Threshold Switching</text>
+
+  <!-- Left: Op-Amp -->
+  <g transform="translate(56, 106)">
+    <rect width="560" height="314" rx="14" fill="#0f0f0d" stroke="#6ea8fe" stroke-width="2"/>
+    <text x="280" y="36" text-anchor="middle" fill="#6ea8fe" font-size="19" font-weight="700">Op-Amp (e.g. LM358)</text>
+    <!-- Symbol -->
+    <line x1="70" y1="120" x2="140" y2="120" stroke="#4ade80" stroke-width="4"/>
+    <line x1="70" y1="184" x2="140" y2="184" stroke="#f87171" stroke-width="4"/>
+    <polygon points="140,86 140,218 286,152" fill="#181816" stroke="#6ea8fe" stroke-width="3.5"/>
+    <text x="158" y="128" fill="#4ade80" font-size="22" font-weight="700">+</text>
+    <text x="160" y="191" fill="#f87171" font-size="24" font-weight="700">−</text>
+    <line x1="286" y1="152" x2="360" y2="152" stroke="#f5c451" stroke-width="4"/>
+    <text x="58" y="125" text-anchor="end" fill="#4ade80" font-size="13" font-weight="700">V+</text>
+    <text x="58" y="189" text-anchor="end" fill="#f87171" font-size="13" font-weight="700">V−</text>
+    <!-- Analog wave mini box -->
+    <rect x="364" y="96" width="166" height="112" rx="10" fill="#181816" stroke="#2a2a27"/>
+    <path d="M382 152 Q414 102, 446 152 T510 152" fill="none" stroke="#f5c451" stroke-width="4"/>
+    <text x="447" y="196" text-anchor="middle" fill="#f5c451" font-size="12" font-weight="700">Smooth Analog Output</text>
+    <!-- Formula -->
+    <rect x="70" y="238" width="460" height="52" rx="10" fill="#181816" stroke="#2a2a27"/>
+    <text x="300" y="269" text-anchor="middle" fill="#9ec5fe" font-size="17" font-weight="700" font-family="Consolas, monospace">V_out = A × (V_+ − V_−)</text>
+  </g>
+
+  <!-- Right: Comparator -->
+  <g transform="translate(664, 106)">
+    <rect width="560" height="314" rx="14" fill="#0f0f0d" stroke="#4ade80" stroke-width="2"/>
+    <text x="280" y="36" text-anchor="middle" fill="#4ade80" font-size="19" font-weight="700">Comparator (e.g. LM393)</text>
+    <!-- Symbol -->
+    <line x1="70" y1="120" x2="140" y2="120" stroke="#4ade80" stroke-width="4"/>
+    <line x1="70" y1="184" x2="140" y2="184" stroke="#f87171" stroke-width="4"/>
+    <polygon points="140,86 140,218 286,152" fill="#181816" stroke="#4ade80" stroke-width="3.5"/>
+    <text x="158" y="128" fill="#4ade80" font-size="22" font-weight="700">+</text>
+    <text x="160" y="191" fill="#f87171" font-size="24" font-weight="700">−</text>
+    <line x1="286" y1="152" x2="360" y2="152" stroke="#a78bfa" stroke-width="4"/>
+    <text x="58" y="125" text-anchor="end" fill="#4ade80" font-size="12.5" font-weight="700">V_IN</text>
+    <text x="58" y="189" text-anchor="end" fill="#f87171" font-size="12.5" font-weight="700">V_REF</text>
+    <!-- Square wave mini box -->
+    <rect x="364" y="96" width="166" height="112" rx="10" fill="#181816" stroke="#2a2a27"/>
+    <polyline points="382,172 418,172 418,118 474,118 474,172 510,172" fill="none" stroke="#a78bfa" stroke-width="4"/>
+    <text x="447" y="196" text-anchor="middle" fill="#c4b5fd" font-size="12" font-weight="700">HIGH / LOW Switching</text>
+    <!-- Rule -->
+    <rect x="70" y="238" width="460" height="52" rx="10" fill="#181816" stroke="#2a2a27"/>
+    <text x="300" y="269" text-anchor="middle" fill="#86efac" font-size="15.5" font-weight="700" font-family="Consolas, monospace">V+ &gt; V− ⇒ HIGH  |  Open-Drain needs Pull-Up</text>
+  </g>
+</svg>

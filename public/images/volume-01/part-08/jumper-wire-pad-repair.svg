@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420">
+  <defs>
+    <style>
+      .bg { fill: #141412; }
+      .card { fill: #1b1b18; stroke: #2f2f2b; stroke-width: 1.5; }
+      .title { font-family: 'Segoe UI', 'Noto Sans Bengali', system-ui, sans-serif; font-size: 25px; font-weight: 700; fill: #f0f0eb; }
+      .subtitle { font-family: 'Segoe UI', 'Noto Sans Bengali', system-ui, sans-serif; font-size: 14px; fill: #a1a19a; }
+      .step { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 16px; font-weight: 700; fill: #6ea8fe; }
+      .lbl { font-family: 'Segoe UI', 'Noto Sans Bengali', system-ui, sans-serif; font-size: 12.5px; fill: #c8c8c1; }
+      .pcb { fill: #1d4b31; stroke: #2b6b46; stroke-width: 1.4; }
+      .trace { stroke: #3ba36a; stroke-width: 8; stroke-linecap: round; fill: none; }
+      .copper { fill: #d99b43; stroke: #b07a2c; stroke-width: 1; }
+      .solder { fill: #cbd5e1; stroke: #94a3b8; stroke-width: 1; }
+    </style>
+  </defs>
+
+  <rect width="1280" height="420" class="bg" rx="14"/>
+  <text x="44" y="48" class="title">Basic Jumper Wire Repair — Step-by-Step</text>
+  <text x="44" y="72" class="subtitle">ক্ষতিগ্রস্ত PCB Track বা Lifted Pad-এ নিরাপদ Micro Jumper Wire সংযোগের ৪টি মূল ধাপ</text>
+
+  <!-- Step 1: Damaged Track -->
+  <g transform="translate(40,98)">
+    <rect width="276" height="284" rx="12" class="card"/>
+    <text x="20" y="34" class="step">1. Identify Cut / Damage</text>
+    <rect x="20" y="68" width="236" height="118" rx="8" class="pcb"/>
+    <path d="M36,127 L106,127" class="trace"/>
+    <path d="M170,127 L240,127" class="trace"/>
+    <!-- Damage scar -->
+    <ellipse cx="138" cy="127" rx="28" ry="18" fill="#5c3a21" stroke="#b45309" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <line x1="120" y1="115" x2="156" y2="139" stroke="#f87171" stroke-width="2.5"/>
+    <circle cx="52" cy="127" r="10" class="copper"/>
+    <circle cx="224" cy="127" r="10" class="copper"/>
+    <text x="20" y="216" class="lbl">• Corrosion বা আঘাতে Track</text>
+    <text x="20" y="238" class="lbl">  বিচ্ছিন্ন (Open Circuit) হয়</text>
+    <text x="20" y="260" class="lbl">• Schematic/Boardview যাচাই</text>
+  </g>
+
+  <!-- Arrow -->
+  <path d="M322,240 L338,240" stroke="#6ea8fe" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Step 2: Scrape Solder Mask -->
+  <g transform="translate(346,98)">
+    <rect width="276" height="284" rx="12" class="card"/>
+    <text x="20" y="34" class="step">2. Expose Clean Copper</text>
+    <rect x="20" y="68" width="236" height="118" rx="8" class="pcb"/>
+    <path d="M36,127 L106,127" class="trace"/>
+    <path d="M170,127 L240,127" class="trace"/>
+    <ellipse cx="138" cy="127" rx="26" ry="16" fill="#5c3a21" stroke="#92400e" stroke-width="1.2"/>
+    <!-- Scraped bright copper -->
+    <rect x="64" y="122" width="34" height="10" rx="2" class="copper"/>
+    <rect x="178" y="122" width="34" height="10" rx="2" class="copper"/>
+    <circle cx="52" cy="127" r="10" class="copper"/>
+    <circle cx="224" cy="127" r="10" class="copper"/>
+    <text x="20" y="216" class="lbl">• দুই প্রান্তের Solder Mask</text>
+    <text x="20" y="238" class="lbl">  আলতোভাবে সরিয়ে Copper বের করুন</text>
+    <text x="20" y="260" class="lbl">• Flux দিয়ে Pre-tin করুন</text>
+  </g>
+
+  <path d="M628,240 L644,240" stroke="#6ea8fe" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Step 3: Solder Jumper Wire -->
+  <g transform="translate(652,98)">
+    <rect width="276" height="284" rx="12" class="card"/>
+    <text x="20" y="34" class="step">3. Solder Jumper Wire</text>
+    <rect x="20" y="68" width="236" height="118" rx="8" class="pcb"/>
+    <path d="M36,127 L106,127" class="trace"/>
+    <path d="M170,127 L240,127" class="trace"/>
+    <ellipse cx="138" cy="127" rx="26" ry="16" fill="#5c3a21"/>
+    <!-- Fine enameled copper jumper wire routing around damage -->
+    <path d="M81,127 C96,127 104,95 138,95 C172,95 180,127 195,127" stroke="#f59e0b" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <circle cx="81" cy="127" r="7.5" class="solder"/>
+    <circle cx="195" cy="127" r="7.5" class="solder"/>
+    <circle cx="52" cy="127" r="10" class="copper"/>
+    <circle cx="224" cy="127" r="10" class="copper"/>
+    <text x="20" y="216" class="lbl">• Enamelled Copper Wire</text>
+    <text x="20" y="238" class="lbl">  দিয়ে দুই প্রান্ত Solder করুন</text>
+    <text x="20" y="260" class="lbl">• Short নেই কি না Test করুন</text>
+  </g>
+
+  <path d="M934,240 L950,240" stroke="#6ea8fe" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Step 4: UV Mask Protection -->
+  <g transform="translate(958,98)">
+    <rect width="276" height="284" rx="12" class="card"/>
+    <text x="20" y="34" class="step" fill="#34d399">4. Seal &amp; Verify</text>
+    <rect x="20" y="68" width="236" height="118" rx="8" class="pcb"/>
+    <path d="M36,127 L106,127" class="trace"/>
+    <path d="M170,127 L240,127" class="trace"/>
+    <path d="M81,127 C96,127 104,95 138,95 C172,95 180,127 195,127" stroke="#f59e0b" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <!-- UV Solder Mask blobs -->
+    <ellipse cx="138" cy="110" rx="58" ry="26" fill="#10b981" opacity="0.52" stroke="#34d399" stroke-width="1.5"/>
+    <text x="138" y="156" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11.5" font-weight="700" fill="#6ee7b7">Cured UV Mask</text>
+    <circle cx="52" cy="127" r="10" class="copper"/>
+    <circle cx="224" cy="127" r="10" class="copper"/>
+    <text x="20" y="216" class="lbl">• UV Solder Mask দিয়ে Wire</text>
+    <text x="20" y="238" class="lbl">  নিরাপদে সিল ও স্থির করুন</text>
+    <text x="20" y="260" class="lbl">• Final Continuity ও Short Test</text>
+  </g>
+</svg>

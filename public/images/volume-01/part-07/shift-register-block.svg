@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 460" width="1280" height="460" font-family="Inter, Segoe UI, system-ui, sans-serif">
+  <rect width="1280" height="460" rx="18" fill="#141412" stroke="#2a2a27" stroke-width="2"/>
+  <text x="640" y="46" text-anchor="middle" fill="#f0f0eb" font-size="26" font-weight="700">4-Bit Shift Register (Serial-In, Parallel-Out)</text>
+  <text x="640" y="74" text-anchor="middle" fill="#a1a19a" font-size="14.5">Multiple D Flip-Flops Chained Together — Each Clock Pulse Shifts 1 Bit Right (8 Flip-Flops = 8-Bit Register)</text>
+
+  <!-- Main Register Chain -->
+  <g transform="translate(56, 114)">
+    <rect width="1168" height="218" rx="14" fill="#0f0f0d" stroke="#2a2a27" stroke-width="2"/>
+
+    <!-- Serial Data Input -->
+    <rect x="28" y="64" width="120" height="52" rx="8" fill="#162233" stroke="#6ea8fe" stroke-width="2"/>
+    <text x="88" y="86" text-anchor="middle" fill="#6ea8fe" font-size="13" font-weight="700">Serial Data In</text>
+    <text x="88" y="104" text-anchor="middle" fill="#c8c8c1" font-size="12" font-family="ui-monospace, Consolas, monospace">1 0 1 1 →</text>
+    <line x1="148" y1="90" x2="210" y2="90" stroke="#6ea8fe" stroke-width="3"/>
+    <polygon points="218,90 206,83 206,97" fill="#6ea8fe"/>
+
+    <!-- FF0 -->
+    <g transform="translate(220, 48)">
+      <rect width="160" height="106" rx="10" fill="#181816" stroke="#4ade80" stroke-width="2.5"/>
+      <text x="80" y="28" text-anchor="middle" fill="#4ade80" font-size="14" font-weight="700">D Flip-Flop 0</text>
+      <text x="20" y="50" fill="#a1a19a" font-size="12" font-weight="700">D</text>
+      <text x="140" y="50" text-anchor="end" fill="#4ade80" font-size="12" font-weight="700">Q₀</text>
+      <text x="80" y="72" text-anchor="middle" fill="#f0f0eb" font-size="24" font-weight="700" font-family="ui-monospace, Consolas, monospace">1</text>
+      <polygon points="18,92 18,80 30,86" fill="none" stroke="#38bdf8" stroke-width="2"/>
+      <text x="36" y="90" fill="#38bdf8" font-size="11">CLK</text>
+    </g>
+    <!-- Q0 parallel out + link -->
+    <line x1="380" y1="90" x2="462" y2="90" stroke="#4ade80" stroke-width="3"/>
+    <polygon points="470,90 458,83 458,97" fill="#4ade80"/>
+    <line x1="422" y1="90" x2="422" y2="28" stroke="#4ade80" stroke-width="2.5"/>
+    <text x="422" y="20" text-anchor="middle" fill="#4ade80" font-size="12" font-weight="700">Q₀ (Bit 0)</text>
+
+    <!-- FF1 -->
+    <g transform="translate(472, 48)">
+      <rect width="160" height="106" rx="10" fill="#181816" stroke="#4ade80" stroke-width="2.5"/>
+      <text x="80" y="28" text-anchor="middle" fill="#4ade80" font-size="14" font-weight="700">D Flip-Flop 1</text>
+      <text x="20" y="50" fill="#a1a19a" font-size="12" font-weight="700">D</text>
+      <text x="140" y="50" text-anchor="end" fill="#4ade80" font-size="12" font-weight="700">Q₁</text>
+      <text x="80" y="72" text-anchor="middle" fill="#f0f0eb" font-size="24" font-weight="700" font-family="ui-monospace, Consolas, monospace">0</text>
+      <polygon points="18,92 18,80 30,86" fill="none" stroke="#38bdf8" stroke-width="2"/>
+      <text x="36" y="90" fill="#38bdf8" font-size="11">CLK</text>
+    </g>
+    <line x1="632" y1="90" x2="714" y2="90" stroke="#4ade80" stroke-width="3"/>
+    <polygon points="722,90 710,83 710,97" fill="#4ade80"/>
+    <line x1="674" y1="90" x2="674" y2="28" stroke="#4ade80" stroke-width="2.5"/>
+    <text x="674" y="20" text-anchor="middle" fill="#4ade80" font-size="12" font-weight="700">Q₁ (Bit 1)</text>
+
+    <!-- FF2 -->
+    <g transform="translate(724, 48)">
+      <rect width="160" height="106" rx="10" fill="#181816" stroke="#4ade80" stroke-width="2.5"/>
+      <text x="80" y="28" text-anchor="middle" fill="#4ade80" font-size="14" font-weight="700">D Flip-Flop 2</text>
+      <text x="20" y="50" fill="#a1a19a" font-size="12" font-weight="700">D</text>
+      <text x="140" y="50" text-anchor="end" fill="#4ade80" font-size="12" font-weight="700">Q₂</text>
+      <text x="80" y="72" text-anchor="middle" fill="#f0f0eb" font-size="24" font-weight="700" font-family="ui-monospace, Consolas, monospace">1</text>
+      <polygon points="18,92 18,80 30,86" fill="none" stroke="#38bdf8" stroke-width="2"/>
+      <text x="36" y="90" fill="#38bdf8" font-size="11">CLK</text>
+    </g>
+    <line x1="884" y1="90" x2="966" y2="90" stroke="#4ade80" stroke-width="3"/>
+    <polygon points="974,90 962,83 962,97" fill="#4ade80"/>
+    <line x1="926" y1="90" x2="926" y2="28" stroke="#4ade80" stroke-width="2.5"/>
+    <text x="926" y="20" text-anchor="middle" fill="#4ade80" font-size="12" font-weight="700">Q₂ (Bit 2)</text>
+
+    <!-- FF3 -->
+    <g transform="translate(976, 48)">
+      <rect width="160" height="106" rx="10" fill="#181816" stroke="#4ade80" stroke-width="2.5"/>
+      <text x="80" y="28" text-anchor="middle" fill="#4ade80" font-size="14" font-weight="700">D Flip-Flop 3</text>
+      <text x="20" y="50" fill="#a1a19a" font-size="12" font-weight="700">D</text>
+      <text x="140" y="50" text-anchor="end" fill="#4ade80" font-size="12" font-weight="700">Q₃</text>
+      <text x="80" y="72" text-anchor="middle" fill="#f0f0eb" font-size="24" font-weight="700" font-family="ui-monospace, Consolas, monospace">1</text>
+      <polygon points="18,92 18,80 30,86" fill="none" stroke="#38bdf8" stroke-width="2"/>
+      <text x="36" y="90" fill="#38bdf8" font-size="11">CLK</text>
+    </g>
+    <line x1="1056" y1="48" x2="1056" y2="28" stroke="#4ade80" stroke-width="2.5"/>
+    <text x="1056" y="20" text-anchor="middle" fill="#4ade80" font-size="12" font-weight="700">Q₃ (Bit 3)</text>
+
+    <!-- Shared Clock Line -->
+    <line x1="88" y1="186" x2="994" y2="186" stroke="#38bdf8" stroke-width="3"/>
+    <text x="88" y="205" text-anchor="middle" fill="#38bdf8" font-size="12.5" font-weight="700">Common Clock (CLK)</text>
+    <line x1="238" y1="186" x2="238" y2="154" stroke="#38bdf8" stroke-width="2.5"/>
+    <line x1="490" y1="186" x2="490" y2="154" stroke="#38bdf8" stroke-width="2.5"/>
+    <line x1="742" y1="186" x2="742" y2="154" stroke="#38bdf8" stroke-width="2.5"/>
+    <line x1="994" y1="186" x2="994" y2="154" stroke="#38bdf8" stroke-width="2.5"/>
+    <circle cx="238" cy="186" r="4.5" fill="#38bdf8"/>
+    <circle cx="490" cy="186" r="4.5" fill="#38bdf8"/>
+    <circle cx="742" cy="186" r="4.5" fill="#38bdf8"/>
+  </g>
+
+  <!-- Register Roles Footer -->
+  <g transform="translate(56, 356)">
+    <rect width="1168" height="72" rx="12" fill="#0f0f0d" stroke="#2a2a27" stroke-width="1.5"/>
+    <g font-size="13" text-anchor="middle">
+      <text x="150" y="30" fill="#6ea8fe" font-weight="700">Data Register</text>
+      <text x="150" y="52" fill="#a1a19a">Holds temporary data</text>
+      <text x="380" y="30" fill="#4ade80" font-weight="700">Address Register</text>
+      <text x="380" y="52" fill="#a1a19a">Tracks memory location</text>
+      <text x="615" y="30" fill="#f5c451" font-weight="700">Control Register</text>
+      <text x="615" y="52" fill="#a1a19a">Enables IC functions</text>
+      <text x="850" y="30" fill="#f87171" font-weight="700">Status Register</text>
+      <text x="850" y="52" fill="#a1a19a">Error / Power Good flags</text>
+      <text x="1065" y="30" fill="#a78bfa" font-weight="700">Shift Register</text>
+      <text x="1065" y="52" fill="#a1a19a">Serial ↔ Parallel</text>
+    </g>
+  </g>
+</svg>

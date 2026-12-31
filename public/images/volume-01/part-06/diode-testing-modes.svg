@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 540" width="1280" height="540" font-family="Inter, Segoe UI, system-ui, sans-serif">
+  <rect width="1280" height="540" rx="18" fill="#141412" stroke="#2a2a27" stroke-width="2"/>
+  <text x="640" y="46" text-anchor="middle" fill="#f0f0eb" font-size="27" font-weight="700">Diode Testing with Digital Multimeter (Diode Mode)</text>
+  <text x="640" y="74" text-anchor="middle" fill="#a1a19a" font-size="15">Always power off the board | Red probe (+) vs Black probe (COM) readings</text>
+
+  <!-- Panel 1: Forward Bias (GOOD) -->
+  <g transform="translate(52, 108)">
+    <rect width="568" height="260" rx="14" fill="#0f0f0d" stroke="#4ade80" stroke-width="2"/>
+    <text x="284" y="34" text-anchor="middle" fill="#4ade80" font-size="19" font-weight="700">Forward Bias - Normal Conduct</text>
+
+    <!-- Diode graphic -->
+    <g transform="translate(154, 88)">
+      <line x1="0" y1="30" x2="72" y2="30" stroke="#c8c8c1" stroke-width="5"/>
+      <rect x="72" y="2" width="116" height="56" rx="6" fill="#232320" stroke="#5a5a52" stroke-width="2"/>
+      <!-- Cathode band -->
+      <rect x="158" y="4" width="16" height="52" fill="#e8e8e3"/>
+      <!-- Symbol hint -->
+      <polygon points="94,16 94,44 128,30" fill="#4ade80" opacity="0.85"/>
+      <line x1="128" y1="15" x2="128" y2="45" stroke="#4ade80" stroke-width="3"/>
+      <line x1="188" y1="30" x2="260" y2="30" stroke="#c8c8c1" stroke-width="5"/>
+      <text x="86" y="82" text-anchor="middle" fill="#f87171" font-size="13.5" font-weight="700">Anode (+)</text>
+      <text x="166" y="82" text-anchor="middle" fill="#c8c8c1" font-size="13.5" font-weight="700">Cathode (−) Band</text>
+      <!-- Probe arrows -->
+      <line x1="20" y1="-22" x2="20" y2="20" stroke="#f87171" stroke-width="5"/>
+      <polygon points="12,14 28,14 20,27" fill="#f87171"/>
+      <text x="20" y="-28" text-anchor="middle" fill="#f87171" font-size="12.5" font-weight="700">RED (+)</text>
+      <line x1="240" y1="-22" x2="240" y2="20" stroke="#9ec5fe" stroke-width="5"/>
+      <polygon points="232,14 248,14 240,27" fill="#9ec5fe"/>
+      <text x="240" y="-28" text-anchor="middle" fill="#9ec5fe" font-size="12.5" font-weight="700">BLACK (COM)</text>
+    </g>
+
+    <!-- DMM Reading Box -->
+    <rect x="134" y="192" width="300" height="48" rx="10" fill="#142b1e" stroke="#4ade80" stroke-width="1.5"/>
+    <text x="284" y="223" text-anchor="middle" fill="#86efac" font-size="22" font-weight="800" font-family="Consolas, monospace">0.50V - 0.80V (Silicon)</text>
+  </g>
+
+  <!-- Panel 2: Reverse Bias (GOOD) -->
+  <g transform="translate(660, 108)">
+    <rect width="568" height="260" rx="14" fill="#0f0f0d" stroke="#6ea8fe" stroke-width="2"/>
+    <text x="284" y="34" text-anchor="middle" fill="#6ea8fe" font-size="19" font-weight="700">Reverse Bias - Blocks Current</text>
+
+    <!-- Diode graphic -->
+    <g transform="translate(154, 88)">
+      <line x1="0" y1="30" x2="72" y2="30" stroke="#c8c8c1" stroke-width="5"/>
+      <rect x="72" y="2" width="116" height="56" rx="6" fill="#232320" stroke="#5a5a52" stroke-width="2"/>
+      <rect x="158" y="4" width="16" height="52" fill="#e8e8e3"/>
+      <polygon points="94,16 94,44 128,30" fill="#6ea8fe" opacity="0.65"/>
+      <line x1="128" y1="15" x2="128" y2="45" stroke="#6ea8fe" stroke-width="3"/>
+      <line x1="188" y1="30" x2="260" y2="30" stroke="#c8c8c1" stroke-width="5"/>
+      <text x="86" y="82" text-anchor="middle" fill="#c8c8c1" font-size="13.5" font-weight="700">Anode (+)</text>
+      <text x="166" y="82" text-anchor="middle" fill="#f87171" font-size="13.5" font-weight="700">Cathode (−) Band</text>
+      <!-- Swapped Probe arrows -->
+      <line x1="20" y1="-22" x2="20" y2="20" stroke="#9ec5fe" stroke-width="5"/>
+      <polygon points="12,14 28,14 20,27" fill="#9ec5fe"/>
+      <text x="20" y="-28" text-anchor="middle" fill="#9ec5fe" font-size="12.5" font-weight="700">BLACK (COM)</text>
+      <line x1="240" y1="-22" x2="240" y2="20" stroke="#f87171" stroke-width="5"/>
+      <polygon points="232,14 248,14 240,27" fill="#f87171"/>
+      <text x="240" y="-28" text-anchor="middle" fill="#f87171" font-size="12.5" font-weight="700">RED (+)</text>
+    </g>
+
+    <!-- DMM Reading Box -->
+    <rect x="134" y="192" width="300" height="48" rx="10" fill="#152238" stroke="#6ea8fe" stroke-width="1.5"/>
+    <text x="284" y="223" text-anchor="middle" fill="#9ec5fe" font-size="22" font-weight="800" font-family="Consolas, monospace">OL (Open / No Flow)</text>
+  </g>
+
+  <!-- Fault Summary Strip -->
+  <g transform="translate(52, 394)">
+    <rect width="376" height="106" rx="12" fill="#142b1e" stroke="#2f5e42" stroke-width="1.8"/>
+    <text x="188" y="34" text-anchor="middle" fill="#4ade80" font-size="16" font-weight="700">HEALTHY DIODE</text>
+    <text x="188" y="62" text-anchor="middle" fill="#f0f0eb" font-size="14.5" font-family="Consolas, monospace">Fwd: 0.5-0.8V  |  Rev: OL</text>
+    <text x="188" y="88" text-anchor="middle" fill="#a1a19a" font-size="12.5">Schottky diodes often read 0.15-0.35V</text>
+  </g>
+  <g transform="translate(452, 394)">
+    <rect width="376" height="106" rx="12" fill="#2e1515" stroke="#f87171" stroke-width="1.8"/>
+    <text x="188" y="34" text-anchor="middle" fill="#f87171" font-size="16" font-weight="700">SHORTED DIODE</text>
+    <text x="188" y="62" text-anchor="middle" fill="#f0f0eb" font-size="14.5" font-family="Consolas, monospace">Fwd: ~0.00V  |  Rev: ~0.00V</text>
+    <text x="188" y="88" text-anchor="middle" fill="#fca5a5" font-size="12.5">Conducts both ways + continuity beep</text>
+  </g>
+  <g transform="translate(852, 394)">
+    <rect width="376" height="106" rx="12" fill="#2b2310" stroke="#f5c451" stroke-width="1.8"/>
+    <text x="188" y="34" text-anchor="middle" fill="#f5c451" font-size="16" font-weight="700">OPEN DIODE</text>
+    <text x="188" y="62" text-anchor="middle" fill="#f0f0eb" font-size="14.5" font-family="Consolas, monospace">Fwd: OL  |  Rev: OL</text>
+    <text x="188" y="88" text-anchor="middle" fill="#f5d98a" font-size="12.5">Internal junction broken - verify out-of-circuit</text>
+  </g>
+</svg>

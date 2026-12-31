@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 480" width="1280" height="480" font-family="Inter, Segoe UI, system-ui, sans-serif">
+  <rect width="1280" height="480" rx="18" fill="#141412" stroke="#2a2a27" stroke-width="2"/>
+  <text x="640" y="46" text-anchor="middle" fill="#f0f0eb" font-size="27" font-weight="700">LED Forward Voltage (V_F) &amp; Polarity Guide</text>
+  <text x="640" y="74" text-anchor="middle" fill="#a1a19a" font-size="15">Typical diode-mode forward voltage drops (exact values vary by LED datasheet)</text>
+
+  <!-- Left: Polarity diagram -->
+  <g transform="translate(56, 108)">
+    <rect width="380" height="328" rx="14" fill="#0f0f0d" stroke="#2a2a27" stroke-width="2"/>
+    <text x="190" y="34" text-anchor="middle" fill="#f0f0eb" font-size="18" font-weight="700">LED Polarity Identification</text>
+
+    <!-- Dome LED graphic -->
+    <g transform="translate(120, 66)">
+      <path d="M 20,110 L 20,62 A 50,50 0 0,1 120,62 L 120,110 Z" fill="#1d2f45" stroke="#6ea8fe" stroke-width="2.5"/>
+      <rect x="12" y="106" width="116" height="12" rx="3" fill="#2b4566" stroke="#6ea8fe" stroke-width="2"/>
+      <!-- Flat edge hint on cathode side -->
+      <line x1="120" y1="70" x2="120" y2="108" stroke="#f5c451" stroke-width="4"/>
+      <!-- Longer leg (Anode) -->
+      <line x1="48" y1="118" x2="48" y2="210" stroke="#f87171" stroke-width="6"/>
+      <!-- Shorter leg (Cathode) -->
+      <line x1="92" y1="118" x2="92" y2="180" stroke="#9ec5fe" stroke-width="6"/>
+      <text x="48" y="232" text-anchor="middle" fill="#f87171" font-size="13.5" font-weight="700">Anode (+)</text>
+      <text x="48" y="248" text-anchor="middle" fill="#a1a19a" font-size="11.5">Long Leg | Red Probe</text>
+      <text x="92" y="200" text-anchor="start" dx="14" fill="#9ec5fe" font-size="13.5" font-weight="700">Cathode (−)</text>
+      <text x="92" y="216" text-anchor="start" dx="14" fill="#a1a19a" font-size="11.5">Short Leg / Flat Edge</text>
+      <text x="92" y="232" text-anchor="start" dx="14" fill="#a1a19a" font-size="11.5">Black Probe (COM)</text>
+    </g>
+  </g>
+
+  <!-- Right: Horizontal Voltage Bars -->
+  <g transform="translate(468, 108)">
+    <rect width="756" height="328" rx="14" fill="#0f0f0d" stroke="#2a2a27" stroke-width="2"/>
+    <text x="378" y="34" text-anchor="middle" fill="#f0f0eb" font-size="18" font-weight="700">Typical Forward Voltage Range (0V - 4.0V Scale)</text>
+
+    <!-- Grid lines (0V to 4V across x=140 to x=700, width=560 -> 140px per Volt) -->
+    <g transform="translate(0, 62)" font-family="Consolas, monospace" font-size="12.5" fill="#a1a19a">
+      <line x1="140" y1="0" x2="140" y2="210" stroke="#2a2a27" stroke-width="1.5"/>
+      <line x1="280" y1="0" x2="280" y2="210" stroke="#2a2a27" stroke-dasharray="4,4"/>
+      <line x1="420" y1="0" x2="420" y2="210" stroke="#2a2a27" stroke-dasharray="4,4"/>
+      <line x1="560" y1="0" x2="560" y2="210" stroke="#2a2a27" stroke-dasharray="4,4"/>
+      <line x1="700" y1="0" x2="700" y2="210" stroke="#2a2a27" stroke-dasharray="4,4"/>
+      <text x="140" y="230" text-anchor="middle">0.0V</text>
+      <text x="280" y="230" text-anchor="middle">1.0V</text>
+      <text x="420" y="230" text-anchor="middle">2.0V</text>
+      <text x="560" y="230" text-anchor="middle">3.0V</text>
+      <text x="700" y="230" text-anchor="middle">4.0V</text>
+
+      <!-- Red: 1.6 - 2.2V -->
+      <text x="122" y="34" text-anchor="end" fill="#f87171" font-family="Inter, Segoe UI, sans-serif" font-size="15.5" font-weight="700">Red</text>
+      <rect x="364" y="14" width="84" height="28" rx="8" fill="#f87171"/>
+      <text x="462" y="33" fill="#fca5a5" font-size="14" font-weight="700">1.6V - 2.2V</text>
+
+      <!-- Green: 1.8 - 3.2V -->
+      <text x="122" y="86" text-anchor="end" fill="#4ade80" font-family="Inter, Segoe UI, sans-serif" font-size="15.5" font-weight="700">Green</text>
+      <rect x="392" y="66" width="196" height="28" rx="8" fill="#4ade80"/>
+      <text x="602" y="85" fill="#86efac" font-size="14" font-weight="700">1.8V - 3.2V</text>
+
+      <!-- Blue: 2.5 - 3.5V -->
+      <text x="122" y="138" text-anchor="end" fill="#6ea8fe" font-family="Inter, Segoe UI, sans-serif" font-size="15.5" font-weight="700">Blue</text>
+      <rect x="490" y="118" width="140" height="28" rx="8" fill="#6ea8fe"/>
+      <text x="642" y="137" fill="#9ec5fe" font-size="14" font-weight="700">2.5V - 3.5V</text>
+
+      <!-- White: 2.5 - 3.5V -->
+      <text x="122" y="190" text-anchor="end" fill="#f0f0eb" font-family="Inter, Segoe UI, sans-serif" font-size="15.5" font-weight="700">White</text>
+      <rect x="490" y="170" width="140" height="28" rx="8" fill="#e8e8e3"/>
+      <text x="642" y="189" fill="#f0f0eb" font-size="14" font-weight="700">2.5V - 3.5V</text>
+    </g>
+
+    <text x="378" y="310" text-anchor="middle" fill="#a1a19a" font-size="12.5">Tip: Some multimeters output &lt;3V in Diode Mode, so Blue/White LEDs may glow dimly or show OL</text>
+  </g>
+</svg>

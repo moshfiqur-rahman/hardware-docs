@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 540" width="1280" height="540" font-family="Inter, Segoe UI, system-ui, sans-serif">
+  <rect width="1280" height="540" rx="18" fill="#141412" stroke="#2a2a27" stroke-width="2"/>
+  <text x="640" y="46" text-anchor="middle" fill="#f0f0eb" font-size="26" font-weight="700">Clock Signal Waveform: Period, Frequency &amp; Duty Cycle</text>
+  <text x="640" y="74" text-anchor="middle" fill="#a1a19a" font-size="14.5">Periodic Square Wave Synchronizing CPUs, RAM, EC &amp; Digital Bus Timing (T = 1 / f)</text>
+
+  <!-- Main Clock Anatomy Panel -->
+  <g transform="translate(56, 104)">
+    <rect width="1168" height="236" rx="14" fill="#0f0f0d" stroke="#2a2a27" stroke-width="2"/>
+    <text x="32" y="30" fill="#38bdf8" font-size="15" font-weight="700">50% Duty Cycle Clock Signal Anatomy</text>
+    <text x="1136" y="30" text-anchor="end" fill="#f5c451" font-size="14" font-weight="700" font-family="ui-monospace, Consolas, monospace">Period T = 1 / f  (e.g. 25 MHz ⇒ T = 40 ns)</text>
+
+    <!-- Grid -->
+    <g stroke="#20201d" stroke-width="1">
+      <line x1="80" y1="88" x2="1120" y2="88"/>
+      <line x1="80" y1="184" x2="1120" y2="184"/>
+      <line x1="160" y1="68" x2="160" y2="204"/>
+      <line x1="360" y1="68" x2="360" y2="204"/>
+      <line x1="560" y1="68" x2="560" y2="204"/>
+      <line x1="760" y1="68" x2="760" y2="204"/>
+      <line x1="960" y1="68" x2="960" y2="204"/>
+    </g>
+
+    <!-- Y Labels -->
+    <text x="68" y="93" text-anchor="end" fill="#4ade80" font-size="12.5" font-weight="700">HIGH (1)</text>
+    <text x="68" y="189" text-anchor="end" fill="#a1a19a" font-size="12.5" font-weight="700">LOW (0)</text>
+
+    <!-- Clock Waveform -->
+    <polyline points="80,184 160,184 160,88 360,88 360,184 560,184 560,88 760,88 760,184 960,184 960,88 1120,88"
+      fill="none" stroke="#38bdf8" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Period Bracket -->
+    <line x1="160" y1="64" x2="560" y2="64" stroke="#f5c451" stroke-width="2.5"/>
+    <polygon points="160,64 174,58 174,70" fill="#f5c451"/>
+    <polygon points="560,64 546,58 546,70" fill="#f5c451"/>
+    <rect x="296" y="50" width="128" height="24" rx="5" fill="#181816" stroke="#f5c451" stroke-width="1.5"/>
+    <text x="360" y="66" text-anchor="middle" fill="#f5c451" font-size="12.5" font-weight="700">1 Period (T)</text>
+
+    <!-- High Time / Low Time -->
+    <line x1="160" y1="208" x2="360" y2="208" stroke="#4ade80" stroke-width="2"/>
+    <text x="260" y="224" text-anchor="middle" fill="#4ade80" font-size="12" font-weight="600">t_HIGH (50%)</text>
+    <line x1="360" y1="208" x2="560" y2="208" stroke="#6ea8fe" stroke-width="2"/>
+    <text x="460" y="224" text-anchor="middle" fill="#6ea8fe" font-size="12" font-weight="600">t_LOW (50%)</text>
+
+    <!-- Edge labels -->
+    <polygon points="560,132 553,146 567,146" fill="#4ade80"/>
+    <text x="580" y="136" fill="#4ade80" font-size="12" font-weight="600">Rising Edge</text>
+    <polygon points="760,144 753,130 767,130" fill="#f87171"/>
+    <text x="778" y="140" fill="#f87171" font-size="12" font-weight="600">Falling Edge</text>
+
+    <!-- Amplitude arrow -->
+    <line x1="1040" y1="92" x2="1040" y2="180" stroke="#fb923c" stroke-width="2"/>
+    <polygon points="1040,88 1034,100 1046,100" fill="#fb923c"/>
+    <polygon points="1040,184 1034,172 1046,172" fill="#fb923c"/>
+    <text x="1050" y="140" fill="#fb923c" font-size="12" font-weight="700">Amplitude</text>
+    <text x="1050" y="156" fill="#c8c8c1" font-size="11">(e.g. 3.3Vpp)</text>
+  </g>
+
+  <!-- Bottom: 3 Duty Cycle Comparisons -->
+  <g transform="translate(56, 362)">
+    <!-- 25% -->
+    <g>
+      <rect width="372" height="142" rx="12" fill="#0f0f0d" stroke="#2a2a27" stroke-width="2"/>
+      <text x="20" y="28" fill="#f5c451" font-size="14.5" font-weight="700">25% Duty Cycle</text>
+      <text x="352" y="28" text-anchor="end" fill="#a1a19a" font-size="12">Short HIGH pulse</text>
+      <polyline points="24,104 44,104 44,54 84,54 84,104 204,104 204,54 244,54 244,104 348,104"
+        fill="none" stroke="#f5c451" stroke-width="3.5"/>
+      <text x="186" y="128" text-anchor="middle" fill="#c8c8c1" font-size="12">HIGH = ¼ of Period</text>
+    </g>
+    <!-- 50% -->
+    <g transform="translate(398, 0)">
+      <rect width="372" height="142" rx="12" fill="#0f0f0d" stroke="#4ade80" stroke-width="2"/>
+      <text x="20" y="28" fill="#4ade80" font-size="14.5" font-weight="700">50% Duty Cycle (Standard Clock)</text>
+      <polyline points="24,104 44,104 44,54 124,54 124,104 204,104 204,54 284,54 284,104 348,104"
+        fill="none" stroke="#4ade80" stroke-width="3.5"/>
+      <text x="186" y="128" text-anchor="middle" fill="#c8c8c1" font-size="12">HIGH = LOW (Symmetric Square Wave)</text>
+    </g>
+    <!-- 75% -->
+    <g transform="translate(796, 0)">
+      <rect width="372" height="142" rx="12" fill="#0f0f0d" stroke="#2a2a27" stroke-width="2"/>
+      <text x="20" y="28" fill="#a78bfa" font-size="14.5" font-weight="700">75% Duty Cycle</text>
+      <text x="352" y="28" text-anchor="end" fill="#a1a19a" font-size="12">Long HIGH pulse</text>
+      <polyline points="24,104 44,104 44,54 164,54 164,104 204,104 204,54 324,54 324,104 348,104"
+        fill="none" stroke="#a78bfa" stroke-width="3.5"/>
+      <text x="186" y="128" text-anchor="middle" fill="#c8c8c1" font-size="12">HIGH = ¾ of Period</text>
+    </g>
+  </g>
+</svg>

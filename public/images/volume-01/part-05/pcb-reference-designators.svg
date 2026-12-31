@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" font-family="Inter, Segoe UI, system-ui, sans-serif">
+  <rect width="1280" height="420" rx="18" fill="#141412" stroke="#2a2a27" stroke-width="2"/>
+  <text x="640" y="46" text-anchor="middle" fill="#f0f0eb" font-size="26" font-weight="700">PCB Reference Designator Quick Identification Map</text>
+  <text x="640" y="74" text-anchor="middle" fill="#a1a19a" font-size="14.5">Common Silkscreen &amp; Schematic Prefixes Found on Laptop &amp; Desktop Motherboards (Prefix Varies by OEM)</text>
+
+  <!-- 12 prefix tiles (6x2) -->
+  <g font-size="13">
+    <!-- Row 1 -->
+    <g transform="translate(46, 108)">
+      <rect width="184" height="122" rx="12" fill="#0f0f0d" stroke="#6ea8fe" stroke-width="2"/>
+      <text x="92" y="44" text-anchor="middle" fill="#6ea8fe" font-size="28" font-weight="700" font-family="Consolas, monospace">R / PR</text>
+      <text x="92" y="74" text-anchor="middle" fill="#f0f0eb" font-weight="700">Resistor</text>
+      <text x="92" y="98" text-anchor="middle" fill="#a1a19a" font-size="11.5">R101, PR305, RS</text>
+    </g>
+    <g transform="translate(246, 108)">
+      <rect width="184" height="122" rx="12" fill="#0f0f0d" stroke="#f5c451" stroke-width="2"/>
+      <text x="92" y="44" text-anchor="middle" fill="#f5c451" font-size="28" font-weight="700" font-family="Consolas, monospace">C / PC</text>
+      <text x="92" y="74" text-anchor="middle" fill="#f0f0eb" font-weight="700">Capacitor</text>
+      <text x="92" y="98" text-anchor="middle" fill="#a1a19a" font-size="11.5">C205, PC412</text>
+    </g>
+    <g transform="translate(446, 108)">
+      <rect width="184" height="122" rx="12" fill="#0f0f0d" stroke="#a78bfa" stroke-width="2"/>
+      <text x="92" y="44" text-anchor="middle" fill="#a78bfa" font-size="28" font-weight="700" font-family="Consolas, monospace">L / PL</text>
+      <text x="92" y="74" text-anchor="middle" fill="#f0f0eb" font-weight="700">Inductor / Coil</text>
+      <text x="92" y="98" text-anchor="middle" fill="#a1a19a" font-size="11.5">L1, PL301</text>
+    </g>
+    <g transform="translate(646, 108)">
+      <rect width="184" height="122" rx="12" fill="#0f0f0d" stroke="#38bdf8" stroke-width="2"/>
+      <text x="92" y="44" text-anchor="middle" fill="#38bdf8" font-size="28" font-weight="700" font-family="Consolas, monospace">FB</text>
+      <text x="92" y="74" text-anchor="middle" fill="#f0f0eb" font-weight="700">Ferrite Bead</text>
+      <text x="92" y="98" text-anchor="middle" fill="#a1a19a" font-size="11.5">FB10, EMI Filter</text>
+    </g>
+    <g transform="translate(846, 108)">
+      <rect width="184" height="122" rx="12" fill="#0f0f0d" stroke="#f87171" stroke-width="2"/>
+      <text x="92" y="44" text-anchor="middle" fill="#f87171" font-size="28" font-weight="700" font-family="Consolas, monospace">F / PF</text>
+      <text x="92" y="74" text-anchor="middle" fill="#f0f0eb" font-weight="700">Fuse</text>
+      <text x="92" y="98" text-anchor="middle" fill="#a1a19a" font-size="11.5">F1, F7000</text>
+    </g>
+    <g transform="translate(1046, 108)">
+      <rect width="188" height="122" rx="12" fill="#0f0f0d" stroke="#4ade80" stroke-width="2"/>
+      <text x="94" y="44" text-anchor="middle" fill="#4ade80" font-size="28" font-weight="700" font-family="Consolas, monospace">TH / RT</text>
+      <text x="94" y="74" text-anchor="middle" fill="#f0f0eb" font-weight="700">Thermistor</text>
+      <text x="94" y="98" text-anchor="middle" fill="#a1a19a" font-size="11.5">TH1, NTC / PTC</text>
+    </g>
+
+    <!-- Row 2 -->
+    <g transform="translate(46, 250)">
+      <rect width="184" height="122" rx="12" fill="#0f0f0d" stroke="#fb923c" stroke-width="2"/>
+      <text x="92" y="44" text-anchor="middle" fill="#fb923c" font-size="28" font-weight="700" font-family="Consolas, monospace">D / ZD</text>
+      <text x="92" y="74" text-anchor="middle" fill="#f0f0eb" font-weight="700">Diode / Zener</text>
+      <text x="92" y="98" text-anchor="middle" fill="#a1a19a" font-size="11.5">D1, PD2, TVS, LED</text>
+    </g>
+    <g transform="translate(246, 250)">
+      <rect width="184" height="122" rx="12" fill="#0f0f0d" stroke="#4ade80" stroke-width="2"/>
+      <text x="92" y="44" text-anchor="middle" fill="#4ade80" font-size="28" font-weight="700" font-family="Consolas, monospace">Q / PQ</text>
+      <text x="92" y="74" text-anchor="middle" fill="#f0f0eb" font-weight="700">Transistor / MOSFET</text>
+      <text x="92" y="98" text-anchor="middle" fill="#a1a19a" font-size="11.5">Q301, PQ402</text>
+    </g>
+    <g transform="translate(446, 250)">
+      <rect width="184" height="122" rx="12" fill="#0f0f0d" stroke="#6ea8fe" stroke-width="2"/>
+      <text x="92" y="44" text-anchor="middle" fill="#6ea8fe" font-size="28" font-weight="700" font-family="Consolas, monospace">U / PU</text>
+      <text x="92" y="74" text-anchor="middle" fill="#f0f0eb" font-weight="700">IC / Controller</text>
+      <text x="92" y="98" text-anchor="middle" fill="#a1a19a" font-size="11.5">PMIC, EC, PWM, U501</text>
+    </g>
+    <g transform="translate(646, 250)">
+      <rect width="184" height="122" rx="12" fill="#0f0f0d" stroke="#a78bfa" stroke-width="2"/>
+      <text x="92" y="44" text-anchor="middle" fill="#a78bfa" font-size="28" font-weight="700" font-family="Consolas, monospace">Y / X</text>
+      <text x="92" y="74" text-anchor="middle" fill="#f0f0eb" font-weight="700">Crystal Oscillator</text>
+      <text x="92" y="98" text-anchor="middle" fill="#a1a19a" font-size="11.5">Y1 (32.768kHz, 25MHz)</text>
+    </g>
+    <g transform="translate(846, 250)">
+      <rect width="184" height="122" rx="12" fill="#0f0f0d" stroke="#f5c451" stroke-width="2"/>
+      <text x="92" y="44" text-anchor="middle" fill="#f5c451" font-size="28" font-weight="700" font-family="Consolas, monospace">T</text>
+      <text x="92" y="74" text-anchor="middle" fill="#f0f0eb" font-weight="700">Transformer</text>
+      <text x="92" y="98" text-anchor="middle" fill="#a1a19a" font-size="11.5">T1 (SMPS / Isolation)</text>
+    </g>
+    <g transform="translate(1046, 250)">
+      <rect width="188" height="122" rx="12" fill="#0f0f0d" stroke="#38bdf8" stroke-width="2"/>
+      <text x="94" y="44" text-anchor="middle" fill="#38bdf8" font-size="28" font-weight="700" font-family="Consolas, monospace">OP / U</text>
+      <text x="94" y="74" text-anchor="middle" fill="#f0f0eb" font-weight="700">Optocoupler</text>
+      <text x="94" y="98" text-anchor="middle" fill="#a1a19a" font-size="11.5">PC817, OP1</text>
+    </g>
+  </g>
+  <text x="640" y="398" text-anchor="middle" fill="#c8c8c1" font-size="13">Tip: Always pair silkscreen designators with Boardview + Schematic + Datasheet before replacing any component.</text>
+</svg>

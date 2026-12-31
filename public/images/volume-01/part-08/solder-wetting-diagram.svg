@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 500" width="1280" height="500">
+  <defs>
+    <style>
+      .bg { fill: #141412; }
+      .card { fill: #1b1b18; stroke: #2f2f2b; stroke-width: 1.5; }
+      .title { font-family: 'Segoe UI', 'Noto Sans Bengali', system-ui, sans-serif; font-size: 26px; font-weight: 700; fill: #f0f0eb; }
+      .subtitle { font-family: 'Segoe UI', 'Noto Sans Bengali', system-ui, sans-serif; font-size: 14px; fill: #a1a19a; }
+      .card-title { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 18px; font-weight: 700; fill: #f0f0eb; }
+      .good { fill: #34d399; }
+      .warn { fill: #fbbf24; }
+      .bad { fill: #f87171; }
+      .note { font-family: 'Segoe UI', 'Noto Sans Bengali', system-ui, sans-serif; font-size: 13px; fill: #c8c8c1; }
+      .pcb { fill: #1f4d32; stroke: #2d6e47; stroke-width: 1.5; }
+      .pad { fill: #d99b43; stroke: #b87e2c; stroke-width: 1; }
+      .term { fill: #c4cbd4; stroke: #8a94a1; stroke-width: 1.2; }
+      .body { fill: #2c2d30; stroke: #52545a; stroke-width: 1.2; }
+      .oxide { fill: #7c3aed; opacity: 0.7; }
+    </style>
+    <linearGradient id="solderGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="45%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="coldGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9ca3af"/>
+      <stop offset="60%" stop-color="#6b7280"/>
+      <stop offset="100%" stop-color="#4b5563"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="500" class="bg" rx="14"/>
+  <text x="48" y="54" class="title">Solder Wetting Comparison (Cross-Section)</text>
+  <text x="48" y="80" class="subtitle">PCB Copper Pad ও Component Terminal-এর মধ্যে সঠিক Wetting Angle ও Solder Fillet-এর পার্থক্য</text>
+
+  <!-- Card 1: Good Wetting -->
+  <g transform="translate(40,108)">
+    <rect width="284" height="350" rx="12" class="card"/>
+    <circle cx="28" cy="30" r="6" class="good"/>
+    <text x="44" y="36" class="card-title good">Good Wetting</text>
+    <!-- PCB -->
+    <rect x="26" y="198" width="232" height="28" rx="3" class="pcb"/>
+    <rect x="44" y="186" width="196" height="12" rx="2" class="pad"/>
+    <!-- Solder Fillet (smooth concave) -->
+    <path d="M52,186 C100,185 118,162 126,120 L158,120 C166,162 184,185 232,186 Z" fill="url(#solderGrad)" stroke="#94a3b8" stroke-width="1"/>
+    <!-- Lead/Component -->
+    <rect x="122" y="102" width="40" height="78" rx="3" class="term"/>
+    <rect x="108" y="82" width="68" height="36" rx="4" class="body"/>
+    <!-- Angle arc -->
+    <path d="M74,186 A22,22 0 0,0 71,176" fill="none" stroke="#34d399" stroke-width="2"/>
+    <text x="46" y="168" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#34d399">&lt; 30°</text>
+    <text x="24" y="262" class="note">• Smooth, concave fillet</text>
+    <text x="24" y="286" class="note">• Pad ও Lead-এ ভালো সংযোগ</text>
+    <text x="24" y="310" class="note">• High mechanical strength</text>
+    <text x="24" y="334" class="note">• Reliable conductivity</text>
+  </g>
+
+  <!-- Card 2: Insufficient Solder -->
+  <g transform="translate(345,108)">
+    <rect width="284" height="350" rx="12" class="card"/>
+    <circle cx="28" cy="30" r="6" class="warn"/>
+    <text x="44" y="36" class="card-title warn">Insufficient Solder</text>
+    <rect x="26" y="198" width="232" height="28" rx="3" class="pcb"/>
+    <rect x="44" y="186" width="196" height="12" rx="2" class="pad"/>
+    <!-- Very thin solder -->
+    <path d="M98,186 C112,184 118,176 122,162 L162,162 C166,176 172,184 186,186 Z" fill="url(#solderGrad)" stroke="#94a3b8" stroke-width="1"/>
+    <rect x="122" y="102" width="40" height="78" rx="3" class="term"/>
+    <rect x="108" y="82" width="68" height="36" rx="4" class="body"/>
+    <text x="46" y="176" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#fbbf24">Exposed Pad</text>
+    <line x1="80" y1="180" x2="80" y2="186" stroke="#fbbf24" stroke-width="1.5"/>
+    <text x="24" y="262" class="note">• খুব কম Solder জমে আছে</text>
+    <text x="24" y="286" class="note">• Pad-এর বড় অংশ খালি</text>
+    <text x="24" y="310" class="note">• Weak joint (Crack ঝুঁকি)</text>
+    <text x="24" y="334" class="note">• Intermittent connection</text>
+  </g>
+
+  <!-- Card 3: Non-Wetting / Cold Joint -->
+  <g transform="translate(650,108)">
+    <rect width="284" height="350" rx="12" class="card"/>
+    <circle cx="28" cy="30" r="6" class="bad"/>
+    <text x="44" y="36" class="card-title bad">Poor / Non-Wetting</text>
+    <rect x="26" y="198" width="232" height="28" rx="3" class="pcb"/>
+    <rect x="44" y="186" width="196" height="12" rx="2" class="pad"/>
+    <!-- Oxidation film -->
+    <rect x="44" y="182" width="196" height="4" class="oxide"/>
+    <!-- Balled up dull solder -->
+    <path d="M98,182 C78,162 88,128 122,124 L162,124 C196,128 206,162 186,182 Z" fill="url(#coldGrad)" stroke="#6b7280" stroke-width="1.2"/>
+    <rect x="122" y="102" width="40" height="78" rx="3" class="term"/>
+    <rect x="108" y="82" width="68" height="36" rx="4" class="body"/>
+    <text x="42" y="142" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#f87171">&gt; 90°</text>
+    <text x="44" y="176" font-family="Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#c084fc">Oxide Layer</text>
+    <text x="24" y="262" class="note">• বলের মতো ফুলে থাকে</text>
+    <text x="24" y="286" class="note">• Oxidation বা কম Heat/Flux</text>
+    <text x="24" y="310" class="note">• Dull / grainy surface</text>
+    <text x="24" y="334" class="note">• High failure risk</text>
+  </g>
+
+  <!-- Card 4: Excess Solder -->
+  <g transform="translate(955,108)">
+    <rect width="284" height="350" rx="12" class="card"/>
+    <circle cx="28" cy="30" r="6" class="bad"/>
+    <text x="44" y="36" class="card-title bad">Excess Solder</text>
+    <rect x="26" y="198" width="232" height="28" rx="3" class="pcb"/>
+    <rect x="44" y="186" width="196" height="12" rx="2" class="pad"/>
+    <!-- Bulging convex solder blob -->
+    <path d="M40,186 C34,132 76,104 122,104 L162,104 C208,104 250,132 244,186 Z" fill="url(#solderGrad)" stroke="#94a3b8" stroke-width="1"/>
+    <rect x="122" y="102" width="40" height="78" rx="3" class="term" opacity="0.28"/>
+    <rect x="108" y="82" width="68" height="36" rx="4" class="body"/>
+    <text x="40" y="114" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#f87171">Convex Blob</text>
+    <text x="24" y="262" class="note">• অতিরিক্ত Solder ফুলে থাকে</text>
+    <text x="24" y="286" class="note">• Terminal দেখা যায় না</text>
+    <text x="24" y="310" class="note">• Bridge / Short ঝুঁকি বেশি</text>
+    <text x="24" y="334" class="note">• Inspection কঠিন হয়</text>
+  </g>
+</svg>

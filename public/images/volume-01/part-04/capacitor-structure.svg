@@ -94,10 +94,10 @@
     <!-- Facts -->
     <rect x="26" y="236" width="336" height="118" rx="10" fill="#152238" stroke="#364c73" stroke-width="1.5"/>
     <g transform="translate(44, 264)" font-size="14" fill="#c8c8c1">
-      <text x="0" y="0">• Symbol: <tspan fill="#6ea8fe" font-weight="700">C</tspan>  ·  Unit: <tspan fill="#6ea8fe" font-weight="700">Farad (F)</tspan></text>
-      <text x="0" y="26">• Stores energy in: <tspan fill="#f5c451" font-weight="700">Electric Field</tspan></text>
-      <text x="0" y="52">• Blocks DC · Passes AC / Noise</text>
-      <text x="0" y="76">• Common: <tspan fill="#f0f0eb" font-weight="600">µF, nF, pF</tspan></text>
+      <text x="0" y="0">- Symbol: <tspan fill="#6ea8fe" font-weight="700">C</tspan> | Unit: <tspan fill="#6ea8fe" font-weight="700">Farad (F)</tspan></text>
+      <text x="0" y="26">- Stores energy in: <tspan fill="#f5c451" font-weight="700">Electric Field</tspan></text>
+      <text x="0" y="52">- Blocks DC | Passes AC / Noise</text>
+      <text x="0" y="76">- Common: <tspan fill="#f0f0eb" font-weight="600">µF, nF, pF</tspan></text>
     </g>
   </g>
 </svg>

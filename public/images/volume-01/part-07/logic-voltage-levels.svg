@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 540" width="1280" height="540" font-family="Inter, Segoe UI, system-ui, sans-serif">
+  <rect width="1280" height="540" rx="18" fill="#141412" stroke="#2a2a27" stroke-width="2"/>
+  <text x="640" y="46" text-anchor="middle" fill="#f0f0eb" font-size="26" font-weight="700">Digital Logic Voltage Levels &amp; Level Shifter Compatibility</text>
+  <text x="640" y="74" text-anchor="middle" fill="#a1a19a" font-size="14.5">Conceptual Logic Threshold Bands (5V, 3.3V &amp; 1.8V) - Always Verify Exact VIH / VIL in IC Datasheet</text>
+
+  <!-- Left: 3 Voltage Bars -->
+  <g transform="translate(56, 108)">
+    <rect width="688" height="392" rx="14" fill="#0f0f0d" stroke="#2a2a27" stroke-width="2"/>
+    <text x="344" y="34" text-anchor="middle" fill="#e8e8e3" font-size="16" font-weight="700">Voltage Bands (High / Undefined / Low)</text>
+
+    <!-- Y Axis labels (0V at y=342, 5V at y=72 => 54px per Volt) -->
+    <g font-family="ui-monospace, Consolas, monospace" font-size="12.5" fill="#a1a19a" text-anchor="end">
+      <text x="64" y="76">5.0V</text>
+      <text x="64" y="130">4.0V</text>
+      <text x="64" y="184">3.0V</text>
+      <text x="64" y="238">2.0V</text>
+      <text x="64" y="292">1.0V</text>
+      <text x="64" y="346">0.0V</text>
+    </g>
+    <!-- Grid lines -->
+    <g stroke="#22221f" stroke-width="1.5" stroke-dasharray="4 4">
+      <line x1="76" y1="72" x2="652" y2="72"/>
+      <line x1="76" y1="126" x2="652" y2="126"/>
+      <line x1="76" y1="180" x2="652" y2="180"/>
+      <line x1="76" y1="234" x2="652" y2="234"/>
+      <line x1="76" y1="288" x2="652" y2="288"/>
+      <line x1="76" y1="342" x2="652" y2="342"/>
+    </g>
+
+    <!-- 5V Logic Bar (CMOS typical: LOW 0-1.5V, UNDEF 1.5-3.5V, HIGH 3.5-5.0V) -->
+    <g transform="translate(116, 0)">
+      <rect x="0" y="72" width="128" height="81" rx="6" fill="#14291d" stroke="#4ade80" stroke-width="2"/>
+      <text x="64" y="110" text-anchor="middle" fill="#4ade80" font-size="14" font-weight="700">HIGH (1)</text>
+      <text x="64" y="129" text-anchor="middle" fill="#c8c8c1" font-size="11">~3.5-5.0V</text>
+
+      <rect x="0" y="153" width="128" height="108" fill="#2a2414" stroke="#f5c451" stroke-width="1.5" stroke-dasharray="5 3"/>
+      <text x="64" y="204" text-anchor="middle" fill="#f5c451" font-size="12" font-weight="600">Undefined /</text>
+      <text x="64" y="220" text-anchor="middle" fill="#f5c451" font-size="12" font-weight="600">Floating Zone</text>
+
+      <rect x="0" y="261" width="128" height="81" rx="6" fill="#162233" stroke="#6ea8fe" stroke-width="2"/>
+      <text x="64" y="299" text-anchor="middle" fill="#6ea8fe" font-size="14" font-weight="700">LOW (0)</text>
+      <text x="64" y="318" text-anchor="middle" fill="#c8c8c1" font-size="11">~0.0-1.5V</text>
+
+      <text x="64" y="369" text-anchor="middle" fill="#f0f0eb" font-size="15" font-weight="700">5V Logic</text>
+    </g>
+
+    <!-- 3.3V Logic Bar (y=163.8 top, HIGH 2.0-3.3V => y 164..234, UNDEF 0.8-2.0 => y 234..299, LOW 0-0.8 => y 299..342) -->
+    <g transform="translate(304, 0)">
+      <rect x="0" y="164" width="128" height="70" rx="6" fill="#14291d" stroke="#4ade80" stroke-width="2"/>
+      <text x="64" y="196" text-anchor="middle" fill="#4ade80" font-size="14" font-weight="700">HIGH (1)</text>
+      <text x="64" y="215" text-anchor="middle" fill="#c8c8c1" font-size="11">~2.0-3.3V</text>
+
+      <rect x="0" y="234" width="128" height="65" fill="#2a2414" stroke="#f5c451" stroke-width="1.5" stroke-dasharray="5 3"/>
+      <text x="64" y="271" text-anchor="middle" fill="#f5c451" font-size="12" font-weight="600">Undefined</text>
+
+      <rect x="0" y="299" width="128" height="43" rx="6" fill="#162233" stroke="#6ea8fe" stroke-width="2"/>
+      <text x="64" y="325" text-anchor="middle" fill="#6ea8fe" font-size="13" font-weight="700">LOW (0-0.8V)</text>
+
+      <text x="64" y="369" text-anchor="middle" fill="#f0f0eb" font-size="15" font-weight="700">3.3V Logic</text>
+    </g>
+
+    <!-- 1.8V Logic Bar (top y=245, HIGH 1.2-1.8V => y 245..277, UNDEF 0.6-1.2 => y 277..310, LOW 0-0.6 => y 310..342) -->
+    <g transform="translate(492, 0)">
+      <rect x="0" y="245" width="128" height="32" rx="5" fill="#14291d" stroke="#4ade80" stroke-width="2"/>
+      <text x="64" y="266" text-anchor="middle" fill="#4ade80" font-size="12.5" font-weight="700">HIGH (1.2-1.8)</text>
+
+      <rect x="0" y="277" width="128" height="33" fill="#2a2414" stroke="#f5c451" stroke-width="1.5" stroke-dasharray="5 3"/>
+      <text x="64" y="298" text-anchor="middle" fill="#f5c451" font-size="11.5" font-weight="600">Undefined</text>
+
+      <rect x="0" y="310" width="128" height="32" rx="5" fill="#162233" stroke="#6ea8fe" stroke-width="2"/>
+      <text x="64" y="331" text-anchor="middle" fill="#6ea8fe" font-size="12.5" font-weight="700">LOW (0-0.6V)</text>
+
+      <text x="64" y="369" text-anchor="middle" fill="#f0f0eb" font-size="15" font-weight="700">1.8V Logic</text>
+    </g>
+  </g>
+
+  <!-- Right: Danger vs Safe Level Shifter -->
+  <g transform="translate(772, 108)">
+    <rect width="452" height="392" rx="14" fill="#0f0f0d" stroke="#2a2a27" stroke-width="2"/>
+    <text x="226" y="34" text-anchor="middle" fill="#e8e8e3" font-size="16" font-weight="700">Voltage Compatibility Warning</text>
+
+    <!-- UNSAFE Card -->
+    <rect x="24" y="60" width="404" height="122" rx="10" fill="#241414" stroke="#f87171" stroke-width="2"/>
+    <text x="226" y="86" text-anchor="middle" fill="#f87171" font-size="14" font-weight="700">UNSAFE - Direct Connection</text>
+    <rect x="44" y="104" width="108" height="50" rx="8" fill="#181816" stroke="#f5c451" stroke-width="2"/>
+    <text x="98" y="126" text-anchor="middle" fill="#f5c451" font-size="13" font-weight="700">3.3V IC</text>
+    <text x="98" y="143" text-anchor="middle" fill="#c8c8c1" font-size="11">TX / Output</text>
+    <line x1="152" y1="129" x2="294" y2="129" stroke="#f87171" stroke-width="3.5"/>
+    <text x="226" y="120" text-anchor="middle" fill="#f87171" font-size="14" font-weight="700">OVERVOLTAGE</text>
+    <rect x="298" y="104" width="110" height="50" rx="8" fill="#181816" stroke="#f87171" stroke-width="2"/>
+    <text x="353" y="126" text-anchor="middle" fill="#f87171" font-size="13" font-weight="700">1.8V IC</text>
+    <text x="353" y="143" text-anchor="middle" fill="#c8c8c1" font-size="11">Damage Risk!</text>
+
+    <!-- SAFE Card -->
+    <rect x="24" y="206" width="404" height="160" rx="10" fill="#122118" stroke="#4ade80" stroke-width="2"/>
+    <text x="226" y="232" text-anchor="middle" fill="#4ade80" font-size="14" font-weight="700">SAFE - Using Level Shifter</text>
+    <rect x="38" y="254" width="90" height="52" rx="8" fill="#181816" stroke="#6ea8fe" stroke-width="2"/>
+    <text x="83" y="276" text-anchor="middle" fill="#6ea8fe" font-size="13" font-weight="700">3.3V IC</text>
+    <text x="83" y="294" text-anchor="middle" fill="#c8c8c1" font-size="11">Side A</text>
+
+    <line x1="128" y1="280" x2="156" y2="280" stroke="#4ade80" stroke-width="3"/>
+    <rect x="158" y="248" width="136" height="64" rx="10" fill="#18221e" stroke="#4ade80" stroke-width="2.5"/>
+    <text x="226" y="274" text-anchor="middle" fill="#f0f0eb" font-size="13" font-weight="700">LEVEL SHIFTER</text>
+    <text x="226" y="295" text-anchor="middle" fill="#4ade80" font-size="11.5">Voltage Translator</text>
+    <line x1="294" y1="280" x2="322" y2="280" stroke="#4ade80" stroke-width="3"/>
+
+    <rect x="324" y="254" width="90" height="52" rx="8" fill="#181816" stroke="#a78bfa" stroke-width="2"/>
+    <text x="369" y="276" text-anchor="middle" fill="#a78bfa" font-size="13" font-weight="700">1.8V IC</text>
+    <text x="369" y="294" text-anchor="middle" fill="#c8c8c1" font-size="11">Side B</text>
+
+    <text x="226" y="344" text-anchor="middle" fill="#c8c8c1" font-size="12">Always check SPI / I²C / BIOS programmer voltage (1.8V vs 3.3V)!</text>
+  </g>
+</svg>

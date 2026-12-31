@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 560" width="1280" height="560" font-family="Inter, Segoe UI, system-ui, sans-serif">
   <rect width="1280" height="560" rx="18" fill="#141412" stroke="#2a2a27" stroke-width="2"/>
   <text x="640" y="50" text-anchor="middle" fill="#f0f0eb" font-size="28" font-weight="700">Ohm's Law Triangle: V, I &amp; R</text>
-  <text x="640" y="80" text-anchor="middle" fill="#a1a19a" font-size="16">Cover the variable you want to find — the remaining two show the formula</text>
+  <text x="640" y="80" text-anchor="middle" fill="#a1a19a" font-size="16">Cover the variable you want to find - the remaining two show the formula</text>
 
   <!-- LEFT: BIG TRIANGLE -->
   <g transform="translate(80, 118)">

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 500" width="1280" height="500" font-family="Inter, Segoe UI, system-ui, sans-serif">
+  <rect width="1280" height="500" rx="18" fill="#141412" stroke="#2a2a27" stroke-width="2"/>
+  <text x="640" y="46" text-anchor="middle" fill="#f0f0eb" font-size="26" font-weight="700">Reset Signal Timing Sequence (Active Low vs Active High)</text>
+  <text x="640" y="74" text-anchor="middle" fill="#a1a19a" font-size="14.5">Reset Keeps IC Held in Initial State Until Power Rail &amp; Clock Are Completely Stable</text>
+
+  <!-- Timing Diagram -->
+  <g transform="translate(56, 108)">
+    <rect width="1168" height="352" rx="14" fill="#0f0f0d" stroke="#2a2a27" stroke-width="2"/>
+
+    <!-- Vertical phase lines -->
+    <line x1="250" y1="50" x2="250" y2="294" stroke="#3a3a36" stroke-width="1.5" stroke-dasharray="5 5"/>
+    <line x1="420" y1="50" x2="420" y2="294" stroke="#3a3a36" stroke-width="1.5" stroke-dasharray="5 5"/>
+    <line x1="760" y1="50" x2="760" y2="294" stroke="#4ade80" stroke-width="2" stroke-dasharray="5 5"/>
+
+    <!-- Phase headers -->
+    <text x="335" y="34" text-anchor="middle" fill="#f5c451" font-size="12.5" font-weight="700">1. Power Ramping</text>
+    <text x="590" y="34" text-anchor="middle" fill="#38bdf8" font-size="12.5" font-weight="700">2. Clock Stabilizing (Reset Held)</text>
+    <text x="940" y="34" text-anchor="middle" fill="#4ade80" font-size="12.5" font-weight="700">3. Reset Released → Normal Run</text>
+
+    <!-- Track 1: Power Rail 3.3V -->
+    <text x="32" y="96" fill="#f87171" font-size="14" font-weight="700">Power Rail (3.3V)</text>
+    <text x="32" y="114" fill="#a1a19a" font-size="11.5">VCC Supply Voltage</text>
+    <polyline points="200,118 250,118 390,66 1120,66" fill="none" stroke="#f87171" stroke-width="3.5" stroke-linejoin="round"/>
+    <text x="1080" y="59" text-anchor="end" fill="#f87171" font-size="11">3.3V Stable</text>
+
+    <!-- Track 2: Clock Signal -->
+    <text x="32" y="170" fill="#38bdf8" font-size="14" font-weight="700">Clock Signal (CLK)</text>
+    <text x="32" y="188" fill="#a1a19a" font-size="11.5">Oscillator Output</text>
+    <polyline points="200,190 420,190 420,146 446,146 446,190 472,190 472,146 498,146 498,190 524,190 524,146 550,146 550,190 576,190 576,146 602,146 602,190 628,190 628,146 654,146 654,190 680,190 680,146 706,146 706,190 732,190 732,146 758,146 758,190 784,190 784,146 810,146 810,190 836,190 836,146 862,146 862,190 888,190 888,146 914,146 914,190 940,190 940,146 966,146 966,190 992,190 992,146 1018,146 1018,190 1044,190 1044,146 1070,146 1070,190 1096,190 1096,146 1120,146"
+      fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+
+    <!-- Track 3: Active Low Reset (RESET_N) -->
+    <text x="32" y="246" fill="#4ade80" font-size="14" font-weight="700">RESET_N / #RST</text>
+    <text x="32" y="264" fill="#a1a19a" font-size="11.5">Active LOW (0 = Reset)</text>
+    <rect x="250" y="220" width="510" height="50" fill="#241414" opacity="0.65"/>
+    <polyline points="200,268 760,268 760,222 1120,222" fill="none" stroke="#4ade80" stroke-width="4" stroke-linejoin="round"/>
+    <text x="505" y="250" text-anchor="middle" fill="#f87171" font-size="13" font-weight="700">RESET ACTIVE (Held LOW)</text>
+    <text x="940" y="244" text-anchor="middle" fill="#4ade80" font-size="13" font-weight="700">RELEASED (HIGH = Running)</text>
+
+    <!-- Bottom Legend -->
+    <rect x="28" y="302" width="1112" height="36" rx="8" fill="#181816" stroke="#2a2a27"/>
+    <text x="584" y="325" text-anchor="middle" fill="#c8c8c1" font-size="13">
+      <tspan fill="#f5c451" font-weight="700">Active Low Labels:</tspan> RESET_N | PLT_RST# | /RESET (0V = Reset Active)   |   
+      <tspan fill="#a78bfa" font-weight="700">Active High Reset:</tspan> 3.3V = Reset Active, 0V = Normal Operation   |   
+      <tspan fill="#38bdf8" font-weight="700">Tool:</tspan> Oscilloscope
+</text>
+  </g>
+</svg>

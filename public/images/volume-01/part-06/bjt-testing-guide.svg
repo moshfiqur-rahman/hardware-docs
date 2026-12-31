@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 510" width="1280" height="510" font-family="Inter, Segoe UI, system-ui, sans-serif">
+  <rect width="1280" height="510" rx="18" fill="#141412" stroke="#2a2a27" stroke-width="2"/>
+  <text x="640" y="46" text-anchor="middle" fill="#f0f0eb" font-size="27" font-weight="700">BJT Transistor Testing: NPN vs PNP (Diode Mode)</text>
+  <text x="640" y="74" text-anchor="middle" fill="#a1a19a" font-size="15">Verify Base-Collector (B-C) and Base-Emitter (B-E) junctions - always confirm pinout via Datasheet</text>
+
+  <!-- NPN Panel -->
+  <g transform="translate(52, 106)">
+    <rect width="568" height="366" rx="14" fill="#0f0f0d" stroke="#4ade80" stroke-width="2"/>
+    <text x="284" y="36" text-anchor="middle" fill="#4ade80" font-size="20" font-weight="700">NPN Transistor (Positive Base)</text>
+
+    <!-- Two-diode equivalent -->
+    <g transform="translate(88, 72)">
+      <!-- Collector -->
+      <line x1="60" y1="22" x2="210" y2="22" stroke="#c8c8c1" stroke-width="4"/>
+      <text x="48" y="27" text-anchor="end" fill="#6ea8fe" font-size="15" font-weight="700">C (N)</text>
+      <!-- Diode B→C -->
+      <line x1="210" y1="22" x2="210" y2="76" stroke="#c8c8c1" stroke-width="3.5"/>
+      <polygon points="196,62 224,62 210,36" fill="#4ade80"/>
+      <line x1="194" y1="36" x2="226" y2="36" stroke="#4ade80" stroke-width="3.5"/>
+      <!-- Base node -->
+      <line x1="210" y1="76" x2="310" y2="76" stroke="#f87171" stroke-width="4.5"/>
+      <circle cx="210" cy="76" r="6" fill="#f87171"/>
+      <text x="322" y="81" fill="#f87171" font-size="15" font-weight="700">B (P) - RED (+)</text>
+      <!-- Diode B→E -->
+      <line x1="210" y1="76" x2="210" y2="132" stroke="#c8c8c1" stroke-width="3.5"/>
+      <polygon points="196,92 224,92 210,118" fill="#4ade80"/>
+      <line x1="194" y1="118" x2="226" y2="118" stroke="#4ade80" stroke-width="3.5"/>
+      <!-- Emitter -->
+      <line x1="60" y1="132" x2="210" y2="132" stroke="#c8c8c1" stroke-width="4"/>
+      <text x="48" y="137" text-anchor="end" fill="#f5c451" font-size="15" font-weight="700">E (N)</text>
+      <text x="122" y="12" text-anchor="middle" fill="#9ec5fe" font-size="12.5" font-weight="700">BLACK (−)</text>
+      <text x="122" y="156" text-anchor="middle" fill="#9ec5fe" font-size="12.5" font-weight="700">BLACK (−)</text>
+    </g>
+
+    <!-- Expected readings table -->
+    <g transform="translate(36, 238)" font-family="Consolas, monospace" font-size="13.5">
+      <rect width="496" height="106" rx="10" fill="#142b1e" stroke="#2f5e42" stroke-width="1.5"/>
+      <text x="20" y="28" fill="#86efac" font-weight="700">RED → Base, BLACK → Collector</text><text x="348" y="28" fill="#f0f0eb" font-weight="700">0.5V - 0.8V</text>
+      <text x="20" y="54" fill="#86efac" font-weight="700">RED → Base, BLACK → Emitter</text><text x="348" y="54" fill="#f0f0eb" font-weight="700">0.5V - 0.8V</text>
+      <text x="20" y="80" fill="#a1a19a">Reverse probes (BLACK → Base)</text><text x="348" y="80" fill="#9ec5fe" font-weight="700">OL</text>
+      <text x="20" y="99" fill="#a1a19a" font-family="Inter, Segoe UI, sans-serif" font-size="11.5">Note: B-E drop is typically slightly higher than B-C drop</text>
+    </g>
+  </g>
+
+  <!-- PNP Panel -->
+  <g transform="translate(660, 106)">
+    <rect width="568" height="366" rx="14" fill="#0f0f0d" stroke="#6ea8fe" stroke-width="2"/>
+    <text x="284" y="36" text-anchor="middle" fill="#6ea8fe" font-size="20" font-weight="700">PNP Transistor (Negative Base)</text>
+
+    <!-- Two-diode equivalent -->
+    <g transform="translate(88, 72)">
+      <!-- Collector -->
+      <line x1="60" y1="22" x2="210" y2="22" stroke="#c8c8c1" stroke-width="4"/>
+      <text x="48" y="27" text-anchor="end" fill="#6ea8fe" font-size="15" font-weight="700">C (P)</text>
+      <!-- Diode C→B -->
+      <line x1="210" y1="22" x2="210" y2="76" stroke="#c8c8c1" stroke-width="3.5"/>
+      <polygon points="196,36 224,36 210,62" fill="#6ea8fe"/>
+      <line x1="194" y1="62" x2="226" y2="62" stroke="#6ea8fe" stroke-width="3.5"/>
+      <!-- Base node -->
+      <line x1="210" y1="76" x2="310" y2="76" stroke="#9ec5fe" stroke-width="4.5"/>
+      <circle cx="210" cy="76" r="6" fill="#9ec5fe"/>
+      <text x="322" y="81" fill="#9ec5fe" font-size="15" font-weight="700">B (N) - BLACK (−)</text>
+      <!-- Diode E→B -->
+      <line x1="210" y1="76" x2="210" y2="132" stroke="#c8c8c1" stroke-width="3.5"/>
+      <polygon points="196,118 224,118 210,92" fill="#6ea8fe"/>
+      <line x1="194" y1="92" x2="226" y2="92" stroke="#6ea8fe" stroke-width="3.5"/>
+      <!-- Emitter -->
+      <line x1="60" y1="132" x2="210" y2="132" stroke="#c8c8c1" stroke-width="4"/>
+      <text x="48" y="137" text-anchor="end" fill="#f5c451" font-size="15" font-weight="700">E (P)</text>
+      <text x="122" y="12" text-anchor="middle" fill="#f87171" font-size="12.5" font-weight="700">RED (+)</text>
+      <text x="122" y="156" text-anchor="middle" fill="#f87171" font-size="12.5" font-weight="700">RED (+)</text>
+    </g>
+
+    <!-- Expected readings table -->
+    <g transform="translate(36, 238)" font-family="Consolas, monospace" font-size="13.5">
+      <rect width="496" height="106" rx="10" fill="#152238" stroke="#364c73" stroke-width="1.5"/>
+      <text x="20" y="28" fill="#9ec5fe" font-weight="700">BLACK → Base, RED → Collector</text><text x="348" y="28" fill="#f0f0eb" font-weight="700">0.5V - 0.8V</text>
+      <text x="20" y="54" fill="#9ec5fe" font-weight="700">BLACK → Base, RED → Emitter</text><text x="348" y="54" fill="#f0f0eb" font-weight="700">0.5V - 0.8V</text>
+      <text x="20" y="80" fill="#a1a19a">Reverse probes (RED → Base)</text><text x="348" y="80" fill="#9ec5fe" font-weight="700">OL</text>
+      <text x="20" y="99" fill="#a1a19a" font-family="Inter, Segoe UI, sans-serif" font-size="11.5">Short between C-E in either direction = faulty transistor</text>
+    </g>
+  </g>
+</svg>

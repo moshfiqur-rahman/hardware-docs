@@ -1,4 +1,4 @@
-﻿# Image Credits — Volume 01 / Part 01
+# Image Credits - Volume 01 / Part 01
 
 | File | Source | Author | License | Original Size |
 |---|---|---|---|---|

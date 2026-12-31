@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 460" width="1280" height="460" font-family="Inter, Segoe UI, system-ui, sans-serif">
+  <rect width="1280" height="460" rx="18" fill="#141412" stroke="#2a2a27" stroke-width="2"/>
+  <text x="640" y="46" text-anchor="middle" fill="#f0f0eb" font-size="26" font-weight="700">Computer System Bus Architecture</text>
+  <text x="640" y="74" text-anchor="middle" fill="#a1a19a" font-size="14.5">How CPU, RAM, Chipset / EC &amp; Peripherals Exchange Information via Address, Data &amp; Control Buses</text>
+
+  <!-- Devices Row -->
+  <g transform="translate(66, 108)">
+    <!-- CPU -->
+    <rect x="0" y="0" width="230" height="96" rx="12" fill="#162233" stroke="#6ea8fe" stroke-width="2.5"/>
+    <text x="115" y="40" text-anchor="middle" fill="#6ea8fe" font-size="20" font-weight="700">CPU</text>
+    <text x="115" y="66" text-anchor="middle" fill="#c8c8c1" font-size="12.5">Processor / Core Logic</text>
+
+    <!-- RAM -->
+    <rect x="306" y="0" width="230" height="96" rx="12" fill="#14291d" stroke="#4ade80" stroke-width="2.5"/>
+    <text x="421" y="40" text-anchor="middle" fill="#4ade80" font-size="20" font-weight="700">RAM</text>
+    <text x="421" y="66" text-anchor="middle" fill="#c8c8c1" font-size="12.5">System Memory</text>
+
+    <!-- Chipset / EC -->
+    <rect x="612" y="0" width="230" height="96" rx="12" fill="#211a33" stroke="#a78bfa" stroke-width="2.5"/>
+    <text x="727" y="40" text-anchor="middle" fill="#a78bfa" font-size="19" font-weight="700">Chipset / EC</text>
+    <text x="727" y="66" text-anchor="middle" fill="#c8c8c1" font-size="12.5">Super I/O &amp; Controllers</text>
+
+    <!-- BIOS / Peripherals -->
+    <rect x="918" y="0" width="230" height="96" rx="12" fill="#2a2114" stroke="#f5c451" stroke-width="2.5"/>
+    <text x="1033" y="40" text-anchor="middle" fill="#f5c451" font-size="19" font-weight="700">BIOS &amp; I/O</text>
+    <text x="1033" y="66" text-anchor="middle" fill="#c8c8c1" font-size="12.5">Flash, Sensors, Storage</text>
+
+    <!-- Vertical taps to 3 buses -->
+    <!-- Address Bus taps (y=162) -->
+    <line x1="75" y1="96" x2="75" y2="162" stroke="#f5c451" stroke-width="3"/>
+    <line x1="381" y1="96" x2="381" y2="162" stroke="#f5c451" stroke-width="3"/>
+    <line x1="687" y1="96" x2="687" y2="162" stroke="#f5c451" stroke-width="3"/>
+    <line x1="993" y1="96" x2="993" y2="162" stroke="#f5c451" stroke-width="3"/>
+
+    <!-- Data Bus taps (y=226) -->
+    <line x1="115" y1="96" x2="115" y2="226" stroke="#6ea8fe" stroke-width="3"/>
+    <line x1="421" y1="96" x2="421" y2="226" stroke="#6ea8fe" stroke-width="3"/>
+    <line x1="727" y1="96" x2="727" y2="226" stroke="#6ea8fe" stroke-width="3"/>
+    <line x1="1033" y1="96" x2="1033" y2="226" stroke="#6ea8fe" stroke-width="3"/>
+
+    <!-- Control Bus taps (y=290) -->
+    <line x1="155" y1="96" x2="155" y2="290" stroke="#4ade80" stroke-width="3"/>
+    <line x1="461" y1="96" x2="461" y2="290" stroke="#4ade80" stroke-width="3"/>
+    <line x1="767" y1="96" x2="767" y2="290" stroke="#4ade80" stroke-width="3"/>
+    <line x1="1073" y1="96" x2="1073" y2="290" stroke="#4ade80" stroke-width="3"/>
+
+    <!-- 3 Horizontal Bus Bars -->
+    <!-- Address Bus -->
+    <rect x="0" y="146" width="1148" height="34" rx="8" fill="#2a2114" stroke="#f5c451" stroke-width="2.5"/>
+    <text x="574" y="168" text-anchor="middle" fill="#f5c451" font-size="14.5" font-weight="700">ADDRESS BUS  (Unidirectional → Selects Memory Location or Device Address)</text>
+
+    <!-- Data Bus -->
+    <rect x="0" y="210" width="1148" height="34" rx="8" fill="#162233" stroke="#6ea8fe" stroke-width="2.5"/>
+    <text x="574" y="232" text-anchor="middle" fill="#6ea8fe" font-size="14.5" font-weight="700">DATA BUS  (Bidirectional ↔ Transfers 8 / 16 / 32 / 64-Bit Data)</text>
+
+    <!-- Control Bus -->
+    <rect x="0" y="274" width="1148" height="34" rx="8" fill="#14291d" stroke="#4ade80" stroke-width="2.5"/>
+    <text x="574" y="296" text-anchor="middle" fill="#4ade80" font-size="14.5" font-weight="700">CONTROL BUS  (Read · Write · Reset · Enable · Interrupt Signals)</text>
+  </g>
+</svg>

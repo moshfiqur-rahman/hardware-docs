@@ -8,7 +8,7 @@
     <rect width="572" height="422" rx="14" fill="#1b1b18" stroke="#364c73" stroke-width="2"/>
     <rect x="24" y="20" width="210" height="32" rx="16" fill="#17243b" stroke="#6ea8fe" stroke-width="1.5"/>
     <circle cx="44" cy="36" r="6" fill="#6ea8fe"/>
-    <text x="60" y="42" fill="#9ec5fe" font-size="14" font-weight="700">AC — Alternating Current</text>
+    <text x="60" y="42" fill="#9ec5fe" font-size="14" font-weight="700">AC - Alternating Current</text>
     <text x="548" y="42" text-anchor="end" fill="#a1a19a" font-size="13" font-weight="600">50 Hz / 60 Hz Mains</text>
 
     <!-- Graph Area -->
@@ -47,9 +47,9 @@
 
     <!-- Bullet Summary -->
     <g transform="translate(34, 340)" font-size="14" fill="#c8c8c1">
-      <text x="0" y="16">• Direction &amp; Polarity: <tspan fill="#f0f0eb" font-weight="600">Changes periodically (+ / −)</tspan></text>
-      <text x="0" y="42">• Frequency: <tspan fill="#6ea8fe" font-weight="600">50 Hz (BD/EU) or 60 Hz (US)</tspan></text>
-      <text x="0" y="68">• Sources: <tspan fill="#f0f0eb" font-weight="600">Power Grid, Generator, Wall Socket</tspan></text>
+      <text x="0" y="16">- Direction &amp; Polarity: <tspan fill="#f0f0eb" font-weight="600">Changes periodically (+ / −)</tspan></text>
+      <text x="0" y="42">- Frequency: <tspan fill="#6ea8fe" font-weight="600">50 Hz (BD/EU) or 60 Hz (US)</tspan></text>
+      <text x="0" y="68">- Sources: <tspan fill="#f0f0eb" font-weight="600">Power Grid, Generator, Wall Socket</tspan></text>
     </g>
   </g>
 
@@ -58,7 +58,7 @@
     <rect width="572" height="422" rx="14" fill="#1b1b18" stroke="#2f5e42" stroke-width="2"/>
     <rect x="24" y="20" width="194" height="32" rx="16" fill="#163022" stroke="#4ade80" stroke-width="1.5"/>
     <circle cx="44" cy="36" r="6" fill="#4ade80"/>
-    <text x="60" y="42" fill="#86efac" font-size="14" font-weight="700">DC — Direct Current</text>
+    <text x="60" y="42" fill="#86efac" font-size="14" font-weight="700">DC - Direct Current</text>
     <text x="548" y="42" text-anchor="end" fill="#a1a19a" font-size="13" font-weight="600">0 Hz (Steady)</text>
 
     <!-- Graph Area -->
@@ -92,9 +92,9 @@
 
     <!-- Bullet Summary -->
     <g transform="translate(34, 340)" font-size="14" fill="#c8c8c1">
-      <text x="0" y="16">• Direction &amp; Polarity: <tspan fill="#f0f0eb" font-weight="600">Fixed one direction (+ / −)</tspan></text>
-      <text x="0" y="42">• Frequency: <tspan fill="#4ade80" font-weight="600">0 Hz (Steady DC)</tspan></text>
-      <text x="0" y="68">• Sources: <tspan fill="#f0f0eb" font-weight="600">Battery, Laptop Adapter, DC Power Supply</tspan></text>
+      <text x="0" y="16">- Direction &amp; Polarity: <tspan fill="#f0f0eb" font-weight="600">Fixed one direction (+ / −)</tspan></text>
+      <text x="0" y="42">- Frequency: <tspan fill="#4ade80" font-weight="600">0 Hz (Steady DC)</tspan></text>
+      <text x="0" y="68">- Sources: <tspan fill="#f0f0eb" font-weight="600">Battery, Laptop Adapter, DC Power Supply</tspan></text>
     </g>
   </g>
 </svg>

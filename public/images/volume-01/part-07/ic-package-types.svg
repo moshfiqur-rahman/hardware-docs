@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 540" width="1280" height="540" font-family="Inter, Segoe UI, system-ui, sans-serif">
+  <rect width="1280" height="540" rx="18" fill="#141412" stroke="#2a2a27" stroke-width="2"/>
+  <text x="640" y="46" text-anchor="middle" fill="#f0f0eb" font-size="26" font-weight="700">Common Digital IC Package Types (Top &amp; Pin Layout)</text>
+  <text x="640" y="74" text-anchor="middle" fill="#a1a19a" font-size="14.5">Identifying Through-Hole &amp; Surface-Mount Packages Found on Laptop and Desktop Motherboards</text>
+
+  <!-- Row 1: DIP, SOIC, TSSOP -->
+  <!-- DIP -->
+  <g transform="translate(52, 108)">
+    <rect width="368" height="192" rx="12" fill="#0f0f0d" stroke="#2a2a27" stroke-width="2"/>
+    <text x="184" y="30" text-anchor="middle" fill="#6ea8fe" font-size="17" font-weight="700">DIP (Through-Hole)</text>
+    <rect x="104" y="64" width="160" height="62" rx="6" fill="#222220" stroke="#4a4a44" stroke-width="2"/>
+    <path d="M104 86 A 9 9 0 0 1 104 104" fill="none" stroke="#a1a19a" stroke-width="2"/>
+    <circle cx="120" cy="112" r="4" fill="#c8c8c1"/>
+    <!-- pins -->
+    <g fill="#d4d4ce">
+      <rect x="118" y="52" width="12" height="12"/><rect x="142" y="52" width="12" height="12"/><rect x="166" y="52" width="12" height="12"/><rect x="190" y="52" width="12" height="12"/><rect x="214" y="52" width="12" height="12"/><rect x="238" y="52" width="12" height="12"/>
+      <rect x="118" y="126" width="12" height="12"/><rect x="142" y="126" width="12" height="12"/><rect x="166" y="126" width="12" height="12"/><rect x="190" y="126" width="12" height="12"/><rect x="214" y="126" width="12" height="12"/><rect x="238" y="126" width="12" height="12"/>
+    </g>
+    <text x="184" y="99" text-anchor="middle" fill="#a1a19a" font-size="11" font-family="ui-monospace, Consolas, monospace">74HC08N</text>
+    <text x="184" y="168" text-anchor="middle" fill="#c8c8c1" font-size="12.5">2-row through-hole pins | Easy breadboarding</text>
+  </g>
+
+  <!-- SOIC -->
+  <g transform="translate(456, 108)">
+    <rect width="368" height="192" rx="12" fill="#0f0f0d" stroke="#2a2a27" stroke-width="2"/>
+    <text x="184" y="30" text-anchor="middle" fill="#4ade80" font-size="17" font-weight="700">SOIC (Surface Mount)</text>
+    <rect x="122" y="68" width="124" height="54" rx="5" fill="#222220" stroke="#4a4a44" stroke-width="2"/>
+    <circle cx="136" cy="108" r="4" fill="#c8c8c1"/>
+    <g fill="#d4d4ce">
+      <rect x="134" y="52" width="10" height="16"/><rect x="160" y="52" width="10" height="16"/><rect x="186" y="52" width="10" height="16"/><rect x="212" y="52" width="10" height="16"/>
+      <rect x="134" y="122" width="10" height="16"/><rect x="160" y="122" width="10" height="16"/><rect x="186" y="122" width="10" height="16"/><rect x="212" y="122" width="10" height="16"/>
+    </g>
+    <text x="184" y="99" text-anchor="middle" fill="#a1a19a" font-size="11" font-family="ui-monospace, Consolas, monospace">25Q64 BIOS</text>
+    <text x="184" y="168" text-anchor="middle" fill="#c8c8c1" font-size="12.5">2-side gull-wing leads | Common BIOS Flash</text>
+  </g>
+
+  <!-- TSSOP -->
+  <g transform="translate(860, 108)">
+    <rect width="368" height="192" rx="12" fill="#0f0f0d" stroke="#2a2a27" stroke-width="2"/>
+    <text x="184" y="30" text-anchor="middle" fill="#f5c451" font-size="17" font-weight="700">TSSOP (Fine Pitch)</text>
+    <rect x="114" y="72" width="140" height="46" rx="4" fill="#222220" stroke="#4a4a44" stroke-width="2"/>
+    <circle cx="126" cy="107" r="3" fill="#c8c8c1"/>
+    <g fill="#d4d4ce">
+      <rect x="122" y="58" width="5" height="14"/><rect x="134" y="58" width="5" height="14"/><rect x="146" y="58" width="5" height="14"/><rect x="158" y="58" width="5" height="14"/><rect x="170" y="58" width="5" height="14"/><rect x="182" y="58" width="5" height="14"/><rect x="194" y="58" width="5" height="14"/><rect x="206" y="58" width="5" height="14"/><rect x="218" y="58" width="5" height="14"/><rect x="230" y="58" width="5" height="14"/><rect x="242" y="58" width="5" height="14"/>
+      <rect x="122" y="118" width="5" height="14"/><rect x="134" y="118" width="5" height="14"/><rect x="146" y="118" width="5" height="14"/><rect x="158" y="118" width="5" height="14"/><rect x="170" y="118" width="5" height="14"/><rect x="182" y="118" width="5" height="14"/><rect x="194" y="118" width="5" height="14"/><rect x="206" y="118" width="5" height="14"/><rect x="218" y="118" width="5" height="14"/><rect x="230" y="118" width="5" height="14"/><rect x="242" y="118" width="5" height="14"/>
+    </g>
+    <text x="184" y="99" text-anchor="middle" fill="#a1a19a" font-size="11" font-family="ui-monospace, Consolas, monospace">74HC14PW</text>
+    <text x="184" y="168" text-anchor="middle" fill="#c8c8c1" font-size="12.5">Thin, narrow-pitch SMD | Logic &amp; Shifters</text>
+  </g>
+
+  <!-- Row 2: QFN, BGA, LQFP -->
+  <!-- QFN -->
+  <g transform="translate(52, 320)">
+    <rect width="368" height="192" rx="12" fill="#0f0f0d" stroke="#2a2a27" stroke-width="2"/>
+    <text x="184" y="30" text-anchor="middle" fill="#f87171" font-size="17" font-weight="700">QFN (Leadless, Bottom Pad)</text>
+    <!-- Bottom view showing pads + thermal pad -->
+    <rect x="136" y="50" width="96" height="96" rx="4" fill="#222220" stroke="#4a4a44" stroke-width="2"/>
+    <rect x="160" y="74" width="48" height="48" rx="3" fill="#d4a054" opacity="0.85"/>
+    <g fill="#d4d4ce">
+      <rect x="150" y="50" width="6" height="10"/><rect x="164" y="50" width="6" height="10"/><rect x="178" y="50" width="6" height="10"/><rect x="192" y="50" width="6" height="10"/><rect x="206" y="50" width="6" height="10"/>
+      <rect x="150" y="136" width="6" height="10"/><rect x="164" y="136" width="6" height="10"/><rect x="178" y="136" width="6" height="10"/><rect x="192" y="136" width="6" height="10"/><rect x="206" y="136" width="6" height="10"/>
+      <rect x="136" y="64" width="10" height="6"/><rect x="136" y="78" width="10" height="6"/><rect x="136" y="92" width="10" height="6"/><rect x="136" y="106" width="10" height="6"/><rect x="136" y="120" width="10" height="6"/>
+      <rect x="222" y="64" width="10" height="6"/><rect x="222" y="78" width="10" height="6"/><rect x="222" y="92" width="10" height="6"/><rect x="222" y="106" width="10" height="6"/><rect x="222" y="120" width="10" height="6"/>
+    </g>
+    <text x="184" y="170" text-anchor="middle" fill="#c8c8c1" font-size="12.5">Underside GND pad + edge pads | Power ICs</text>
+  </g>
+
+  <!-- BGA -->
+  <g transform="translate(456, 320)">
+    <rect width="368" height="192" rx="12" fill="#0f0f0d" stroke="#2a2a27" stroke-width="2"/>
+    <text x="184" y="30" text-anchor="middle" fill="#a78bfa" font-size="17" font-weight="700">BGA (Ball Grid Array)</text>
+    <rect x="136" y="50" width="96" height="96" rx="4" fill="#1e2a20" stroke="#4ade80" stroke-width="1.5"/>
+    <g fill="#d4d4ce">
+      <circle cx="152" cy="66" r="4"/><circle cx="168" cy="66" r="4"/><circle cx="184" cy="66" r="4"/><circle cx="200" cy="66" r="4"/><circle cx="216" cy="66" r="4"/>
+      <circle cx="152" cy="82" r="4"/><circle cx="168" cy="82" r="4"/><circle cx="184" cy="82" r="4"/><circle cx="200" cy="82" r="4"/><circle cx="216" cy="82" r="4"/>
+      <circle cx="152" cy="98" r="4"/><circle cx="168" cy="98" r="4"/><circle cx="184" cy="98" r="4"/><circle cx="200" cy="98" r="4"/><circle cx="216" cy="98" r="4"/>
+      <circle cx="152" cy="114" r="4"/><circle cx="168" cy="114" r="4"/><circle cx="184" cy="114" r="4"/><circle cx="200" cy="114" r="4"/><circle cx="216" cy="114" r="4"/>
+      <circle cx="152" cy="130" r="4"/><circle cx="168" cy="130" r="4"/><circle cx="184" cy="130" r="4"/><circle cx="200" cy="130" r="4"/><circle cx="216" cy="130" r="4"/>
+    </g>
+    <text x="184" y="170" text-anchor="middle" fill="#c8c8c1" font-size="12.5">Solder balls underneath | CPU, GPU, Chipset</text>
+  </g>
+
+  <!-- LQFP -->
+  <g transform="translate(860, 320)">
+    <rect width="368" height="192" rx="12" fill="#0f0f0d" stroke="#2a2a27" stroke-width="2"/>
+    <text x="184" y="30" text-anchor="middle" fill="#38bdf8" font-size="17" font-weight="700">LQFP (4-Sided Gull-Wing)</text>
+    <rect x="144" y="58" width="80" height="80" rx="3" fill="#222220" stroke="#4a4a44" stroke-width="2"/>
+    <circle cx="156" cy="126" r="3" fill="#c8c8c1"/>
+    <g fill="#d4d4ce">
+      <!-- Top & bottom -->
+      <rect x="152" y="46" width="4" height="12"/><rect x="162" y="46" width="4" height="12"/><rect x="172" y="46" width="4" height="12"/><rect x="182" y="46" width="4" height="12"/><rect x="192" y="46" width="4" height="12"/><rect x="202" y="46" width="4" height="12"/><rect x="212" y="46" width="4" height="12"/>
+      <rect x="152" y="138" width="4" height="12"/><rect x="162" y="138" width="4" height="12"/><rect x="172" y="138" width="4" height="12"/><rect x="182" y="138" width="4" height="12"/><rect x="192" y="138" width="4" height="12"/><rect x="202" y="138" width="4" height="12"/><rect x="212" y="138" width="4" height="12"/>
+      <!-- Left & right -->
+      <rect x="132" y="66" width="12" height="4"/><rect x="132" y="76" width="12" height="4"/><rect x="132" y="86" width="12" height="4"/><rect x="132" y="96" width="12" height="4"/><rect x="132" y="106" width="12" height="4"/><rect x="132" y="116" width="12" height="4"/><rect x="132" y="126" width="12" height="4"/>
+      <rect x="224" y="66" width="12" height="4"/><rect x="224" y="76" width="12" height="4"/><rect x="224" y="86" width="12" height="4"/><rect x="224" y="96" width="12" height="4"/><rect x="224" y="106" width="12" height="4"/><rect x="224" y="116" width="12" height="4"/><rect x="224" y="126" width="12" height="4"/>
+    </g>
+    <text x="184" y="102" text-anchor="middle" fill="#a1a19a" font-size="11" font-family="ui-monospace, Consolas, monospace">EC / SIO</text>
+    <text x="184" y="170" text-anchor="middle" fill="#c8c8c1" font-size="12.5">Pins on all 4 sides | EC &amp; Super I/O Chips</text>
+  </g>
+</svg>

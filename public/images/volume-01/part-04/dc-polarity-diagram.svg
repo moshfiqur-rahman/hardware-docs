@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 540" width="1280" height="540" font-family="Inter, Segoe UI, system-ui, sans-serif">
   <rect width="1280" height="540" rx="18" fill="#141412" stroke="#2a2a27" stroke-width="2"/>
   <text x="640" y="48" text-anchor="middle" fill="#f0f0eb" font-size="27" font-weight="700">DC Barrel Adapter Polarity Diagram</text>
-  <text x="640" y="76" text-anchor="middle" fill="#a1a19a" font-size="15">Always Verify Polarity Symbol Before Connecting — Reverse Polarity Damages Motherboards</text>
+  <text x="640" y="76" text-anchor="middle" fill="#a1a19a" font-size="15">Always Verify Polarity Symbol Before Connecting - Reverse Polarity Damages Motherboards</text>
 
   <!-- LEFT: CENTER POSITIVE -->
   <g transform="translate(48, 114)">
@@ -78,6 +78,6 @@
       <text x="-118" y="42" text-anchor="end" fill="#fca5a5" font-size="14" font-weight="700">Inner Pin (− / GND)</text>
     </g>
 
-    <text x="286" y="352" text-anchor="middle" fill="#fca5a5" font-size="13.5">⚠ Found on some Audio / Specialty Gear — NEVER mix with laptops!</text>
+    <text x="286" y="352" text-anchor="middle" fill="#fca5a5" font-size="13.5">Found on some Audio / Specialty Gear - NEVER mix with laptops!</text>
   </g>
 </svg>

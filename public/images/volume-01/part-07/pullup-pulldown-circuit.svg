@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 500" width="1280" height="500" font-family="Inter, Segoe UI, system-ui, sans-serif">
+  <rect width="1280" height="500" rx="18" fill="#141412" stroke="#2a2a27" stroke-width="2"/>
+  <text x="640" y="46" text-anchor="middle" fill="#f0f0eb" font-size="26" font-weight="700">Pull-up &amp; Pull-down Resistor Circuits</text>
+  <text x="640" y="74" text-anchor="middle" fill="#a1a19a" font-size="14.5">Preventing Floating Digital Inputs by Defining a Reliable Default Logic State (HIGH or LOW)</text>
+
+  <!-- Left: Pull-up Resistor -->
+  <g transform="translate(52, 108)">
+    <rect width="568" height="352" rx="14" fill="#0f0f0d" stroke="#4ade80" stroke-width="2"/>
+    <text x="284" y="34" text-anchor="middle" fill="#4ade80" font-size="18" font-weight="700">Pull-up Resistor Circuit</text>
+    <text x="284" y="56" text-anchor="middle" fill="#a1a19a" font-size="13">Default State = Logic HIGH (1) | Used in I²C, Reset, Power Button</text>
+
+    <!-- +3.3V rail -->
+    <line x1="168" y1="90" x2="252" y2="90" stroke="#f87171" stroke-width="3.5"/>
+    <text x="210" y="81" text-anchor="middle" fill="#f87171" font-size="14" font-weight="700">+3.3V Supply</text>
+    <line x1="210" y1="90" x2="210" y2="118" stroke="#f87171" stroke-width="3"/>
+
+    <!-- Resistor box (10k) -->
+    <rect x="192" y="118" width="36" height="68" rx="4" fill="#181816" stroke="#f5c451" stroke-width="2.5"/>
+    <text x="172" y="148" text-anchor="end" fill="#f5c451" font-size="13.5" font-weight="700">R_PU</text>
+    <text x="172" y="166" text-anchor="end" fill="#c8c8c1" font-size="12">10kΩ</text>
+
+    <!-- Node to IC -->
+    <line x1="210" y1="186" x2="210" y2="236" stroke="#4ade80" stroke-width="3"/>
+    <circle cx="210" cy="212" r="6" fill="#4ade80"/>
+    <line x1="210" y1="212" x2="364" y2="212" stroke="#4ade80" stroke-width="3"/>
+    <polygon points="374,212 360,205 360,219" fill="#4ade80"/>
+
+    <!-- Digital IC box -->
+    <rect x="376" y="176" width="154" height="72" rx="10" fill="#181816" stroke="#6ea8fe" stroke-width="2.5"/>
+    <text x="453" y="206" text-anchor="middle" fill="#6ea8fe" font-size="14" font-weight="700">Digital IC / EC</text>
+    <text x="453" y="227" text-anchor="middle" fill="#c8c8c1" font-size="12">GPIO Input Pin</text>
+
+    <!-- Switch to GND -->
+    <circle cx="210" cy="238" r="4.5" fill="#c8c8c1"/>
+    <line x1="210" y1="238" x2="236" y2="262" stroke="#c8c8c1" stroke-width="3"/>
+    <text x="252" y="256" fill="#a1a19a" font-size="12">Button /</text>
+    <text x="252" y="271" fill="#a1a19a" font-size="12">Open-Drain</text>
+    <circle cx="210" cy="272" r="4.5" fill="#c8c8c1"/>
+    <line x1="210" y1="272" x2="210" y2="294" stroke="#a1a19a" stroke-width="3"/>
+    <!-- GND symbol -->
+    <line x1="188" y1="294" x2="232" y2="294" stroke="#a1a19a" stroke-width="3"/>
+    <line x1="196" y1="302" x2="224" y2="302" stroke="#a1a19a" stroke-width="2.5"/>
+    <line x1="204" y1="310" x2="216" y2="310" stroke="#a1a19a" stroke-width="2"/>
+
+    <!-- Status Strip -->
+    <rect x="28" y="318" width="512" height="24" rx="6" fill="#181816"/>
+    <text x="284" y="335" text-anchor="middle" fill="#c8c8c1" font-size="12.5">Switch Open ⇒ <tspan fill="#4ade80" font-weight="700">HIGH (3.3V / 1)</tspan>  |  Switch Closed ⇒ <tspan fill="#6ea8fe" font-weight="700">LOW (0V / 0)</tspan></text>
+  </g>
+
+  <!-- Right: Pull-down Resistor -->
+  <g transform="translate(660, 108)">
+    <rect width="568" height="352" rx="14" fill="#0f0f0d" stroke="#6ea8fe" stroke-width="2"/>
+    <text x="284" y="34" text-anchor="middle" fill="#6ea8fe" font-size="18" font-weight="700">Pull-down Resistor Circuit</text>
+    <text x="284" y="56" text-anchor="middle" fill="#a1a19a" font-size="13">Default State = Logic LOW (0) | Used in MOSFET Gate, Enable Signals</text>
+
+    <!-- +3.3V rail -->
+    <line x1="168" y1="90" x2="252" y2="90" stroke="#f87171" stroke-width="3.5"/>
+    <text x="210" y="81" text-anchor="middle" fill="#f87171" font-size="14" font-weight="700">+3.3V Supply</text>
+    <line x1="210" y1="90" x2="210" y2="118" stroke="#f87171" stroke-width="3"/>
+
+    <!-- Switch on top -->
+    <circle cx="210" cy="120" r="4.5" fill="#c8c8c1"/>
+    <line x1="210" y1="120" x2="236" y2="144" stroke="#c8c8c1" stroke-width="3"/>
+    <text x="252" y="140" fill="#a1a19a" font-size="12">Switch /</text>
+    <text x="252" y="155" fill="#a1a19a" font-size="12">Control</text>
+    <circle cx="210" cy="154" r="4.5" fill="#c8c8c1"/>
+
+    <!-- Node to IC -->
+    <line x1="210" y1="154" x2="210" y2="212" stroke="#6ea8fe" stroke-width="3"/>
+    <circle cx="210" cy="186" r="6" fill="#6ea8fe"/>
+    <line x1="210" y1="186" x2="364" y2="186" stroke="#6ea8fe" stroke-width="3"/>
+    <polygon points="374,186 360,179 360,193" fill="#6ea8fe"/>
+
+    <!-- Digital IC / MOSFET box -->
+    <rect x="376" y="150" width="154" height="72" rx="10" fill="#181816" stroke="#6ea8fe" stroke-width="2.5"/>
+    <text x="453" y="180" text-anchor="middle" fill="#6ea8fe" font-size="14" font-weight="700">IC / MOSFET</text>
+    <text x="453" y="201" text-anchor="middle" fill="#c8c8c1" font-size="12">Enable / Gate Pin</text>
+
+    <!-- Pull-down Resistor box (10k) -->
+    <rect x="192" y="212" width="36" height="68" rx="4" fill="#181816" stroke="#f5c451" stroke-width="2.5"/>
+    <text x="172" y="242" text-anchor="end" fill="#f5c451" font-size="13.5" font-weight="700">R_PD</text>
+    <text x="172" y="260" text-anchor="end" fill="#c8c8c1" font-size="12">10kΩ</text>
+
+    <line x1="210" y1="280" x2="210" y2="294" stroke="#a1a19a" stroke-width="3"/>
+    <!-- GND symbol -->
+    <line x1="188" y1="294" x2="232" y2="294" stroke="#a1a19a" stroke-width="3"/>
+    <line x1="196" y1="302" x2="224" y2="302" stroke="#a1a19a" stroke-width="2.5"/>
+    <line x1="204" y1="310" x2="216" y2="310" stroke="#a1a19a" stroke-width="2"/>
+
+    <!-- Status Strip -->
+    <rect x="28" y="318" width="512" height="24" rx="6" fill="#181816"/>
+    <text x="284" y="335" text-anchor="middle" fill="#c8c8c1" font-size="12.5">Switch Open ⇒ <tspan fill="#6ea8fe" font-weight="700">LOW (0V / 0)</tspan>  |  Switch Closed ⇒ <tspan fill="#4ade80" font-weight="700">HIGH (3.3V / 1)</tspan></text>
+  </g>
+</svg>

@@ -80,10 +80,10 @@
 
     <rect x="26" y="236" width="336" height="118" rx="10" fill="#1e1b29" stroke="#5b21b6" stroke-width="1.5"/>
     <g transform="translate(44, 264)" font-size="14" fill="#c8c8c1">
-      <text x="0" y="0">• Symbol: <tspan fill="#c4b5fd" font-weight="700">L</tspan>  ·  Unit: <tspan fill="#c4b5fd" font-weight="700">Henry (H)</tspan></text>
-      <text x="0" y="26">• Stores energy in: <tspan fill="#a78bfa" font-weight="700">Magnetic Field</tspan></text>
-      <text x="0" y="52">• Used in: <tspan fill="#f0f0eb" font-weight="600">Buck / Boost Converters</tspan></text>
-      <text x="0" y="76">• Common: <tspan fill="#f0f0eb" font-weight="600">mH, µH, nH</tspan></text>
+      <text x="0" y="0">- Symbol: <tspan fill="#c4b5fd" font-weight="700">L</tspan> | Unit: <tspan fill="#c4b5fd" font-weight="700">Henry (H)</tspan></text>
+      <text x="0" y="26">- Stores energy in: <tspan fill="#a78bfa" font-weight="700">Magnetic Field</tspan></text>
+      <text x="0" y="52">- Used in: <tspan fill="#f0f0eb" font-weight="600">Buck / Boost Converters</tspan></text>
+      <text x="0" y="76">- Common: <tspan fill="#f0f0eb" font-weight="600">mH, µH, nH</tspan></text>
     </g>
   </g>
 </svg>

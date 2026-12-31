@@ -1,14 +1,14 @@
-> **Volume 01:** Basic Electronics, Tools & Repairing Fundamentals · **Level:** Beginner to Advanced · **Topic:** Complete Repairing Tools & Equipment
+> **Volume 01:** Basic Electronics, Tools & Repairing Fundamentals | **Level:** Beginner to Advanced | **Topic:** Complete Repairing Tools & Equipment
 
 ## Introduction: Repairing Tools কেন প্রয়োজন?
 
-একজন Computer Hardware Technician-এর কাজ শুধু Computer খোলা, পরিষ্কার করা অথবা নষ্ট Component পরিবর্তন করা নয়। একটি Motherboard-এর সমস্যা শনাক্ত করা থেকে শুরু করে ছোট SMD Component পরিবর্তন, BIOS Programming, PCB Track Repair এবং Final Testing—প্রতিটি কাজের জন্য নির্দিষ্ট Tool প্রয়োজন হয়।
+একজন Computer Hardware Technician-এর কাজ শুধু Computer খোলা, পরিষ্কার করা অথবা নষ্ট Component পরিবর্তন করা নয়। একটি Motherboard-এর সমস্যা শনাক্ত করা থেকে শুরু করে ছোট SMD Component পরিবর্তন, BIOS Programming, PCB Track Repair এবং Final Testing - প্রতিটি কাজের জন্য নির্দিষ্ট Tool প্রয়োজন হয়।
 
 ধরুন, একটি Laptop-এর Motherboard-এ Short Circuit হয়েছে। এই সমস্যা শনাক্ত করতে আপনার Multimeter প্রয়োজন হতে পারে। Short Circuit-এর অবস্থান খুঁজতে DC Power Supply এবং Thermal Camera ব্যবহার করতে পারেন। আবার নষ্ট Component পরিবর্তন করতে Soldering Station, Hot Air Rework Station এবং Tweezer প্রয়োজন হতে পারে।
 
 অর্থাৎ, প্রতিটি Tool-এর আলাদা কাজ রয়েছে।
 
-> **একটি বিষয় মনে রাখবেন:** সব Tool একসঙ্গে কিনে ফেলাই একজন ভালো Technician হওয়ার শর্ত নয়। কোন Tool কেন প্রয়োজন, কীভাবে কাজ করে এবং কখন ব্যবহার করতে হয়—সেটি বোঝা বেশি গুরুত্বপূর্ণ।
+> **একটি বিষয় মনে রাখবেন:** সব Tool একসঙ্গে কিনে ফেলাই একজন ভালো Technician হওয়ার শর্ত নয়। কোন Tool কেন প্রয়োজন, কীভাবে কাজ করে এবং কখন ব্যবহার করতে হয় - সেটি বোঝা বেশি গুরুত্বপূর্ণ।
 
 ## A. Basic Hand Tools
 
@@ -95,7 +95,7 @@ Laptop-এর ভেতরে অনেক সময় Screw এমন জায়�
 
 ### ৩. Non-Magnetic Screwdriver
 
-![Insulated Screwdriver — সংবেদনশীল ইলেকট্রনিক্স কাজের জন্য (Non-Magnetic উদাহরণ)](/images/volume-01/part-02/non-magnetic-screwdriver.jpg)
+![Insulated Screwdriver - সংবেদনশীল ইলেকট্রনিক্স কাজের জন্য (Non-Magnetic উদাহরণ)](/images/volume-01/part-02/non-magnetic-screwdriver.jpg)
 
 **পরিচিতি:**
 
@@ -372,7 +372,7 @@ Opening Tool হলো বিভিন্ন Electronic Device-এর Cover, Pan
 
 ### ১২. Pry Tool
 
-![Pry Tool ও Precision Bit Set — ডিভাইসের হাউজিং খোলার সরঞ্জাম](/images/volume-01/part-02/pry-tool.jpg)
+![Pry Tool ও Precision Bit Set - ডিভাইসের হাউজিং খোলার সরঞ্জাম](/images/volume-01/part-02/pry-tool.jpg)
 
 **পরিচিতি:**
 
@@ -423,7 +423,7 @@ Suction Cup হলো এমন একটি Tool, যা কোনো Smooth Su
 
 ### ১৪. Plastic Opening Pick
 
-![Plastic Opening Pick — পাতলা প্লাস্টিক পিক (Housing Separation-এর জন্য)](/images/volume-01/part-02/plastic-opening-pick.jpg)
+![Plastic Opening Pick - পাতলা প্লাস্টিক পিক (Housing Separation-এর জন্য)](/images/volume-01/part-02/plastic-opening-pick.jpg)
 
 **পরিচিতি:**
 
@@ -1686,7 +1686,7 @@ SPI Programmer হলো SPI বা Serial Peripheral Interface ব্যবহ�
 
 ### ৫০. EC Programmer
 
-![Universal Chip Programmer Socket (NuProg-E2 — উদাহরণস্বরূপ)](/images/volume-01/part-02/ec-programmer.jpg)
+![Universal Chip Programmer Socket (NuProg-E2 - উদাহরণস্বরূপ)](/images/volume-01/part-02/ec-programmer.jpg)
 
 **পরিচিতি:**
 
@@ -1725,7 +1725,7 @@ Laptop-এ EC বিভিন্ন Embedded Function নিয়ন্ত্র�
 
 ### ৫১. RT809H Programmer
 
-![Universal IC Programmer (Data I/O 29B UniPak 2 — উদাহরণস্বরূপ)](/images/volume-01/part-02/rt809h-programmer.jpg)
+![Universal IC Programmer (Data I/O 29B UniPak 2 - উদাহরণস্বরূপ)](/images/volume-01/part-02/rt809h-programmer.jpg)
 
 **পরিচিতি:**
 
@@ -1790,7 +1790,7 @@ Laptop Repairing-এর ক্ষেত্রে BIOS Chip Backup ও Programmin
 
 ### ৫৩. SVOD Programmer
 
-![In-Circuit Debug ও ISP Probe (PEmicro Multilink — উদাহরণস্বরূপ)](/images/volume-01/part-02/svod-programmer.jpg)
+![In-Circuit Debug ও ISP Probe (PEmicro Multilink - উদাহরণস্বরূপ)](/images/volume-01/part-02/svod-programmer.jpg)
 
 **পরিচিতি:**
 
@@ -1989,7 +1989,7 @@ UART Adapter হলো Serial Communication-এর মাধ্যমে দু�
 
 ### ৫৯. USB-to-TTL Converter
 
-![FTDI FT232RL — USB-to-TTL/UART Converter IC](/images/volume-01/part-02/usb-to-ttl-converter.jpg)
+![FTDI FT232RL - USB-to-TTL/UART Converter IC](/images/volume-01/part-02/usb-to-ttl-converter.jpg)
 
 **পরিচিতি:**
 
@@ -2062,7 +2062,7 @@ HDMI Tester হলো HDMI Connection, Cable বা Signal Path পরীক্�
 
 ### ৬১. Anti-Static Brush
 
-![Soft Cleaning Brush — ইলেকট্রনিক্স ধুলা পরিষ্কারের ব্রাশ (উদাহরণ)](/images/volume-01/part-02/anti-static-brush.jpg)
+![Soft Cleaning Brush - ইলেকট্রনিক্স ধুলা পরিষ্কারের ব্রাশ (উদাহরণ)](/images/volume-01/part-02/anti-static-brush.jpg)
 
 **পরিচিতি:**
 
@@ -2198,7 +2198,7 @@ Contact Cleaner হলো Electrical Contact এবং Connector পরিষ্
 
 ### ৬৬. Electronic Cleaning Solution
 
-![91% Isopropyl Alcohol — Electronic Cleaning Solution](/images/volume-01/part-02/electronic-cleaning-solution.jpg)
+![91% Isopropyl Alcohol - Electronic Cleaning Solution](/images/volume-01/part-02/electronic-cleaning-solution.jpg)
 
 **পরিচিতি:**
 
@@ -2589,7 +2589,7 @@ Component Storage Box হলো ছোট ছোট Electronic Component আল�
 
 ### ৮০. Screw Organizer
 
-![iFixit Magnetic Project Mat — স্ক্রু ও ছোট পার্টস সাজিয়ে রাখার অর্গানাইজার](/images/volume-01/part-02/screw-organizer.jpg)
+![iFixit Magnetic Project Mat - স্ক্রু ও ছোট পার্টস সাজিয়ে রাখার অর্গানাইজার](/images/volume-01/part-02/screw-organizer.jpg)
 
 **পরিচিতি:**
 
@@ -2622,7 +2622,7 @@ Laptop-এর বিভিন্ন অংশে ভিন্ন Length-এর S
 
 ### ৮১. Laptop Repair Tool Kit
 
-![iFixit Pro Tech Toolkit — Laptop ও Electronics Repair Kit](/images/volume-01/part-02/laptop-repair-tool-kit.jpg)
+![iFixit Pro Tech Toolkit - Laptop ও Electronics Repair Kit](/images/volume-01/part-02/laptop-repair-tool-kit.jpg)
 
 **পরিচিতি:**
 
@@ -2666,7 +2666,7 @@ Laptop Repair Tool Kit হলো Laptop Disassembly, Servicing এবং Basic R
 
 ### ৮২. Desktop Repair Tool Kit
 
-![Screwdriver ও Bit Set — Desktop Servicing Tool Kit](/images/volume-01/part-02/desktop-repair-tool-kit.jpg)
+![Screwdriver ও Bit Set - Desktop Servicing Tool Kit](/images/volume-01/part-02/desktop-repair-tool-kit.jpg)
 
 **পরিচিতি:**
 
@@ -2712,7 +2712,7 @@ Desktop Repair Tool Kit হলো Desktop Computer Assembly, Disassembly এব�
 
 ### ৮৩. Motherboard Holder
 
-![Bench Clamping Vise — বোর্ড স্থির রেখে কাজ করার হোল্ডার (উদাহরণ)](/images/volume-01/part-02/motherboard-holder.jpg)
+![Bench Clamping Vise - বোর্ড স্থির রেখে কাজ করার হোল্ডার (উদাহরণ)](/images/volume-01/part-02/motherboard-holder.jpg)
 
 **পরিচিতি:**
 
@@ -2796,7 +2796,7 @@ Adjustable Workbench হলো এমন একটি Workstation বা কা�
 
 ## গুরুত্বপূর্ণ Tool Selection Guide
 
-এখন পর্যন্ত ৮৪টি Tool-এর পরিচিতি ও ব্যবহার আলোচনা করা হয়েছে। কিন্তু একজন নতুন Technician-এর জন্য আরেকটি বিষয় বোঝা জরুরি—কোন Tool আগে প্রয়োজন এবং কোনটি পরে কেনা উচিত?
+এখন পর্যন্ত ৮৪টি Tool-এর পরিচিতি ও ব্যবহার আলোচনা করা হয়েছে। কিন্তু একজন নতুন Technician-এর জন্য আরেকটি বিষয় বোঝা জরুরি - কোন Tool আগে প্রয়োজন এবং কোনটি পরে কেনা উচিত?
 
 সব Tool একই পর্যায়ে প্রয়োজন হয় না।
 

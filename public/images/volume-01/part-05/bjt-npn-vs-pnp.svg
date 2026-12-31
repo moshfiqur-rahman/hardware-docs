@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 470" width="1280" height="470" font-family="Inter, Segoe UI, system-ui, sans-serif">
+  <rect width="1280" height="470" rx="18" fill="#141412" stroke="#2a2a27" stroke-width="2"/>
+  <text x="640" y="46" text-anchor="middle" fill="#f0f0eb" font-size="26" font-weight="700">Bipolar Junction Transistor: NPN vs PNP</text>
+  <text x="640" y="74" text-anchor="middle" fill="#a1a19a" font-size="14.5">Compare Terminals (C, B, E), Arrow Direction, Base Bias &amp; Conventional Current Flow</text>
+
+  <!-- NPN Panel -->
+  <g transform="translate(56, 106)">
+    <rect width="560" height="324" rx="14" fill="#0f0f0d" stroke="#6ea8fe" stroke-width="2"/>
+    <text x="280" y="38" text-anchor="middle" fill="#6ea8fe" font-size="20" font-weight="700">NPN Transistor (N-P-N)</text>
+    <!-- Symbol -->
+    <circle cx="184" cy="176" r="64" fill="#181816" stroke="#3a3a36" stroke-width="2.5"/>
+    <line x1="94" y1="176" x2="158" y2="176" stroke="#c8c8c1" stroke-width="4.5"/>
+    <line x1="158" y1="138" x2="158" y2="214" stroke="#6ea8fe" stroke-width="6"/>
+    <!-- C lead -->
+    <line x1="158" y1="158" x2="214" y2="124" stroke="#c8c8c1" stroke-width="4.5"/>
+    <line x1="214" y1="124" x2="214" y2="86" stroke="#c8c8c1" stroke-width="4.5"/>
+    <!-- E lead with arrow OUT -->
+    <line x1="158" y1="194" x2="214" y2="228" stroke="#c8c8c1" stroke-width="4.5"/>
+    <line x1="214" y1="228" x2="214" y2="266" stroke="#c8c8c1" stroke-width="4.5"/>
+    <polygon points="212,226 193,225 202,211" fill="#4ade80"/>
+    <!-- Terminal labels -->
+    <text x="74" y="182" text-anchor="middle" fill="#f5c451" font-size="16" font-weight="700">Base (B)</text>
+    <text x="260" y="96" text-anchor="start" fill="#6ea8fe" font-size="15" font-weight="700">Collector (C)</text>
+    <text x="260" y="264" text-anchor="start" fill="#4ade80" font-size="15" font-weight="700">Emitter (E) - Arrow OUT</text>
+    <!-- Info bullets -->
+    <text x="310" y="142" fill="#f0f0eb" font-size="14" font-weight="700">Main Carrier:</text>
+    <text x="310" y="162" fill="#c8c8c1" font-size="13.5">Electrons</text>
+    <text x="310" y="192" fill="#f0f0eb" font-size="14" font-weight="700">Turn-ON Bias:</text>
+    <text x="310" y="212" fill="#4ade80" font-size="13.5">Base &gt; Emitter (Positive)</text>
+    <text x="310" y="238" fill="#a1a19a" font-size="12.5">Current flows C → E</text>
+    <text x="280" y="302" text-anchor="middle" fill="#9ec5fe" font-size="13">DMM Diode Mode: Red on Base → reading to C &amp; E</text>
+  </g>
+
+  <!-- PNP Panel -->
+  <g transform="translate(664, 106)">
+    <rect width="560" height="324" rx="14" fill="#0f0f0d" stroke="#a78bfa" stroke-width="2"/>
+    <text x="280" y="38" text-anchor="middle" fill="#a78bfa" font-size="20" font-weight="700">PNP Transistor (P-N-P)</text>
+    <!-- Symbol -->
+    <circle cx="184" cy="176" r="64" fill="#181816" stroke="#3a3a36" stroke-width="2.5"/>
+    <line x1="94" y1="176" x2="158" y2="176" stroke="#c8c8c1" stroke-width="4.5"/>
+    <line x1="158" y1="138" x2="158" y2="214" stroke="#a78bfa" stroke-width="6"/>
+    <!-- E lead on top with arrow IN -->
+    <line x1="158" y1="158" x2="214" y2="124" stroke="#c8c8c1" stroke-width="4.5"/>
+    <line x1="214" y1="124" x2="214" y2="86" stroke="#c8c8c1" stroke-width="4.5"/>
+    <polygon points="164,154 184,152 175,138" fill="#f5c451"/>
+    <!-- C lead on bottom -->
+    <line x1="158" y1="194" x2="214" y2="228" stroke="#c8c8c1" stroke-width="4.5"/>
+    <line x1="214" y1="228" x2="214" y2="266" stroke="#c8c8c1" stroke-width="4.5"/>
+    <!-- Terminal labels -->
+    <text x="74" y="182" text-anchor="middle" fill="#f5c451" font-size="16" font-weight="700">Base (B)</text>
+    <text x="260" y="96" text-anchor="start" fill="#f5c451" font-size="15" font-weight="700">Emitter (E) - Arrow IN</text>
+    <text x="260" y="264" text-anchor="start" fill="#a78bfa" font-size="15" font-weight="700">Collector (C)</text>
+    <!-- Info bullets -->
+    <text x="310" y="142" fill="#f0f0eb" font-size="14" font-weight="700">Main Carrier:</text>
+    <text x="310" y="162" fill="#c8c8c1" font-size="13.5">Holes</text>
+    <text x="310" y="192" fill="#f0f0eb" font-size="14" font-weight="700">Turn-ON Bias:</text>
+    <text x="310" y="212" fill="#f5c451" font-size="13.5">Base &lt; Emitter (Negative)</text>
+    <text x="310" y="238" fill="#a1a19a" font-size="12.5">Current flows E → C</text>
+    <text x="280" y="302" text-anchor="middle" fill="#c4b5fd" font-size="13">DMM Diode Mode: Black on Base → reading to C &amp; E</text>
+  </g>
+</svg>

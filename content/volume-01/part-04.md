@@ -1,10 +1,10 @@
-> **Volume 01:** Basic Electronics, Tools & Repairing Fundamentals · **Level:** Beginner to Intermediate · **Topic:** Basic Electricity & Electronics
+> **Volume 01:** Basic Electronics, Tools & Repairing Fundamentals | **Level:** Beginner to Intermediate | **Topic:** Basic Electricity & Electronics
 
 **বেসিক ইলেকট্রিসিটি ও ইলেকট্রনিক্স**
 
-এই Part-এ আমরা বিদ্যুতের একদম মৌলিক বিষয়গুলো থেকে শুরু করে Laptop Motherboard-এ বিদ্যুৎ কীভাবে কাজ করে, কীভাবে বিভিন্ন Electrical Measurement করতে হয় এবং কীভাবে Voltage, Current, Resistance ও Power-এর সম্পর্ক বুঝতে হয়—সেগুলো বিস্তারিত শিখব।
+এই Part-এ আমরা বিদ্যুতের একদম মৌলিক বিষয়গুলো থেকে শুরু করে Laptop Motherboard-এ বিদ্যুৎ কীভাবে কাজ করে, কীভাবে বিভিন্ন Electrical Measurement করতে হয় এবং কীভাবে Voltage, Current, Resistance ও Power-এর সম্পর্ক বুঝতে হয় - সেগুলো বিস্তারিত শিখব।
 
-ল্যাপটপ বা ডেস্কটপ মাদারবোর্ড রিপেয়ারিংয়ের ক্ষেত্রে শুধু Multimeter চালাতে জানলেই হয় না। কোন লাইনে কত Voltage থাকার কথা, Current কীভাবে প্রবাহিত হচ্ছে, কোথায় Resistance অস্বাভাবিক, কোন জায়গায় Short Circuit হয়েছে—এসব বুঝতে হলে Electricity-এর মৌলিক ধারণা পরিষ্কার থাকা জরুরি।
+ল্যাপটপ বা ডেস্কটপ মাদারবোর্ড রিপেয়ারিংয়ের ক্ষেত্রে শুধু Multimeter চালাতে জানলেই হয় না। কোন লাইনে কত Voltage থাকার কথা, Current কীভাবে প্রবাহিত হচ্ছে, কোথায় Resistance অস্বাভাবিক, কোন জায়গায় Short Circuit হয়েছে - এসব বুঝতে হলে Electricity-এর মৌলিক ধারণা পরিষ্কার থাকা জরুরি।
 
 এই Part শেষ করার পর একজন শিক্ষার্থী Electrical Fundamentals বুঝে পরবর্তী Electronics ও Component Testing-এর বিষয়গুলো শেখার জন্য প্রস্তুত হবে।
 
@@ -38,7 +38,7 @@ Electric Charge প্রধানত দুই ধরনের:
 
 পরমাণুর (Atom) মধ্যে তিন ধরনের প্রধান কণা থাকে:
 
-![পরমাণুর গঠন — Nucleus-এ Proton (+) ও Neutron (0) এবং বাইরে Electron (−)](/images/volume-01/part-04/atom-charge-structure.svg)
+![পরমাণুর গঠন - Nucleus-এ Proton (+) ও Neutron (0) এবং বাইরে Electron (−)](/images/volume-01/part-04/atom-charge-structure.svg)
 
 | কণার নাম | চার্জ | অবস্থান |
 |---|---|---|
@@ -123,7 +123,7 @@ Computer Hardware Repairing-এ আমরা মূলত **Current Electricity*
 
 এই সমস্যাগুলো খুঁজে বের করতে Electricity-এর মৌলিক ধারণা প্রয়োজন।
 
-> **মনে রাখবেন:** বিদ্যুৎ শুধু Voltage নয়। Voltage, Current, Resistance এবং Power—সবকিছুর সম্মিলিত সম্পর্ক বুঝতে হবে।
+> **মনে রাখবেন:** বিদ্যুৎ শুধু Voltage নয়। Voltage, Current, Resistance এবং Power - সবকিছুর সম্মিলিত সম্পর্ক বুঝতে হবে।
 
 ## 02. Voltage কী?
 
@@ -192,7 +192,7 @@ Digital Multimeter দিয়ে DC Voltage পরিমাপ করার ন�
 6. Red Probe Positive বা যে পয়েন্টের Voltage মাপবেন সেখানে ধরুন।
 7. Display-তে Voltage Reading দেখুন।
 
-> **উদাহরণ:** একটি Laptop Adapter-এর Output `19V` হওয়ার কথা। Multimeter দিয়ে মাপার পর যদি `19.2V` পাওয়া যায়, তাহলে Adapter-এর Output Voltage প্রায় `19V`। তবে শুধু Voltage পাওয়া গেলেই Adapter ভালো—এমন সিদ্ধান্ত নেওয়া যাবে না। Load-এর অধীনে Voltage স্থিতিশীল আছে কি না, সেটিও গুরুত্বপূর্ণ।
+> **উদাহরণ:** একটি Laptop Adapter-এর Output `19V` হওয়ার কথা। Multimeter দিয়ে মাপার পর যদি `19.2V` পাওয়া যায়, তাহলে Adapter-এর Output Voltage প্রায় `19V`। তবে শুধু Voltage পাওয়া গেলেই Adapter ভালো - এমন সিদ্ধান্ত নেওয়া যাবে না। Load-এর অধীনে Voltage স্থিতিশীল আছে কি না, সেটিও গুরুত্বপূর্ণ।
 
 ### ২.৫ Voltage-এর Prefix
 
@@ -416,7 +416,7 @@ Motherboard-এর বিভিন্ন Voltage Rail-এ Ground-এর তু�
 - `3.3V` Rail to Ground
 - CPU Core Rail to Ground
 
-যদি কোনো Rail-এ অস্বাভাবিক Low Resistance পাওয়া যায়, তাহলে Short Circuit বা স্বাভাবিক Low-Impedance Load—দুটোর যেকোনো একটি হতে পারে। বিশেষ করে CPU Core ও অন্যান্য Low-Voltage High-Current Rail-এ Low Resistance স্বাভাবিকও হতে পারে।
+যদি কোনো Rail-এ অস্বাভাবিক Low Resistance পাওয়া যায়, তাহলে Short Circuit বা স্বাভাবিক Low-Impedance Load - দুটোর যেকোনো একটি হতে পারে। বিশেষ করে CPU Core ও অন্যান্য Low-Voltage High-Current Rail-এ Low Resistance স্বাভাবিকও হতে পারে।
 
 > **মনে রাখবেন:** শুধু Resistance কম দেখেই Short Circuit নিশ্চিত করা যাবে না।
 
@@ -462,7 +462,7 @@ P = 19 × 3.42
 P = 64.98W ≈ 65W
 ```
 
-> **মনে রাখবেন:** Adapter-এর `65W` হলো তার সর্বোচ্চ নির্ধারিত Output Capacity। Laptop সবসময় `65W` ব্যবহার করবে—এমন নয়।
+> **মনে রাখবেন:** Adapter-এর `65W` হলো তার সর্বোচ্চ নির্ধারিত Output Capacity। Laptop সবসময় `65W` ব্যবহার করবে - এমন নয়।
 
 ### ৫.৩ Power-এর অন্যান্য সূত্র
 
@@ -491,7 +491,7 @@ P = 90.06W ≈ 90W
 
 অর্থাৎ Adapter-এর Output Capacity প্রায় `90W`।
 
-![Laptop-এর বাস্তব Input Specification Label — +19V DC, 3.42A, 65W](/images/volume-01/part-04/laptop-adapter-label.jpg)
+![Laptop-এর বাস্তব Input Specification Label - +19V DC, 3.42A, 65W](/images/volume-01/part-04/laptop-adapter-label.jpg)
 
 ### ৫.৫ Power ও Energy-এর পার্থক্য
 
@@ -617,7 +617,7 @@ V = 10V
 
 ### ৭.৫ Ohm's Law Triangle
 
-![Ohm's Law Triangle — V, I ও R-এর সম্পর্ক](/images/volume-01/part-04/ohms-law-triangle.svg)
+![Ohm's Law Triangle - V, I ও R-এর সম্পর্ক](/images/volume-01/part-04/ohms-law-triangle.svg)
 
 এই Triangle ব্যবহার করে খুব সহজেই তিনটি সূত্র মনে রাখা যায়:
 
@@ -722,7 +722,7 @@ Watt's Law ব্যবহার করে:
 
 যে Electrical Circuit-এ একাধিক Component একটির পর একটি এমনভাবে যুক্ত থাকে যে তাদের মধ্য দিয়ে একই Current প্রবাহিত হয়, তাকে **Series Circuit** বলা হয়।
 
-![Series Circuit Diagram — একাধিক Component এক লাইনে যুক্ত](/images/volume-01/part-04/series-circuit-diagram.svg)
+![Series Circuit Diagram - একাধিক Component এক লাইনে যুক্ত](/images/volume-01/part-04/series-circuit-diagram.svg)
 
 ### ৯.২ Series Circuit-এর বৈশিষ্ট্য
 
@@ -777,7 +777,7 @@ Laptop Motherboard-এ নির্দিষ্ট Resistor Network বা Volta
 
 যে Circuit-এ একাধিক Component একই দুটি Electrical Node-এর মধ্যে সংযুক্ত থাকে, তাকে **Parallel Circuit** বলা হয়।
 
-![Parallel Circuit Diagram — একাধিক Component একই দুটি Node-এ যুক্ত](/images/volume-01/part-04/parallel-circuit-diagram.svg)
+![Parallel Circuit Diagram - একাধিক Component একই দুটি Node-এ যুক্ত](/images/volume-01/part-04/parallel-circuit-diagram.svg)
 
 ### ১০.২ Parallel Circuit-এর বৈশিষ্ট্য
 
@@ -827,7 +827,7 @@ Motherboard-এর বিভিন্ন Circuit-এ Parallel Connection দে�
 
 ### ১১.১ Series-Parallel Circuit কী?
 
-যে Electrical Circuit-এ Series এবং Parallel—দুই ধরনের Connection একসঙ্গে থাকে, তাকে **Series-Parallel Circuit** বলা হয়। এ ধরনের Circuit বাস্তব Electronics Design-এ খুব সাধারণ।
+যে Electrical Circuit-এ Series এবং Parallel - দুই ধরনের Connection একসঙ্গে থাকে, তাকে **Series-Parallel Circuit** বলা হয়। এ ধরনের Circuit বাস্তব Electronics Design-এ খুব সাধারণ।
 
 ![Series-Parallel Combination Circuit Diagram](/images/volume-01/part-04/series-parallel-circuit.svg)
 
@@ -875,7 +875,7 @@ Motherboard-এর Circuit Diagram বিশ্লেষণ করার সম�
 
 Open Circuit হলো এমন অবস্থা যেখানে Electrical Path বিচ্ছিন্ন হয়ে যায় এবং স্বাভাবিকভাবে Circuit-এর মধ্য দিয়ে Current প্রবাহিত হতে পারে না। সহজভাবে বললে, Circuit-এর কোনো একটি জায়গায় সংযোগ বিচ্ছিন্ন হয়ে গেলে Open Circuit তৈরি হয়।
 
-![Open Circuit Diagram — বিচ্ছিন্ন Electrical Path](/images/volume-01/part-04/open-circuit-diagram.svg)
+![Open Circuit Diagram - বিচ্ছিন্ন Electrical Path](/images/volume-01/part-04/open-circuit-diagram.svg)
 
 **Open Circuit-এর কারণ:**
 
@@ -906,7 +906,7 @@ Open Circuit হলো এমন অবস্থা যেখানে Electrica
 
 Short Circuit হলো এমন একটি অস্বাভাবিক Electrical Connection, যেখানে দুটি ভিন্ন Potential-এর মধ্যে খুব কম Resistance-এর অনাকাঙ্ক্ষিত পথ তৈরি হয়। এর ফলে অতিরিক্ত Current প্রবাহিত হওয়ার ঝুঁকি তৈরি হয়।
 
-![Short Circuit Diagram — Low-Resistance অনাকাঙ্ক্ষিত Path](/images/volume-01/part-04/short-circuit-diagram.svg)
+![Short Circuit Diagram - Low-Resistance অনাকাঙ্ক্ষিত Path](/images/volume-01/part-04/short-circuit-diagram.svg)
 
 **Short Circuit-এর কারণ:**
 
@@ -978,7 +978,7 @@ Ground হলো Electrical Circuit-এর একটি Reference Point, যে�
 - Battery Ground।
 - USB Connector-এর Ground Pin।
 
-> **সতর্কতা:** Connector-এর প্রতিটি Metal Part Ground হবে—এমন ধরে নেওয়া যাবে না। Circuit Design অনুযায়ী যাচাই করতে হবে।
+> **সতর্কতা:** Connector-এর প্রতিটি Metal Part Ground হবে - এমন ধরে নেওয়া যাবে না। Circuit Design অনুযায়ী যাচাই করতে হবে।
 
 ### ১৩.৫ Multimeter দিয়ে Ground শনাক্ত করা
 
@@ -1035,7 +1035,7 @@ Negative Voltage তৈরি করার জন্য বিভিন্ন Ci
 
 Laptop Motherboard-এর কিছু নির্দিষ্ট Analog বা Special Circuit-এ Negative Voltage থাকতে পারে। তবে সাধারণ Laptop Power Rail-এর অধিকাংশই Positive DC Rail।
 
-> **মনে রাখবেন:** Negative Voltage না থাকলেই কোনো Motherboard নষ্ট—এমন নয়। প্রথমে Schematic বা Boardview দেখে বুঝতে হবে ওই Circuit-এ Negative Voltage প্রয়োজন কি না।
+> **মনে রাখবেন:** Negative Voltage না থাকলেই কোনো Motherboard নষ্ট - এমন নয়। প্রথমে Schematic বা Boardview দেখে বুঝতে হবে ওই Circuit-এ Negative Voltage প্রয়োজন কি না।
 
 ## 15. Electrical Polarity
 
@@ -1147,7 +1147,7 @@ Analog Signal সময়ের সঙ্গে Continuousভাবে পরি�
 
 ### ১৬.৬ Digital Signal
 
-Digital Signal সাধারণত নির্দিষ্ট Logic Level ব্যবহার করে তথ্য প্রকাশ করে—সাধারণভাবে **Logic 0** এবং **Logic 1**।
+Digital Signal সাধারণত নির্দিষ্ট Logic Level ব্যবহার করে তথ্য প্রকাশ করে - সাধারণভাবে **Logic 0** এবং **Logic 1**।
 
 উদাহরণ: Digital Communication, Processor Logic, Memory Data Bus।
 
@@ -1195,7 +1195,7 @@ Capacitance হলো কোনো Capacitor-এর Electric Charge সঞ্চ
 
 ### ১৭.২ Capacitor কীভাবে কাজ করে?
 
-![Capacitor-এর গঠন — দুটি Conductive Plate ও Dielectric Layer](/images/volume-01/part-04/capacitor-structure.svg)
+![Capacitor-এর গঠন - দুটি Conductive Plate ও Dielectric Layer](/images/volume-01/part-04/capacitor-structure.svg)
 
 Capacitor সাধারণত দুটি Conductive Plate এবং তাদের মাঝখানে একটি Insulating Material বা **Dielectric** দিয়ে তৈরি হয়। যখন Capacitor-এর দুই প্রান্তে Voltage প্রয়োগ করা হয়, তখন এর মধ্যে Electric Field তৈরি হয় এবং Energy সঞ্চিত হয়।
 
@@ -1344,7 +1344,7 @@ Doping-এর মাধ্যমে দুই ধরনের Semiconductor ত�
 
 ### ১৮.৯ Motherboard-এ Semiconductor-এর ব্যবহার
 
-![Laptop Motherboard-এর Semiconductor IC — Winbond 25Q32BVSIG BIOS Flash ও পার্শ্ববর্তী SMD Component](/images/volume-01/part-04/motherboard-semiconductor-ics.jpg)
+![Laptop Motherboard-এর Semiconductor IC - Winbond 25Q32BVSIG BIOS Flash ও পার্শ্ববর্তী SMD Component](/images/volume-01/part-04/motherboard-semiconductor-ics.jpg)
 
 Motherboard-এর গুরুত্বপূর্ণ Semiconductor Component সমূহ:
 
@@ -1422,7 +1422,7 @@ Continuity Mode দিয়ে দুটি Point-এর মধ্যে Electrica
 
 ### ১৯.৮ Diode Measurement
 
-Diode Mode দিয়ে Diode-এর Forward ও Reverse Behaviour পরীক্ষা করা যায়। সাধারণ Silicon Diode-এর Forward Voltage Drop অনেক ক্ষেত্রে প্রায় `0.5V–0.7V` হতে পারে। তবে Diode-এর ধরন, Test Current এবং Circuit Condition অনুযায়ী Reading ভিন্ন হয়।
+Diode Mode দিয়ে Diode-এর Forward ও Reverse Behaviour পরীক্ষা করা যায়। সাধারণ Silicon Diode-এর Forward Voltage Drop অনেক ক্ষেত্রে প্রায় `0.5V-0.7V` হতে পারে। তবে Diode-এর ধরন, Test Current এবং Circuit Condition অনুযায়ী Reading ভিন্ন হয়।
 
 ![Digital Multimeter Diode Mode-এ Silicon Diode-এর Forward Voltage Drop (0.496V) পরিমাপ](/images/volume-01/part-04/diode-test-multimeter.jpg)
 
@@ -1458,7 +1458,7 @@ Diode Mode দিয়ে Diode-এর Forward ও Reverse Behaviour পরীক�
 
 ### ২০.১ Laptop Motherboard কীভাবে বিদ্যুৎ গ্রহণ করে?
 
-![Laptop Motherboard Power Input Flow — Adapter থেকে CPU ও RAM পর্যন্ত](/images/volume-01/part-04/laptop-power-flow-diagram.svg)
+![Laptop Motherboard Power Input Flow - Adapter থেকে CPU ও RAM পর্যন্ত](/images/volume-01/part-04/laptop-power-flow-diagram.svg)
 
 Laptop Motherboard সাধারণত Adapter অথবা Battery থেকে DC Power গ্রহণ করে। একটি সাধারণ Laptop Power Flow:
 
@@ -1516,9 +1516,9 @@ Voltage Regulator হলো এমন একটি Circuit, যা Input Voltage
 
 ### ২০.৫ Buck Converter
 
-![Buck Converter Circuit-এর মূল অংশ — MOSFET, Inductor, Capacitor ও Controller IC](/images/volume-01/part-04/buck-converter-diagram.svg)
+![Buck Converter Circuit-এর মূল অংশ - MOSFET, Inductor, Capacitor ও Controller IC](/images/volume-01/part-04/buck-converter-diagram.svg)
 
-![Motherboard-এর বাস্তব VRM (Buck Converter) সেকশন — MOSFET, R15 Inductor, Solid Capacitor ও PWM Controller IC](/images/volume-01/part-04/motherboard-vrm-coils-caps.jpg)
+![Motherboard-এর বাস্তব VRM (Buck Converter) সেকশন - MOSFET, R15 Inductor, Solid Capacitor ও PWM Controller IC](/images/volume-01/part-04/motherboard-vrm-coils-caps.jpg)
 
 Buck Converter হলো একটি DC-DC Converter, যা তুলনামূলক বেশি Input Voltage থেকে কম Output Voltage তৈরি করে। উদাহরণ: `19V` Input থেকে `5V` Output তৈরি করা।
 
@@ -1562,14 +1562,14 @@ Laptop Power On হওয়ার সময় বিভিন্ন Circuit নি�
 
 ### ২০.৮ Laptop Power না হলে কীভাবে Electrical Diagnosis করবেন?
 
-1. **Step 01 — Adapter পরীক্ষা:** Adapter-এর Output Voltage সঠিক আছে কি না Multimeter দিয়ে পরীক্ষা করুন।
-2. **Step 02 — DC Jack পরীক্ষা:** Adapter-এর Voltage Motherboard-এর Input পর্যন্ত পৌঁছাচ্ছে কি না যাচাই করুন।
-3. **Step 03 — Input Fuse পরীক্ষা:** Fuse Open হয়ে গেছে কি না Continuity Mode দিয়ে পরীক্ষা করুন।
-4. **Step 04 — Input MOSFET পরীক্ষা:** Schematic অনুযায়ী MOSFET-এর Gate, Source ও Drain-এর Voltage পরীক্ষা করুন।
-5. **Step 05 — Standby Rail পরীক্ষা:** Motherboard-এর Always Voltage Rail উপস্থিত আছে কি না পরীক্ষা করুন।
-6. **Step 06 — Power Button Signal পরীক্ষা:** Power Button Press করলে সংশ্লিষ্ট Signal পরিবর্তিত হচ্ছে কি না পরীক্ষা করুন।
-7. **Step 07 — Secondary Voltage পরীক্ষা:** Power Sequence অনুযায়ী প্রয়োজনীয় Voltage Rail তৈরি হচ্ছে কি না দেখুন।
-8. **Step 08 — Fault Diagnosis:** যে Rail বা Circuit-এ সমস্যা পাওয়া যাচ্ছে, সেই Circuit-এর Resistance, Voltage, Continuity, Signal ও Component Condition পরীক্ষা করুন।
+1. **Step 01 - Adapter পরীক্ষা:** Adapter-এর Output Voltage সঠিক আছে কি না Multimeter দিয়ে পরীক্ষা করুন।
+2. **Step 02 - DC Jack পরীক্ষা:** Adapter-এর Voltage Motherboard-এর Input পর্যন্ত পৌঁছাচ্ছে কি না যাচাই করুন।
+3. **Step 03 - Input Fuse পরীক্ষা:** Fuse Open হয়ে গেছে কি না Continuity Mode দিয়ে পরীক্ষা করুন।
+4. **Step 04 - Input MOSFET পরীক্ষা:** Schematic অনুযায়ী MOSFET-এর Gate, Source ও Drain-এর Voltage পরীক্ষা করুন।
+5. **Step 05 - Standby Rail পরীক্ষা:** Motherboard-এর Always Voltage Rail উপস্থিত আছে কি না পরীক্ষা করুন।
+6. **Step 06 - Power Button Signal পরীক্ষা:** Power Button Press করলে সংশ্লিষ্ট Signal পরিবর্তিত হচ্ছে কি না পরীক্ষা করুন।
+7. **Step 07 - Secondary Voltage পরীক্ষা:** Power Sequence অনুযায়ী প্রয়োজনীয় Voltage Rail তৈরি হচ্ছে কি না দেখুন।
+8. **Step 08 - Fault Diagnosis:** যে Rail বা Circuit-এ সমস্যা পাওয়া যাচ্ছে, সেই Circuit-এর Resistance, Voltage, Continuity, Signal ও Component Condition পরীক্ষা করুন।
 
 > **সতর্কতা:** কোনো Voltage Rail-এ Short সন্দেহ হলে অজানা Voltage Inject করবেন না। আগে Rail-এর Expected Voltage, Circuit Design, Component Rating এবং নিরাপদ Current Limit বুঝতে হবে।
 
@@ -1694,8 +1694,8 @@ Laptop Power On হওয়ার সময় বিভিন্ন Circuit নি�
 | DC Power | `P = V × I` |
 | Power | `P = I² × R` |
 | Power | `P = V² / R` |
-| Series Resistance | `R_T = R₁ + R₂ + …` |
-| Parallel Resistance | `1/R_T = 1/R₁ + 1/R₂ + …` |
+| Series Resistance | `R_T = R₁ + R₂ + ...` |
+| Parallel Resistance | `1/R_T = 1/R₁ + 1/R₂ + ...` |
 | Frequency | `f = 1 / T` |
 | Time Period | `T = 1 / f` |
 | Conductor Resistance | `R = ρ × (L / A)` |
@@ -1921,6 +1921,6 @@ Laptop Power On হওয়ার সময় বিভিন্ন Circuit নি�
 - [ ] Laptop Motherboard-এর Power Flow সম্পর্কে ধারণা পাবে।
 - [ ] Power Rail ও Voltage Regulator-এর Basic Function বুঝতে পারবে।
 
-> **Part 04-এর মূল শিক্ষা:** Laptop বা Desktop Motherboard Repairing করতে হলে প্রথমে Electricity-এর আচরণ বুঝতে হবে। Voltage কোথা থেকে আসছে, Current কীভাবে প্রবাহিত হচ্ছে, Resistance কোথায় পরিবর্তিত হচ্ছে এবং Power কীভাবে ব্যবহৃত হচ্ছে—এসব বুঝতে পারলে Fault Diagnosis অনেক বেশি যুক্তিসংগত ও নির্ভুল হবে।
+> **Part 04-এর মূল শিক্ষা:** Laptop বা Desktop Motherboard Repairing করতে হলে প্রথমে Electricity-এর আচরণ বুঝতে হবে। Voltage কোথা থেকে আসছে, Current কীভাবে প্রবাহিত হচ্ছে, Resistance কোথায় পরিবর্তিত হচ্ছে এবং Power কীভাবে ব্যবহৃত হচ্ছে - এসব বুঝতে পারলে Fault Diagnosis অনেক বেশি যুক্তিসংগত ও নির্ভুল হবে।
 
-> **Part 04 সম্পন্ন — Basic Electricity & Electronics**
+> **Part 04 সম্পন্ন - Basic Electricity & Electronics**

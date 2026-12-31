@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" font-family="Inter, Segoe UI, system-ui, sans-serif">
+  <defs>
+    <marker id="csArr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4ade80"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="420" rx="18" fill="#141412" stroke="#2a2a27" stroke-width="2"/>
+  <text x="640" y="46" text-anchor="middle" fill="#f0f0eb" font-size="26" font-weight="700">Current Sense (Shunt) Resistor Measurement Principle</text>
+  <text x="640" y="74" text-anchor="middle" fill="#a1a19a" font-size="14.5">Measuring Tiny Voltage Drop Across a Low-Resistance Shunt Calculates Exact Current Flow (I = V / R)</text>
+
+  <rect x="44" y="100" width="1192" height="282" rx="14" fill="#0f0f0d" stroke="#2a2a27" stroke-width="2"/>
+
+  <!-- Main Current Line -->
+  <rect x="86" y="158" width="160" height="68" rx="10" fill="#2a1616" stroke="#f87171" stroke-width="2"/>
+  <text x="166" y="188" text-anchor="middle" fill="#fca5a5" font-size="12.5" font-weight="700">ADAPTER / SOURCE</text>
+  <text x="166" y="212" text-anchor="middle" fill="#f0f0eb" font-size="17" font-weight="700" font-family="Consolas, monospace">19V DC IN</text>
+
+  <line x1="246" y1="192" x2="430" y2="192" stroke="#4ade80" stroke-width="5" marker-end="url(#csArr)"/>
+  <text x="336" y="176" text-anchor="middle" fill="#4ade80" font-size="14" font-weight="700">I = 2A Current Flow</text>
+
+  <!-- Shunt Resistor R010 -->
+  <rect x="434" y="160" width="212" height="64" rx="10" fill="#1b1b18" stroke="#f5c451" stroke-width="3"/>
+  <rect x="434" y="160" width="32" height="64" rx="6" fill="#c4c4ba"/>
+  <rect x="614" y="160" width="32" height="64" rx="6" fill="#c4c4ba"/>
+  <text x="540" y="191" text-anchor="middle" fill="#f5c451" font-size="22" font-weight="700" font-family="Consolas, monospace">R010</text>
+  <text x="540" y="214" text-anchor="middle" fill="#c8c8c1" font-size="12.5" font-family="Consolas, monospace">R = 0.01 Ω (10 mΩ)</text>
+
+  <line x1="646" y1="192" x2="824" y2="192" stroke="#4ade80" stroke-width="5" marker-end="url(#csArr)"/>
+  <rect x="828" y="158" width="160" height="68" rx="10" fill="#152238" stroke="#6ea8fe" stroke-width="2"/>
+  <text x="908" y="188" text-anchor="middle" fill="#9ec5fe" font-size="12.5" font-weight="700">SYSTEM LOAD</text>
+  <text x="908" y="212" text-anchor="middle" fill="#f0f0eb" font-size="16" font-weight="700">Motherboard</text>
+
+  <!-- Sense Lines (Kelvin) -->
+  <circle cx="420" cy="192" r="5.5" fill="#a78bfa"/>
+  <circle cx="660" cy="192" r="5.5" fill="#a78bfa"/>
+  <path d="M420 192 L420 296 L456 296" fill="none" stroke="#a78bfa" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <path d="M660 192 L660 296 L624 296" fill="none" stroke="#a78bfa" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <rect x="456" y="264" width="168" height="64" rx="10" fill="#1e1b29" stroke="#a78bfa" stroke-width="2"/>
+  <text x="540" y="291" text-anchor="middle" fill="#c4b5fd" font-size="13" font-weight="700">CHARGER / SENSE IC</text>
+  <text x="540" y="314" text-anchor="middle" fill="#f0f0eb" font-size="14" font-weight="700" font-family="Consolas, monospace">ΔV = 0.02V (20 mV)</text>
+
+  <!-- Math Result Box -->
+  <rect x="1016" y="138" width="190" height="202" rx="12" fill="#181816" stroke="#4ade80" stroke-width="2"/>
+  <text x="1111" y="170" text-anchor="middle" fill="#4ade80" font-size="14" font-weight="700">CALCULATION</text>
+  <text x="1111" y="206" text-anchor="middle" fill="#f0f0eb" font-size="16" font-weight="700" font-family="Consolas, monospace">I = V / R</text>
+  <text x="1111" y="242" text-anchor="middle" fill="#f5c451" font-size="15" font-weight="700" font-family="Consolas, monospace">I = 0.02 / 0.01</text>
+  <text x="1111" y="282" text-anchor="middle" fill="#4ade80" font-size="24" font-weight="700" font-family="Consolas, monospace">I = 2A</text>
+  <text x="1111" y="314" text-anchor="middle" fill="#a1a19a" font-size="11.5">Use 4-Wire / Kelvin</text>
+  <text x="1111" y="330" text-anchor="middle" fill="#a1a19a" font-size="11.5">method for accuracy</text>
+</svg>

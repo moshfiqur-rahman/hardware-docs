@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 540" width="1280" height="540" font-family="Inter, Segoe UI, system-ui, sans-serif">
+  <defs>
+    <marker id="efArr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f5c451"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="540" rx="18" fill="#141412" stroke="#2a2a27" stroke-width="2"/>
+  <text x="640" y="48" text-anchor="middle" fill="#f0f0eb" font-size="27" font-weight="700">Capacitor Structure &amp; Charge Storage</text>
+  <text x="640" y="76" text-anchor="middle" fill="#a1a19a" font-size="15">Two Conductive Plates Separated by an Insulating Dielectric Layer</text>
+
+  <!-- LEFT: STRUCTURE DIAGRAM -->
+  <g transform="translate(56, 114)">
+    <rect width="748" height="380" rx="14" fill="#0f0f0d" stroke="#2a2a27" stroke-width="2"/>
+
+    <!-- Left Lead Wire -->
+    <line x1="70" y1="192" x2="250" y2="192" stroke="#6ea8fe" stroke-width="8" stroke-linecap="round"/>
+    <text x="148" y="172" text-anchor="middle" fill="#6ea8fe" font-size="15" font-weight="700">Lead (+)</text>
+
+    <!-- Right Lead Wire -->
+    <line x1="498" y1="192" x2="678" y2="192" stroke="#f87171" stroke-width="8" stroke-linecap="round"/>
+    <text x="598" y="172" text-anchor="middle" fill="#f87171" font-size="15" font-weight="700">Lead (−)</text>
+
+    <!-- Left Plate (Positive) -->
+    <rect x="250" y="76" width="38" height="232" rx="6" fill="#2563eb" stroke="#9ec5fe" stroke-width="2.5"/>
+    <g fill="#f0f0eb" font-size="22" font-weight="800" text-anchor="middle">
+      <text x="269" y="114">+</text>
+      <text x="269" y="158">+</text>
+      <text x="269" y="202">+</text>
+      <text x="269" y="246">+</text>
+      <text x="269" y="290">+</text>
+    </g>
+
+    <!-- Dielectric Layer -->
+    <rect x="288" y="76" width="172" height="232" fill="#2b2310" stroke="#f5c451" stroke-width="2" stroke-dasharray="6 4"/>
+    <!-- Electric Field Arrows -->
+    <g stroke="#f5c451" stroke-width="2.2" marker-end="url(#efArr)">
+      <line x1="308" y1="108" x2="438" y2="108"/>
+      <line x1="308" y1="152" x2="438" y2="152"/>
+      <line x1="308" y1="196" x2="438" y2="196"/>
+      <line x1="308" y1="240" x2="438" y2="240"/>
+      <line x1="308" y1="284" x2="438" y2="284"/>
+    </g>
+    <rect x="316" y="176" width="116" height="36" rx="8" fill="#141412" opacity="0.92" stroke="#f5c451" stroke-width="1.2"/>
+    <text x="374" y="199" text-anchor="middle" fill="#fcd34d" font-size="13" font-weight="700">Electric Field (E)</text>
+
+    <!-- Right Plate (Negative) -->
+    <rect x="460" y="76" width="38" height="232" rx="6" fill="#dc2626" stroke="#fca5a5" stroke-width="2.5"/>
+    <g fill="#f0f0eb" font-size="24" font-weight="800" text-anchor="middle">
+      <text x="479" y="114">−</text>
+      <text x="479" y="158">−</text>
+      <text x="479" y="202">−</text>
+      <text x="479" y="246">−</text>
+      <text x="479" y="290">−</text>
+    </g>
+
+    <!-- Bottom Annotations -->
+    <text x="269" y="338" text-anchor="middle" fill="#9ec5fe" font-size="13.5" font-weight="700">Conductive</text>
+    <text x="269" y="356" text-anchor="middle" fill="#9ec5fe" font-size="13.5" font-weight="700">Plate (+)</text>
+
+    <text x="374" y="338" text-anchor="middle" fill="#f5c451" font-size="13.5" font-weight="700">Dielectric Insulator</text>
+    <text x="374" y="356" text-anchor="middle" fill="#a1a19a" font-size="12">(Ceramic / Polymer / Oxide)</text>
+
+    <text x="479" y="338" text-anchor="middle" fill="#fca5a5" font-size="13.5" font-weight="700">Conductive</text>
+    <text x="479" y="356" text-anchor="middle" fill="#fca5a5" font-size="13.5" font-weight="700">Plate (−)</text>
+  </g>
+
+  <!-- RIGHT: SYMBOL & FACTS -->
+  <g transform="translate(836, 114)">
+    <rect width="388" height="380" rx="14" fill="#1b1b18" stroke="#2a2a27" stroke-width="2"/>
+    <text x="194" y="38" text-anchor="middle" fill="#f0f0eb" font-size="19" font-weight="700">Schematic Symbols &amp; Units</text>
+    <line x1="26" y1="54" x2="362" y2="54" stroke="#2a2a27" stroke-width="1.5"/>
+
+    <!-- Non-polarized symbol -->
+    <g transform="translate(46, 86)">
+      <line x1="0" y1="26" x2="44" y2="26" stroke="#c8c8c1" stroke-width="3.5"/>
+      <line x1="44" y1="6" x2="44" y2="46" stroke="#6ea8fe" stroke-width="4.5"/>
+      <line x1="60" y1="6" x2="60" y2="46" stroke="#6ea8fe" stroke-width="4.5"/>
+      <line x1="60" y1="26" x2="104" y2="26" stroke="#c8c8c1" stroke-width="3.5"/>
+      <text x="128" y="22" fill="#f0f0eb" font-size="14" font-weight="700">Non-Polarized</text>
+      <text x="128" y="42" fill="#a1a19a" font-size="12.5">Ceramic (MLCC)</text>
+    </g>
+
+    <!-- Polarized symbol -->
+    <g transform="translate(46, 162)">
+      <line x1="0" y1="26" x2="44" y2="26" stroke="#c8c8c1" stroke-width="3.5"/>
+      <line x1="44" y1="6" x2="44" y2="46" stroke="#4ade80" stroke-width="4.5"/>
+      <path d="M62 6 A 32 32 0 0 0 62 46" fill="none" stroke="#4ade80" stroke-width="4"/>
+      <line x1="58" y1="26" x2="104" y2="26" stroke="#c8c8c1" stroke-width="3.5"/>
+      <text x="30" y="14" fill="#4ade80" font-size="16" font-weight="800">+</text>
+      <text x="128" y="22" fill="#f0f0eb" font-size="14" font-weight="700">Polarized</text>
+      <text x="128" y="42" fill="#a1a19a" font-size="12.5">Electrolytic / Tantalum</text>
+    </g>
+
+    <!-- Facts -->
+    <rect x="26" y="236" width="336" height="118" rx="10" fill="#152238" stroke="#364c73" stroke-width="1.5"/>
+    <g transform="translate(44, 264)" font-size="14" fill="#c8c8c1">
+      <text x="0" y="0">• Symbol: <tspan fill="#6ea8fe" font-weight="700">C</tspan>  ·  Unit: <tspan fill="#6ea8fe" font-weight="700">Farad (F)</tspan></text>
+      <text x="0" y="26">• Stores energy in: <tspan fill="#f5c451" font-weight="700">Electric Field</tspan></text>
+      <text x="0" y="52">• Blocks DC · Passes AC / Noise</text>
+      <text x="0" y="76">• Common: <tspan fill="#f0f0eb" font-weight="600">µF, nF, pF</tspan></text>
+    </g>
+  </g>
+</svg>

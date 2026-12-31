@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 560" width="1280" height="560" font-family="Inter, Segoe UI, system-ui, sans-serif">
+  <defs>
+    <marker id="pfArr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6ea8fe"/>
+    </marker>
+    <marker id="pfArrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4ade80"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="560" rx="18" fill="#141412" stroke="#2a2a27" stroke-width="2"/>
+  <text x="640" y="48" text-anchor="middle" fill="#f0f0eb" font-size="27" font-weight="700">Laptop Motherboard Power Input Flow</text>
+  <text x="640" y="76" text-anchor="middle" fill="#a1a19a" font-size="15">Complete Path From AC Wall Adapter to CPU, RAM, Storage &amp; Display Rails</text>
+
+  <!-- ROW 1: AC -> Adapter -> DC Jack -> Input Protection -> Input MOSFET -->
+  <g transform="translate(46, 128)">
+    <!-- 1. AC Mains -->
+    <rect width="184" height="104" rx="12" fill="#2a1616" stroke="#f87171" stroke-width="2"/>
+    <text x="92" y="28" text-anchor="middle" fill="#fca5a5" font-size="11.5" font-weight="700">1. WALL OUTLET</text>
+    <text x="92" y="56" text-anchor="middle" fill="#f0f0eb" font-size="17" font-weight="700">AC Mains</text>
+    <text x="92" y="80" text-anchor="middle" fill="#fca5a5" font-size="12.5">220V / 110V AC</text>
+  </g>
+  <line x1="230" y1="180" x2="262" y2="180" stroke="#6ea8fe" stroke-width="3" marker-end="url(#pfArr)"/>
+
+  <g transform="translate(264, 128)">
+    <!-- 2. Adapter -->
+    <rect width="204" height="104" rx="12" fill="#1b1b18" stroke="#f5c451" stroke-width="2"/>
+    <text x="102" y="28" text-anchor="middle" fill="#f5c451" font-size="11.5" font-weight="700">2. POWER ADAPTER</text>
+    <text x="102" y="56" text-anchor="middle" fill="#f0f0eb" font-size="17" font-weight="700">AC → DC</text>
+    <text x="102" y="80" text-anchor="middle" fill="#fcd34d" font-size="12.5">19V DC Output</text>
+  </g>
+  <line x1="468" y1="180" x2="500" y2="180" stroke="#6ea8fe" stroke-width="3" marker-end="url(#pfArr)"/>
+
+  <g transform="translate(502, 128)">
+    <!-- 3. DC Jack -->
+    <rect width="200" height="104" rx="12" fill="#1b1b18" stroke="#6ea8fe" stroke-width="2"/>
+    <text x="100" y="28" text-anchor="middle" fill="#9ec5fe" font-size="11.5" font-weight="700">3. BOARD ENTRY</text>
+    <text x="100" y="56" text-anchor="middle" fill="#f0f0eb" font-size="17" font-weight="700">DC Jack / Type-C</text>
+    <text x="100" y="80" text-anchor="middle" fill="#9ec5fe" font-size="12.5">Fuse + Filter Coil</text>
+  </g>
+  <line x1="702" y1="180" x2="734" y2="180" stroke="#6ea8fe" stroke-width="3" marker-end="url(#pfArr)"/>
+
+  <g transform="translate(736, 128)">
+    <!-- 4. Input MOSFETs -->
+    <rect width="224" height="104" rx="12" fill="#1b1b18" stroke="#6ea8fe" stroke-width="2"/>
+    <text x="112" y="28" text-anchor="middle" fill="#9ec5fe" font-size="11.5" font-weight="700">4. INPUT PROTECTION</text>
+    <text x="112" y="56" text-anchor="middle" fill="#f0f0eb" font-size="17" font-weight="700">Input MOSFETs</text>
+    <text x="112" y="80" text-anchor="middle" fill="#a1a19a" font-size="12">PQ1 / PQ2 + Sense Resistor</text>
+  </g>
+  <line x1="960" y1="180" x2="992" y2="180" stroke="#6ea8fe" stroke-width="3" marker-end="url(#pfArr)"/>
+
+  <g transform="translate(994, 128)">
+    <!-- 5. Charger IC & Main Rail -->
+    <rect width="240" height="104" rx="12" fill="#152238" stroke="#6ea8fe" stroke-width="2.5"/>
+    <text x="120" y="28" text-anchor="middle" fill="#9ec5fe" font-size="11.5" font-weight="700">5. MAIN POWER BUS</text>
+    <text x="120" y="56" text-anchor="middle" fill="#f0f0eb" font-size="17" font-weight="700">Charger IC &amp; B+</text>
+    <text x="120" y="80" text-anchor="middle" fill="#6ea8fe" font-size="12.5">19V Main Rail + Battery</text>
+  </g>
+
+  <!-- Connector down from B+ to Regulators -->
+  <path d="M1114 232 L1114 274 L640 274 L640 296" fill="none" stroke="#6ea8fe" stroke-width="3" marker-end="url(#pfArr)"/>
+
+  <!-- Battery Box off to the side -->
+  <g transform="translate(994, 298)">
+    <rect width="240" height="72" rx="10" fill="#142b1e" stroke="#4ade80" stroke-width="2"/>
+    <text x="120" y="31" text-anchor="middle" fill="#86efac" font-size="14" font-weight="700">🔋 Battery Pack</text>
+    <text x="120" y="54" text-anchor="middle" fill="#c8c8c1" font-size="12">7.4V – 15.2V DC (Backup)</text>
+  </g>
+  <line x1="1114" y1="274" x2="1114" y2="296" stroke="#4ade80" stroke-width="2.5" marker-end="url(#pfArrG)"/>
+
+  <!-- Stage 6: Voltage Regulators Distribution -->
+  <g transform="translate(46, 300)">
+    <rect width="914" height="202" rx="14" fill="#1b1b18" stroke="#2f5e42" stroke-width="2"/>
+    <text x="457" y="32" text-anchor="middle" fill="#86efac" font-size="14" font-weight="700">6. DC–DC VOLTAGE REGULATORS (Buck Converters &amp; LDOs) → 7. LOAD COMPONENTS</text>
+
+    <!-- Rail 1: 3.3V / 5V ALW -->
+    <g transform="translate(24, 52)">
+      <rect width="204" height="128" rx="10" fill="#142b1e" stroke="#4ade80" stroke-width="1.8"/>
+      <text x="102" y="28" text-anchor="middle" fill="#4ade80" font-size="17" font-weight="700">+3VALW / +5VALW</text>
+      <line x1="20" y1="42" x2="184" y2="42" stroke="#2f5e42"/>
+      <text x="102" y="68" text-anchor="middle" fill="#e8e8e3" font-size="13">Embedded Controller (EC)</text>
+      <text x="102" y="90" text-anchor="middle" fill="#e8e8e3" font-size="13">BIOS Flash · Power Button</text>
+      <text x="102" y="112" text-anchor="middle" fill="#a1a19a" font-size="12">USB Standby Logic</text>
+    </g>
+
+    <!-- Rail 2: 1.8V / 1.2V -->
+    <g transform="translate(246, 52)">
+      <rect width="204" height="128" rx="10" fill="#152238" stroke="#6ea8fe" stroke-width="1.8"/>
+      <text x="102" y="28" text-anchor="middle" fill="#6ea8fe" font-size="17" font-weight="700">1.2V / 1.35V / 1.8V</text>
+      <line x1="20" y1="42" x2="184" y2="42" stroke="#364c73"/>
+      <text x="102" y="68" text-anchor="middle" fill="#e8e8e3" font-size="13">RAM (DDR4 / DDR5)</text>
+      <text x="102" y="90" text-anchor="middle" fill="#e8e8e3" font-size="13">PCH / Digital ICs</text>
+      <text x="102" y="112" text-anchor="middle" fill="#a1a19a" font-size="12">Interface &amp; Logic Rails</text>
+    </g>
+
+    <!-- Rail 3: VCORE -->
+    <g transform="translate(468, 52)">
+      <rect width="204" height="128" rx="10" fill="#2b2310" stroke="#f5c451" stroke-width="1.8"/>
+      <text x="102" y="28" text-anchor="middle" fill="#f5c451" font-size="17" font-weight="700">VCORE (0.7–1.3V)</text>
+      <line x1="20" y1="42" x2="184" y2="42" stroke="#5c4b1e"/>
+      <text x="102" y="68" text-anchor="middle" fill="#e8e8e3" font-size="13">CPU Core &amp; Graphics</text>
+      <text x="102" y="90" text-anchor="middle" fill="#e8e8e3" font-size="13">Multi-Phase Buck VRM</text>
+      <text x="102" y="112" text-anchor="middle" fill="#fcd34d" font-size="12">Low V · High Current</text>
+    </g>
+
+    <!-- Rail 4: Peripherals -->
+    <g transform="translate(690, 52)">
+      <rect width="200" height="128" rx="10" fill="#1e1b29" stroke="#a78bfa" stroke-width="1.8"/>
+      <text x="100" y="28" text-anchor="middle" fill="#c4b5fd" font-size="17" font-weight="700">3.3VS / 5VS / B+</text>
+      <line x1="20" y1="42" x2="180" y2="42" stroke="#4c1d95"/>
+      <text x="100" y="68" text-anchor="middle" fill="#e8e8e3" font-size="13">SSD / NVMe Storage</text>
+      <text x="100" y="90" text-anchor="middle" fill="#e8e8e3" font-size="13">Display Backlight (B+)</text>
+      <text x="100" y="112" text-anchor="middle" fill="#a1a19a" font-size="12">Fan · Wi-Fi · Audio</text>
+    </g>
+  </g>
+
+  <!-- Repair Note -->
+  <rect x="994" y="392" width="240" height="110" rx="10" fill="#211c14" stroke="#5c4b1e" stroke-width="1.5"/>
+  <text x="1012" y="420" fill="#fcd34d" font-size="13" font-weight="700">💡 Diagnostic Tip:</text>
+  <text x="1012" y="444" fill="#c8c8c1" font-size="12">Always trace power step</text>
+  <text x="1012" y="462" fill="#c8c8c1" font-size="12">by step from Adapter →</text>
+  <text x="1012" y="480" fill="#c8c8c1" font-size="12">DC Jack → B+ → ALW →</text>
+  <text x="1012" y="495" fill="#c8c8c1" font-size="12">Secondary Rails.</text>
+</svg>

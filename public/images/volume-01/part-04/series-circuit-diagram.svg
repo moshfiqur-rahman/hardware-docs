@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 560" width="1280" height="560" font-family="Inter, Segoe UI, system-ui, sans-serif">
+  <defs>
+    <marker id="currArr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f5c451"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="560" rx="18" fill="#141412" stroke="#2a2a27" stroke-width="2"/>
+  <text x="640" y="48" text-anchor="middle" fill="#f0f0eb" font-size="27" font-weight="700">Series Circuit Diagram</text>
+  <text x="640" y="76" text-anchor="middle" fill="#a1a19a" font-size="15">Single Current Path — Same Current (I) Flows Through Every Component</text>
+
+  <!-- Circuit Box -->
+  <rect x="48" y="106" width="760" height="404" rx="14" fill="#0f0f0d" stroke="#2a2a27" stroke-width="2"/>
+
+  <!-- Wires -->
+  <path d="M180 248 L180 184 L310 184" fill="none" stroke="#c8c8c1" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="450" y1="184" x2="540" y2="184" stroke="#c8c8c1" stroke-width="4"/>
+  <path d="M680 184 L742 184 L742 426 L180 426 L180 344" fill="none" stroke="#c8c8c1" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Current flow arrow indicators -->
+  <line x1="204" y1="164" x2="288" y2="164" stroke="#f5c451" stroke-width="2.5" marker-end="url(#currArr)"/>
+  <text x="246" y="152" text-anchor="middle" fill="#f5c451" font-size="14" font-weight="700">I = 0.4A</text>
+
+  <line x1="468" y1="164" x2="526" y2="164" stroke="#f5c451" stroke-width="2.5" marker-end="url(#currArr)"/>
+  <text x="497" y="152" text-anchor="middle" fill="#f5c451" font-size="13" font-weight="700">I = 0.4A</text>
+
+  <line x1="510" y1="450" x2="410" y2="450" stroke="#f5c451" stroke-width="2.5" marker-end="url(#currArr)"/>
+  <text x="460" y="476" text-anchor="middle" fill="#f5c451" font-size="14" font-weight="700">Return Current: I = 0.4A</text>
+
+  <!-- Battery Source (12V) -->
+  <g transform="translate(130, 248)">
+    <line x1="16" y1="12" x2="84" y2="12" stroke="#6ea8fe" stroke-width="5" stroke-linecap="round"/>
+    <line x1="34" y1="34" x2="66" y2="34" stroke="#f87171" stroke-width="7" stroke-linecap="round"/>
+    <line x1="16" y1="56" x2="84" y2="56" stroke="#6ea8fe" stroke-width="5" stroke-linecap="round"/>
+    <line x1="34" y1="78" x2="66" y2="78" stroke="#f87171" stroke-width="7" stroke-linecap="round"/>
+    <text x="6" y="16" text-anchor="end" fill="#6ea8fe" font-size="22" font-weight="800">+</text>
+    <text x="6" y="84" text-anchor="end" fill="#f87171" font-size="24" font-weight="800">−</text>
+    <rect x="-66" y="30" width="60" height="32" rx="6" fill="#152238" stroke="#6ea8fe" stroke-width="1.5"/>
+    <text x="-36" y="51" text-anchor="middle" fill="#9ec5fe" font-size="15" font-weight="700">12V</text>
+  </g>
+
+  <!-- Resistor R1 (10 Ohm) -->
+  <g transform="translate(310, 160)">
+    <rect x="0" y="0" width="140" height="48" rx="8" fill="#1b1b18" stroke="#4ade80" stroke-width="3"/>
+    <text x="70" y="30" text-anchor="middle" fill="#f0f0eb" font-size="20" font-weight="700">R₁ = 10Ω</text>
+    <!-- Voltage Drop Callout -->
+    <line x1="10" y1="68" x2="130" y2="68" stroke="#6ea8fe" stroke-width="2"/>
+    <line x1="10" y1="58" x2="10" y2="76" stroke="#6ea8fe" stroke-width="2"/>
+    <line x1="130" y1="58" x2="130" y2="76" stroke="#6ea8fe" stroke-width="2"/>
+    <rect x="18" y="84" width="104" height="34" rx="8" fill="#152238" stroke="#6ea8fe" stroke-width="1.5"/>
+    <text x="70" y="106" text-anchor="middle" fill="#9ec5fe" font-size="15" font-weight="700">V₁ = 4V</text>
+  </g>
+
+  <!-- Resistor R2 (20 Ohm) -->
+  <g transform="translate(540, 160)">
+    <rect x="0" y="0" width="140" height="48" rx="8" fill="#1b1b18" stroke="#4ade80" stroke-width="3"/>
+    <text x="70" y="30" text-anchor="middle" fill="#f0f0eb" font-size="20" font-weight="700">R₂ = 20Ω</text>
+    <!-- Voltage Drop Callout -->
+    <line x1="10" y1="68" x2="130" y2="68" stroke="#6ea8fe" stroke-width="2"/>
+    <line x1="10" y1="58" x2="10" y2="76" stroke="#6ea8fe" stroke-width="2"/>
+    <line x1="130" y1="58" x2="130" y2="76" stroke="#6ea8fe" stroke-width="2"/>
+    <rect x="18" y="84" width="104" height="34" rx="8" fill="#152238" stroke="#6ea8fe" stroke-width="1.5"/>
+    <text x="70" y="106" text-anchor="middle" fill="#9ec5fe" font-size="15" font-weight="700">V₂ = 8V</text>
+  </g>
+
+  <!-- Total Voltage Check Badge -->
+  <rect x="330" y="328" width="290" height="44" rx="10" fill="#142b1e" stroke="#4ade80" stroke-width="1.5"/>
+  <text x="475" y="355" text-anchor="middle" fill="#86efac" font-size="15" font-weight="700">V₁ + V₂ = 4V + 8V = 12V ✓</text>
+
+  <!-- RIGHT PANEL: KEY RULES & CALCULATION -->
+  <g transform="translate(838, 106)">
+    <rect width="394" height="404" rx="14" fill="#1b1b18" stroke="#2a2a27" stroke-width="2"/>
+    <text x="26" y="40" fill="#f0f0eb" font-size="19" font-weight="700">Key Rules &amp; Worked Math</text>
+    <line x1="26" y1="54" x2="368" y2="54" stroke="#2a2a27" stroke-width="1.5"/>
+
+    <g font-size="15" font-family="Consolas, monospace">
+      <text x="26" y="92" fill="#a1a19a" font-family="Inter, sans-serif" font-weight="600">1. Total Resistance (adds up):</text>
+      <text x="26" y="120" fill="#4ade80" font-weight="700">R_T = R₁ + R₂ = 10 + 20 = 30Ω</text>
+
+      <text x="26" y="168" fill="#a1a19a" font-family="Inter, sans-serif" font-weight="600">2. Current (same everywhere):</text>
+      <text x="26" y="196" fill="#f5c451" font-weight="700">I = V ÷ R_T = 12 ÷ 30 = 0.4A</text>
+
+      <text x="26" y="244" fill="#a1a19a" font-family="Inter, sans-serif" font-weight="600">3. Voltage Drop (divides):</text>
+      <text x="26" y="272" fill="#6ea8fe" font-weight="700">V₁ = 0.4A × 10Ω = 4V</text>
+      <text x="26" y="298" fill="#6ea8fe" font-weight="700">V₂ = 0.4A × 20Ω = 8V</text>
+    </g>
+
+    <rect x="24" y="326" width="346" height="58" rx="10" fill="#2a1c14" stroke="#b45309" stroke-width="1.5"/>
+    <text x="40" y="350" fill="#fcd34d" font-size="13" font-weight="700">⚠ If one component opens:</text>
+    <text x="40" y="370" fill="#e8e8e3" font-size="12.5">The entire series path stops (I = 0A).</text>
+  </g>
+</svg>

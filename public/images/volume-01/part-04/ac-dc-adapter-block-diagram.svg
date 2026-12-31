@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 540" width="1280" height="540" font-family="Inter, Segoe UI, system-ui, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6ea8fe"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4ade80"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f87171"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="540" rx="18" fill="#141412" stroke="#2a2a27" stroke-width="2"/>
+  <text x="640" y="48" text-anchor="middle" fill="#f0f0eb" font-size="27" font-weight="700">Laptop AC–DC Switching Power Adapter: Internal Stages</text>
+  <text x="640" y="76" text-anchor="middle" fill="#a1a19a" font-size="15">How 220V/110V AC Wall Power is Safely Converted to Regulated 19V DC</text>
+
+  <!-- Primary Zone Background (High Voltage) -->
+  <rect x="34" y="102" width="690" height="334" rx="14" fill="#211414" stroke="#7f1d1d" stroke-width="2" stroke-dasharray="8 5"/>
+  <rect x="52" y="114" width="290" height="28" rx="14" fill="#3a1717" stroke="#f87171" stroke-width="1.2"/>
+  <text x="197" y="133" text-anchor="middle" fill="#fca5a5" font-size="12.5" font-weight="700">⚠ PRIMARY SIDE — HIGH VOLTAGE (~310V DC)</text>
+
+  <!-- Secondary Zone Background (Low Voltage Isolated) -->
+  <rect x="756" y="102" width="490" height="334" rx="14" fill="#122018" stroke="#166534" stroke-width="2" stroke-dasharray="8 5"/>
+  <rect x="774" y="114" width="286" height="28" rx="14" fill="#153222" stroke="#4ade80" stroke-width="1.2"/>
+  <text x="917" y="133" text-anchor="middle" fill="#86efac" font-size="12.5" font-weight="700">✓ SECONDARY SIDE — ISOLATED LOW VOLTAGE</text>
+
+  <!-- Isolation Barrier Label -->
+  <line x1="740" y1="96" x2="740" y2="444" stroke="#f5c451" stroke-width="2.5" stroke-dasharray="5 5"/>
+  <rect x="692" y="400" width="96" height="24" rx="6" fill="#2b2310" stroke="#f5c451" stroke-width="1.2"/>
+  <text x="740" y="416" text-anchor="middle" fill="#f5c451" font-size="11" font-weight="700">ISOLATION</text>
+
+  <!-- ROW 1: Stages 1-4 (Primary) -->
+  <!-- Stage 1 -->
+  <g transform="translate(56, 172)">
+    <rect width="144" height="94" rx="10" fill="#1b1b18" stroke="#f87171" stroke-width="1.8"/>
+    <text x="72" y="24" text-anchor="middle" fill="#fca5a5" font-size="11" font-weight="700">STAGE 1</text>
+    <text x="72" y="48" text-anchor="middle" fill="#f0f0eb" font-size="14" font-weight="700">AC Input</text>
+    <text x="72" y="68" text-anchor="middle" fill="#a1a19a" font-size="12">100–240V AC</text>
+    <text x="72" y="83" text-anchor="middle" fill="#a1a19a" font-size="11">50/60 Hz</text>
+  </g>
+  <line x1="200" y1="219" x2="226" y2="219" stroke="#f87171" stroke-width="2.5" marker-end="url(#arrR)"/>
+
+  <!-- Stage 2 -->
+  <g transform="translate(228, 172)">
+    <rect width="144" height="94" rx="10" fill="#1b1b18" stroke="#f87171" stroke-width="1.8"/>
+    <text x="72" y="24" text-anchor="middle" fill="#fca5a5" font-size="11" font-weight="700">STAGE 2</text>
+    <text x="72" y="47" text-anchor="middle" fill="#f0f0eb" font-size="13.5" font-weight="700">Protection &amp;</text>
+    <text x="72" y="64" text-anchor="middle" fill="#f0f0eb" font-size="13.5" font-weight="700">EMI Filter</text>
+    <text x="72" y="82" text-anchor="middle" fill="#a1a19a" font-size="11">Fuse, MOV, Coil</text>
+  </g>
+  <line x1="372" y1="219" x2="398" y2="219" stroke="#f87171" stroke-width="2.5" marker-end="url(#arrR)"/>
+
+  <!-- Stage 3 -->
+  <g transform="translate(400, 172)">
+    <rect width="144" height="94" rx="10" fill="#1b1b18" stroke="#f87171" stroke-width="1.8"/>
+    <text x="72" y="24" text-anchor="middle" fill="#fca5a5" font-size="11" font-weight="700">STAGE 3</text>
+    <text x="72" y="48" text-anchor="middle" fill="#f0f0eb" font-size="14" font-weight="700">Rectification</text>
+    <text x="72" y="68" text-anchor="middle" fill="#a1a19a" font-size="12">Bridge Diode</text>
+    <text x="72" y="83" text-anchor="middle" fill="#a1a19a" font-size="11">AC → Pulsing DC</text>
+  </g>
+  <line x1="544" y1="219" x2="564" y2="219" stroke="#f87171" stroke-width="2.5" marker-end="url(#arrR)"/>
+
+  <!-- Stage 4 -->
+  <g transform="translate(566, 172)">
+    <rect width="140" height="94" rx="10" fill="#1b1b18" stroke="#f5c451" stroke-width="1.8"/>
+    <text x="70" y="24" text-anchor="middle" fill="#f5c451" font-size="11" font-weight="700">STAGE 4</text>
+    <text x="70" y="47" text-anchor="middle" fill="#f0f0eb" font-size="13.5" font-weight="700">HV DC Bus</text>
+    <text x="70" y="67" text-anchor="middle" fill="#a1a19a" font-size="11.5">Bulk Capacitor</text>
+    <text x="70" y="82" text-anchor="middle" fill="#f5c451" font-size="11">~310V DC</text>
+  </g>
+
+  <!-- Vertical drop from Stage 4 to Stage 5 -->
+  <path d="M636 266 L636 290 L380 290 L380 306" fill="none" stroke="#f5c451" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- Stage 5: Switching Circuit -->
+  <g transform="translate(278, 308)">
+    <rect width="204" height="92" rx="10" fill="#1b1b18" stroke="#6ea8fe" stroke-width="1.8"/>
+    <text x="102" y="24" text-anchor="middle" fill="#9ec5fe" font-size="11" font-weight="700">STAGE 5</text>
+    <text x="102" y="47" text-anchor="middle" fill="#f0f0eb" font-size="14" font-weight="700">Switching Circuit</text>
+    <text x="102" y="66" text-anchor="middle" fill="#a1a19a" font-size="11.5">PWM IC + HV MOSFET</text>
+    <text x="102" y="82" text-anchor="middle" fill="#6ea8fe" font-size="11">High-Freq Pulses (50–200 kHz)</text>
+  </g>
+  <line x1="482" y1="354" x2="544" y2="354" stroke="#6ea8fe" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- Stage 6: Transformer (straddles boundary conceptually, placed cleanly on primary edge pointing across barrier) -->
+  <g transform="translate(546, 298)">
+    <rect width="160" height="104" rx="10" fill="#1c1c16" stroke="#f5c451" stroke-width="2"/>
+    <text x="80" y="22" text-anchor="middle" fill="#f5c451" font-size="11" font-weight="700">STAGE 6</text>
+    <text x="80" y="43" text-anchor="middle" fill="#f0f0eb" font-size="13.5" font-weight="700">Switching</text>
+    <text x="80" y="60" text-anchor="middle" fill="#f0f0eb" font-size="13.5" font-weight="700">Transformer</text>
+    <text x="80" y="80" text-anchor="middle" fill="#a1a19a" font-size="11">Step-Down &amp; Isolation</text>
+    <!-- Mini coil graphic -->
+    <path d="M40 92 Q48 86 56 92 T72 92" fill="none" stroke="#f5c451" stroke-width="2"/>
+    <line x1="80" y1="86" x2="80" y2="96" stroke="#a1a19a" stroke-width="2"/>
+    <path d="M88 92 Q96 86 104 92 T120 92" fill="none" stroke="#4ade80" stroke-width="2"/>
+  </g>
+  <line x1="706" y1="350" x2="778" y2="350" stroke="#4ade80" stroke-width="2.5" marker-end="url(#arrG)"/>
+
+  <!-- Stage 7: Secondary Rectification -->
+  <g transform="translate(780, 298)">
+    <rect width="176" height="104" rx="10" fill="#1b1b18" stroke="#4ade80" stroke-width="1.8"/>
+    <text x="88" y="24" text-anchor="middle" fill="#86efac" font-size="11" font-weight="700">STAGE 7</text>
+    <text x="88" y="47" text-anchor="middle" fill="#f0f0eb" font-size="13.5" font-weight="700">Secondary</text>
+    <text x="88" y="65" text-anchor="middle" fill="#f0f0eb" font-size="13.5" font-weight="700">Rectification</text>
+    <text x="88" y="86" text-anchor="middle" fill="#a1a19a" font-size="11">Schottky Diode Stage</text>
+  </g>
+  <line x1="956" y1="350" x2="994" y2="350" stroke="#4ade80" stroke-width="2.5" marker-end="url(#arrG)"/>
+
+  <!-- Stage 8: Output Filter & Regulation -->
+  <g transform="translate(996, 298)">
+    <rect width="224" height="104" rx="10" fill="#1b1b18" stroke="#4ade80" stroke-width="1.8"/>
+    <text x="112" y="24" text-anchor="middle" fill="#86efac" font-size="11" font-weight="700">STAGE 8</text>
+    <text x="112" y="47" text-anchor="middle" fill="#f0f0eb" font-size="13.5" font-weight="700">Output Filter &amp;</text>
+    <text x="112" y="65" text-anchor="middle" fill="#f0f0eb" font-size="13.5" font-weight="700">Regulation</text>
+    <text x="112" y="86" text-anchor="middle" fill="#a1a19a" font-size="11">LC Filter → Clean 19V DC Out</text>
+  </g>
+
+  <!-- Output Badge -->
+  <g transform="translate(996, 178)">
+    <rect width="224" height="82" rx="12" fill="#153222" stroke="#4ade80" stroke-width="2"/>
+    <text x="112" y="29" text-anchor="middle" fill="#86efac" font-size="12" font-weight="700">LAPTOP DC OUTPUT</text>
+    <text x="112" y="57" text-anchor="middle" fill="#f0f0eb" font-size="24" font-weight="700" font-family="Consolas, monospace">19V DC · 3.42A</text>
+    <text x="112" y="73" text-anchor="middle" fill="#4ade80" font-size="11.5">≈ 65W Regulated Supply</text>
+  </g>
+  <line x1="1108" y1="298" x2="1108" y2="262" stroke="#4ade80" stroke-width="2.5" marker-end="url(#arrG)"/>
+
+  <!-- Feedback Loop (Optocoupler) -->
+  <path d="M1070 402 L1070 426 L380 426 L380 402" fill="none" stroke="#a78bfa" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+  <rect x="652" y="454" width="236" height="32" rx="8" fill="#1e1b29" stroke="#a78bfa" stroke-width="1.4"/>
+  <text x="770" y="475" text-anchor="middle" fill="#c4b5fd" font-size="12.5" font-weight="600">Feedback Path (Optocoupler)</text>
+
+  <!-- Safety Warning Footer -->
+  <rect x="34" y="454" width="590" height="58" rx="10" fill="#2a1616" stroke="#7f1d1d" stroke-width="1.5"/>
+  <text x="56" y="479" fill="#fca5a5" font-size="13.5" font-weight="700">⚠ Safety Warning:</text>
+  <text x="56" y="499" fill="#e8e8e3" font-size="12.5">Bulk capacitors on the Primary Side can hold dangerous ~310V DC even after unplugging.</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 500" width="1280" height="500" font-family="Inter, Segoe UI, system-ui, sans-serif">
+  <defs>
+    <marker id="cfArr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f5c451"/>
+    </marker>
+    <marker id="efArrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6ea8fe"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="500" rx="18" fill="#141412" stroke="#2a2a27" stroke-width="2"/>
+  <text x="640" y="48" text-anchor="middle" fill="#f0f0eb" font-size="27" font-weight="700">Conventional Current Flow vs Electron Flow</text>
+  <text x="640" y="76" text-anchor="middle" fill="#a1a19a" font-size="15">Both Describe the Same Circuit — Schematics &amp; Engineers Use Conventional Flow (+ → −)</text>
+
+  <!-- LEFT: CONVENTIONAL FLOW -->
+  <g transform="translate(48, 112)">
+    <rect width="572" height="344" rx="14" fill="#1b1b18" stroke="#5c4b1e" stroke-width="2.5"/>
+    <rect x="24" y="18" width="268" height="32" rx="16" fill="#2b2310" stroke="#f5c451" stroke-width="1.5"/>
+    <text x="158" y="39" text-anchor="middle" fill="#fcd34d" font-size="14" font-weight="700">CONVENTIONAL FLOW (+ → −)</text>
+
+    <!-- Loop -->
+    <rect x="110" y="102" width="352" height="168" rx="18" fill="none" stroke="#c8c8c1" stroke-width="4"/>
+    <!-- Battery -->
+    <rect x="78" y="146" width="64" height="80" fill="#1b1b18"/>
+    <line x1="88" y1="164" x2="132" y2="164" stroke="#6ea8fe" stroke-width="5"/>
+    <line x1="98" y1="184" x2="122" y2="184" stroke="#f87171" stroke-width="7"/>
+    <line x1="88" y1="204" x2="132" y2="204" stroke="#6ea8fe" stroke-width="5"/>
+    <text x="72" y="168" text-anchor="end" fill="#6ea8fe" font-size="20" font-weight="800">+</text>
+    <text x="72" y="216" text-anchor="end" fill="#f87171" font-size="22" font-weight="800">−</text>
+    <!-- Load -->
+    <rect x="424" y="150" width="76" height="72" rx="10" fill="#152238" stroke="#6ea8fe" stroke-width="2.5"/>
+    <text x="462" y="192" text-anchor="middle" fill="#f0f0eb" font-size="15" font-weight="700">LOAD</text>
+
+    <!-- Clockwise Arrows -->
+    <line x1="200" y1="84" x2="340" y2="84" stroke="#f5c451" stroke-width="4" marker-end="url(#cfArr)"/>
+    <line x1="340" y1="288" x2="200" y2="288" stroke="#f5c451" stroke-width="4" marker-end="url(#cfArr)"/>
+    <text x="270" y="74" text-anchor="middle" fill="#fcd34d" font-size="13" font-weight="700">Current (I): + to −</text>
+
+    <text x="286" y="324" text-anchor="middle" fill="#c8c8c1" font-size="13.5">Used in circuit diagrams, textbooks &amp; diode/transistor arrows</text>
+  </g>
+
+  <!-- RIGHT: ELECTRON FLOW -->
+  <g transform="translate(660, 112)">
+    <rect width="572" height="344" rx="14" fill="#1b1b18" stroke="#364c73" stroke-width="2.5"/>
+    <rect x="24" y="18" width="242" height="32" rx="16" fill="#152238" stroke="#6ea8fe" stroke-width="1.5"/>
+    <text x="145" y="39" text-anchor="middle" fill="#9ec5fe" font-size="14" font-weight="700">ELECTRON FLOW (− → +)</text>
+
+    <!-- Loop -->
+    <rect x="110" y="102" width="352" height="168" rx="18" fill="none" stroke="#c8c8c1" stroke-width="4"/>
+    <!-- Battery -->
+    <rect x="78" y="146" width="64" height="80" fill="#1b1b18"/>
+    <line x1="88" y1="164" x2="132" y2="164" stroke="#6ea8fe" stroke-width="5"/>
+    <line x1="98" y1="184" x2="122" y2="184" stroke="#f87171" stroke-width="7"/>
+    <line x1="88" y1="204" x2="132" y2="204" stroke="#6ea8fe" stroke-width="5"/>
+    <text x="72" y="168" text-anchor="end" fill="#6ea8fe" font-size="20" font-weight="800">+</text>
+    <text x="72" y="216" text-anchor="end" fill="#f87171" font-size="22" font-weight="800">−</text>
+    <!-- Load -->
+    <rect x="424" y="150" width="76" height="72" rx="10" fill="#152238" stroke="#6ea8fe" stroke-width="2.5"/>
+    <text x="462" y="192" text-anchor="middle" fill="#f0f0eb" font-size="15" font-weight="700">LOAD</text>
+
+    <!-- Counter-clockwise Arrows -->
+    <line x1="340" y1="84" x2="200" y2="84" stroke="#6ea8fe" stroke-width="4" marker-end="url(#efArrB)"/>
+    <line x1="200" y1="288" x2="340" y2="288" stroke="#6ea8fe" stroke-width="4" marker-end="url(#efArrB)"/>
+    <text x="270" y="74" text-anchor="middle" fill="#9ec5fe" font-size="13" font-weight="700">Electrons (e⁻): − to +</text>
+
+    <text x="286" y="324" text-anchor="middle" fill="#c8c8c1" font-size="13.5">Actual physical drift direction of electrons inside metal wires</text>
+  </g>
+</svg>

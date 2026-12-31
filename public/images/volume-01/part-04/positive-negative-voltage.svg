@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 480" width="1280" height="480" font-family="Inter, Segoe UI, system-ui, sans-serif">
+  <rect width="1280" height="480" rx="18" fill="#141412" stroke="#2a2a27" stroke-width="2"/>
+  <text x="640" y="48" text-anchor="middle" fill="#f0f0eb" font-size="27" font-weight="700">Positive, Ground (0V) &amp; Negative Voltage Reference</text>
+  <text x="640" y="76" text-anchor="middle" fill="#a1a19a" font-size="15">Voltage is Always Relative to a Chosen Reference Point (Usually Ground = 0V)</text>
+
+  <!-- Vertical Number Line Visual (Left) -->
+  <g transform="translate(80, 114)">
+    <rect width="1120" height="320" rx="14" fill="#0f0f0d" stroke="#2a2a27" stroke-width="2"/>
+
+    <!-- Horizontal Reference Bars -->
+    <!-- +5V -->
+    <line x1="200" y1="74" x2="720" y2="74" stroke="#4ade80" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="200" cy="74" r="10" fill="#4ade80"/>
+    <text x="172" y="81" text-anchor="end" fill="#4ade80" font-size="26" font-weight="800" font-family="Consolas, monospace">+5V</text>
+    <rect x="752" y="48" width="320" height="52" rx="10" fill="#142b1e" stroke="#4ade80" stroke-width="1.5"/>
+    <text x="772" y="71" fill="#86efac" font-size="15" font-weight="700">Positive Rail (+5V)</text>
+    <text x="772" y="90" fill="#c8c8c1" font-size="12.5">5V HIGHER than Ground (most laptop rails)</text>
+
+    <!-- 0V GND -->
+    <line x1="200" y1="164" x2="720" y2="164" stroke="#a1a19a" stroke-width="4" stroke-dasharray="10 6"/>
+    <circle cx="200" cy="164" r="10" fill="#e8e8e3"/>
+    <text x="172" y="171" text-anchor="end" fill="#f0f0eb" font-size="26" font-weight="800" font-family="Consolas, monospace">0V</text>
+    <rect x="752" y="138" width="320" height="52" rx="10" fill="#1b1b18" stroke="#52525b" stroke-width="1.5"/>
+    <text x="772" y="161" fill="#f0f0eb" font-size="15" font-weight="700">Reference Ground (GND)</text>
+    <text x="772" y="180" fill="#a1a19a" font-size="12.5">Common 0V baseline for measurement</text>
+
+    <!-- -5V -->
+    <line x1="200" y1="254" x2="720" y2="254" stroke="#f87171" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="200" cy="254" r="10" fill="#f87171"/>
+    <text x="172" y="261" text-anchor="end" fill="#f87171" font-size="26" font-weight="800" font-family="Consolas, monospace">−5V</text>
+    <rect x="752" y="228" width="320" height="52" rx="10" fill="#2a1616" stroke="#f87171" stroke-width="1.5"/>
+    <text x="772" y="251" fill="#fca5a5" font-size="15" font-weight="700">Negative Rail (−5V)</text>
+    <text x="772" y="270" fill="#c8c8c1" font-size="12.5">5V LOWER than Ground (op-amp / special ICs)</text>
+
+    <!-- Vertical Axis -->
+    <line x1="200" y1="36" x2="200" y2="292" stroke="#52525b" stroke-width="3"/>
+
+    <!-- Potential Difference Arrows -->
+    <line x1="460" y1="158" x2="460" y2="80" stroke="#4ade80" stroke-width="3"/>
+    <text x="476" y="124" fill="#86efac" font-size="14" font-weight="700">↑ +5V above GND</text>
+
+    <line x1="460" y1="170" x2="460" y2="248" stroke="#f87171" stroke-width="3"/>
+    <text x="476" y="214" fill="#fca5a5" font-size="14" font-weight="700">↓ −5V below GND</text>
+
+    <line x1="650" y1="80" x2="650" y2="248" stroke="#6ea8fe" stroke-width="2.5" stroke-dasharray="5 4"/>
+    <rect x="598" y="148" width="104" height="30" rx="6" fill="#152238" stroke="#6ea8fe" stroke-width="1.2"/>
+    <text x="650" y="168" text-anchor="middle" fill="#9ec5fe" font-size="13" font-weight="700">10V Span</text>
+  </g>
+</svg>

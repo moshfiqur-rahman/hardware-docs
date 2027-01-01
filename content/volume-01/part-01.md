@@ -21,6 +21,8 @@
 
 ![Laptop-এর ভেতরের অংশ - Battery, Cooling Fan, Heat Pipe, NVMe SSD ও Motherboard](/images/volume-01/part-01/laptop-internal.jpg)
 
+> **[Laptop-এর বড় থেকে ছোট সমস্ত Parts-এর আসল HD ছবি ও নাম দেখতে এখানে ক্লিক করুন →](/docs/laptop-parts)**
+
 ### Hardware Repairing-এর মূল উদ্দেশ্য
 
 Hardware Repairing-এর উদ্দেশ্য শুধু নষ্ট Component পরিবর্তন করা নয়। একজন দক্ষ Technician-এর কাজ হলো সমস্যার প্রকৃত কারণ খুঁজে বের করা এবং সঠিক পদ্ধতিতে সেটি সমাধান করা।
